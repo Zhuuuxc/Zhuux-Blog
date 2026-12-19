@@ -1,0 +1,42 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3ost6siwqok5-.js"
+4:"/_next/static/chunks/1spbf6hgf-zim.js"
+5:"/_next/static/chunks/3o-1w814zc5dh.js"
+6:"/_next/static/chunks/0in7abtc9u4h-.js"
+7:"/_next/static/chunks/2oq0wuq40i9q1.js"
+8:"/_next/static/chunks/31e6moosa5fj_.js"
+9:"/_next/static/chunks/0nf2knrael-yp.js"
+a:I[12096,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+b:I[22512,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+10:"/_next/static/chunks/3wo3yxvsfhx5g.js"
+11:"/_next/static/chunks/07nr8-x4lf130.js"
+12:I[46627,["$3","$4","$5","$6","$7","$8","$9","$10","$11"],"BlurFade"]
+13:I[32880,["$3","$4","$5","$6","$7","$8","$9","$10","$11"],"NumberTicker"]
+14:I[37000,["$3","$4","$5","$6","$7","$8","$9","$10","$11"],"MurmurExplorer"]
+15:I[17781,["$3","$4","$5","$6","$7","$8","$9","$10","$11"],""]
+1c:"ViewportBoundary"
+1d:I[89801,["$3","$4","$5","$6","$7","$8","$9"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[89801,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"$Sreact.suspense"
+21:I[72131,["$3","$4","$5","$6","$7","$8","$9"],"IconMark"]
+d:X
+d:C
+e:X
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell pb-16 sm:pb-20","children":["$","div",null,{"className":"mx-auto w-full max-w-[62rem]","children":[["$","$L12",null,{"inView":false,"delay":0,"yOffset":10,"duration":0.42,"children":["$","header",null,{"className":"border-b border-hairline pb-7 sm:pb-8","children":["$","div",null,{"className":"relative flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between lg:gap-8","children":[["$","div",null,{"className":"min-w-0 max-w-2xl","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-2.5 text-xs text-muted","children":[["$","span",null,{"className":"font-mono text-xs text-muted","children":"随笔 · MURMURS"}],["$","span",null,{"className":"font-mono text-xs tabular-nums text-muted","children":["最近记于 ","2026-11-19"]}]]}],["$","h1",null,{"className":"masthead-title mt-4","children":"碎碎念"}],["$","p",null,{"className":"mt-3 text-pretty text-[14px] leading-[1.78] text-muted","children":"短句、片段，还没长成文章的想法。按时间倒序，最新在上面。"}],"$undefined","$undefined"]}],["$","dl",null,{"className":"flex shrink-0 items-end gap-5 lg:gap-8 max-lg:[&>div]:flex max-lg:[&>div]:items-baseline max-lg:[&>div]:gap-1 max-lg:[&_dd]:mt-0 max-lg:[&_dd>span:first-child]:text-sm","children":[["$","div","记录",{"children":[["$","dt",null,{"className":"text-xs text-muted","children":"记录"}],["$","dd",null,{"className":"mt-1 flex items-baseline gap-1 text-ink","children":[["$","$L13",null,{"value":4,"className":"font-mono text-[22px] font-semibold leading-none tabular-nums"}],["$","span",null,{"className":"text-xs text-muted","children":"条"}]]}]]}],["$","div","主题",{"children":[["$","dt",null,{"className":"text-xs text-muted","children":"主题"}],["$","dd",null,{"className":"mt-1 flex items-baseline gap-1 text-ink","children":[["$","$L13",null,{"value":4,"className":"font-mono text-[22px] font-semibold leading-none tabular-nums"}],["$","span",null,{"className":"text-xs text-muted","children":"个"}]]}]]}]]}]]}]}]}],["$","$L14",null,{"murmurs":[{"date":"2026-11-19","text":"把「最新」和「全部」分开之后，首页终于不是一堵列表墙了。留白比信息更贵。","tags":["设计","构建"],"id":"2026-11-19-17c3aadd4d9b3c04"},{"date":"2026-11-18","text":"玻璃效果最难的不是模糊，是边框和阴影的克制。多一层高光就廉价，少一层就糊成一片。","tags":["设计"],"id":"2026-11-18-3322cd79103e5442"},{"date":"2026-11-16","text":"重读《设计的觉醒》：留白不是空的，是让人喘气的地方。页面也一样。","tags":["阅读"],"id":"2026-11-16-4a38c5b6b19ece95"},{"date":"2026-11-13","text":"短句比长文难写。长文可以铺陈，短句只剩判断。","tags":["写作"],"id":"2026-11-13-4b81ef09eeb7ff10"}],"author":"煮雪话河山"}],["$","$L12",null,{"inView":false,"delay":0.14,"yOffset":8,"children":["$","div",null,{"className":"mt-12 flex flex-wrap items-center justify-between gap-4 rounded-[16px] border border-hairline bg-surface/65 px-5 py-4 backdrop-blur-md","children":[["$","p",null,{"className":"inline-flex items-center gap-2.5 text-[12px] leading-relaxed text-muted","children":[["$","span",null,{"className":"grid size-7 shrink-0 place-items-center rounded-full border border-hairline bg-surface-sunken/80 text-signal-ink","children":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-book-open size-3.5","aria-hidden":true,"children":[["$","path","1akyts",{"d":"M12 7v14"}],["$","path","ruj8y",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}],"$undefined"]}]}],["$","span",null,{"children":["想系统看长文，去"," ",["$","$L15",null,{"href":"/posts","className":"font-medium text-signal-ink underline-offset-4 hover:underline","children":"全部文章"}],"；RSS 只在有新文章时推送更新。"]}]]}],["$","$L15",null,{"href":"/posts","className":"group inline-flex items-center gap-1 text-[12px] font-medium text-muted transition-colors hover:text-signal-ink","children":["浏览文章",["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-right size-3.5 transition-transform duration-200 group-hover:translate-x-0.5","aria-hidden":true,"children":["$L16","$L17","$undefined"]}]]}]]}]}]]}]}],["$L18","$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$e"}}]]
+1:[["children",{"s":"murmurs","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"碎碎念 · 煮雪话河山"}],["$","meta","1",{"name":"description","content":"短句、片段与还没长成文章的想法，按时间倒序排列。"}],["$","meta","2",{"name":"author","content":"煮雪话河山"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","link","5",{"rel":"canonical","href":"https://blog.zhuux.cn/murmurs"}],["$","meta","6",{"property":"og:title","content":"碎碎念"}],["$","meta","7",{"property":"og:description","content":"短句、片段与还没长成文章的想法，按时间倒序排列。"}],["$","meta","8",{"property":"og:url","content":"https://blog.zhuux.cn/murmurs"}],["$","meta","9",{"property":"og:site_name","content":"煮雪话河山"}],["$","meta","10",{"property":"og:locale","content":"zh-CN"}],["$","meta","11",{"property":"og:image","content":"https://blog.zhuux.cn/og-default.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"煮雪话河山 · 如月之恒，如日之升"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"碎碎念"}],["$","meta","18",{"name":"twitter:description","content":"短句、片段与还没长成文章的想法，按时间倒序排列。"}],["$","meta","19",{"name":"twitter:image","content":"https://blog.zhuux.cn/og-default.png"}],["$","link","20",{"rel":"icon","href":"/favicon.ico?favicon.1nt818prt6una.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","21",{"rel":"icon","href":"/icon.png?icon.3n5heicxy17s-.png","sizes":"64x64","type":"image/png"}],["$","link","22",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3xulv510crp5v.png","sizes":"180x180","type":"image/png"}],["$","$L21","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@22","v":null,"s":"$e"}},"a":"$@23","u":"$@24","b":"mKdYGXXLngp_QIjHPchE-"}
+25:I[89801,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+16:["$","path","1ays0h",{"d":"M5 12h14"}]
+17:["$","path","xquz4c",{"d":"m12 5 7 7-7 7"}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3wo3yxvsfhx5g.js","async":true}]
+19:["$","script","script-1",{"src":"/_next/static/chunks/07nr8-x4lf130.js","async":true}]
+1a:["$","$L25",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+24:true
+e:300
+26:null
+e:C
+23:0
+c:"$undefined"
+22:"$undefined"
+1b:"$undefined"

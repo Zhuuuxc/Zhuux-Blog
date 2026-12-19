@@ -1,0 +1,438 @@
+1:"$Sreact.fragment"
+4:"/_next/static/chunks/3ost6siwqok5-.js"
+5:"/_next/static/chunks/1spbf6hgf-zim.js"
+6:"/_next/static/chunks/3o-1w814zc5dh.js"
+7:"/_next/static/chunks/0in7abtc9u4h-.js"
+8:"/_next/static/chunks/2oq0wuq40i9q1.js"
+9:"/_next/static/chunks/31e6moosa5fj_.js"
+a:"/_next/static/chunks/0nf2knrael-yp.js"
+b:I[12096,["$4","$5","$6","$7","$8","$9","$a"],"default"]
+c:I[22512,["$4","$5","$6","$7","$8","$9","$a"],"default"]
+11:I[89801,["$4","$5","$6","$7","$8","$9","$a"],"OutletBoundary"]
+12:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[89801,["$4","$5","$6","$7","$8","$9","$a"],"$14"]
+17:"MetadataBoundary"
+18:I[89801,["$4","$5","$6","$7","$8","$9","$a"],"$17"]
+1a:"/_next/static/chunks/0pydle5n1l45-.js"
+1b:I[53348,["$4","$5","$6","$7","$8","$9","$a","$1a"],"default"]
+:HL["/_next/static/chunks/1mtnnhdfkxrjr.css","style"]
+:HL["/_next/static/chunks/0c6tim3r5tae6.css","style"]
+:HL["/_next/static/media/GeistMono_Variable.p.0iy569vnmknd-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Geist_Variable-s.p.03oqkqkevsckn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+d:X
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L10",[["$","script","script-0",{"src":"/_next/static/chunks/06sii4js1qaph.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3t818w3pq07mc.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":false,"v":null}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"6e3d8d51","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qf"}]]
+3:[["children",{"s":"posts","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+0:{"P":null,"c":["","posts","6e3d8d51"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1mtnnhdfkxrjr.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/0c6tim3r5tae6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3ost6siwqok5-.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1spbf6hgf-zim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3o-1w814zc5dh.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0in7abtc9u4h-.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/2oq0wuq40i9q1.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/_next/static/chunks/31e6moosa5fj_.js","async":true,"nonce":"$undefined"}],["$","script","script-6",{"src":"/_next/static/chunks/0nf2knrael-yp.js","async":true,"nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1mtnnhdfkxrjr.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/0c6tim3r5tae6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"mKdYGXXLngp_QIjHPchE-"}
+1d:I[72584,["$4","$5","$6","$7","$8","$9","$a"],"ToastProvider"]
+1e:I[28231,["$4","$5","$6","$7","$8","$9","$a"],"TooltipProvider"]
+1f:I[93316,["$4","$5","$6","$7","$8","$9","$a"],"MotionConfig"]
+20:I[28000,["$4","$5","$6","$7","$8","$9","$a"],"CapsuleNav"]
+d:C
+1c:T481,
+(function(){
+  var root = document.documentElement;
+  function applyStoredTheme() {
+    try {
+      root.classList.toggle('dark', localStorage.getItem('blog:theme') !== 'light');
+    } catch (e) {}
+    syncThemeColor();
+  }
+  function syncThemeColor() {
+    var meta = document.querySelector('meta[name="theme-color"]');
+    var canvas = getComputedStyle(root).getPropertyValue('--canvas').trim();
+    if (meta && canvas) meta.content = canvas;
+  }
+  applyStoredTheme();
+  document.addEventListener('DOMContentLoaded', syncThemeColor, { once: true });
+  window.addEventListener('storage', function(event) {
+    if (event.storageArea === localStorage &&
+        (event.key === 'blog:theme' || event.key === null)) {
+      applyStoredTheme();
+    }
+  });
+
+  try {
+    var r = localStorage.getItem('blog:reading');
+    if (r) {
+      var s = JSON.parse(r);
+      if (s.size) document.documentElement.dataset.readingSize = s.size;
+      if (s.leading) document.documentElement.dataset.readingLeading = s.leading;
+      if (typeof s.codeWrap === 'boolean') document.documentElement.dataset.codeWrap = s.codeWrap ? 'on' : 'off';
+    }
+  } catch (e) {}
+})();
+2:["$","html",null,{"lang":"zh-CN","data-scroll-behavior":"smooth","className":"uykTxG_variable wSi4GW_variable dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[[["$","meta",null,{"name":"theme-color","content":"#0c0d0c","suppressHydrationWarning":true}],["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"$1c"}}]],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"煮雪话河山\",\"alternateName\":\"煮雪话河山 · 一个野人的构建笔记\",\"url\":\"https://blog.zhuux.cn\",\"description\":\"如月之恒，如日之升\",\"inLanguage\":\"zh-CN\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"煮雪话河山\",\"url\":\"https://blog.zhuux.cn\"}}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){document.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var f=t.closest('.cover-frame');if(f)f.classList.add('is-broken');},true);})();"}}]]}],["$","body",null,{"className":"min-h-dvh antialiased","children":[["$","div",null,{"className":"aura-field","aria-hidden":true}],["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-lg focus:bg-signal focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-[var(--on-signal)]","children":"跳到正文"}],["$","$L1d",null,{"children":["$","$L1e",null,{"delayDuration":240,"children":["$","$L1f",null,{"reducedMotion":"user","children":[["$","$L20",null,{"hotTerms":["Hexo","教程","美化","Python","数据分析","转载"],"siteName":"煮雪话河山","categories":[{"name":"Hexo","slug":"hexo","count":7,"description":"Hexo 相关文章。"},{"name":"Python","slug":"python","count":3,"description":"Python 相关文章。"},{"name":"转载","slug":"repost","count":3,"description":"转载 相关文章。"},{"name":"Docker","slug":"docker","count":2,"description":"Docker 相关文章。"},{"name":"Git","slug":"git","count":1,"description":"Git 相关文章。"},{"name":"Hello World!","slug":"hello-world","count":1,"description":"Hello World! 相关文章。"},{"name":"Tag Plugins","slug":"tag-plugins","count":1,"description":"Tag Plugins 相关文章。"},{"name":"Vue","slug":"vue","count":1,"description":"Vue 相关文章。"}],"recent":[{"title":"Vue项目准备工作","href":"/posts/517785ce","date":"01-08"},{"title":"Hexo美化：本站日志创建及配置","href":"/posts/bda0f2db","date":"10-29"},{"title":"Hexo零成本方案：搭建Umami统计工具","href":"/posts/9374da7d","date":"09-01"}],"murmurs":[{"date":"2026-11-19","text":"把「最新」和「全部」分开之后，首页终于不是一堵列表墙了。留白比信息更贵。"},{"date":"2026-11-18","text":"玻璃效果最难的不是模糊，是边框和阴影的克制。多一层高光就廉价，少一层就糊成一片。"},{"date":"2026-11-16","text":"重读《设计的觉醒》：留白不是空的，是让人喘气的地方。页面也一样。"},{"date":"2026-11-13","text":"短句比长文难写。长文可以铺陈，短句只剩判断。"}],"projects":[{"name":"Zhuux-Newtap","displayName":"起始页","href":"https://github.com/Zhuuuxc/Zhuux-Newtap","homepage":"https://zhuux-newtap.vercel.app","language":"TypeScript"},{"name":"Zhuux-Blog","displayName":"Zhuux-Blog","href":"https://github.com/Zhuuuxc/Zhuux-Blog","homepage":"https://blog.zhuux.cn","language":"HTML"},{"name":"Zhuux-Nav","displayName":"Zhuux 导航","href":"https://github.com/Zhuuuxc/Zhuux-Nav","homepage":"https://zhuux-nav.vercel.app","language":"HTML"},{"name":"Zhuuuxc.github.io","displayName":"煮雪话河山 · 旧站","href":"https://github.com/Zhuuuxc/Zhuuuxc.github.io","homepage":"https://zhuuuxc.github.io","language":"HTML"}],"friends":[{"name":"安知鱼","url":"https://blog.anheyu.com/"},{"name":"Shine","url":"https://blog.shineyu.cn/"},{"name":"张洪Heo","url":"https://blog.zhheo.com/"},{"name":"Marcus","url":"https://blog.marcus233.top/"},{"name":"小植同学","url":"https://blog.xiaoztx.top"}]}],"$L21","$L22"]}]}]}]]}]]}]
+23:"/_next/static/chunks/010tyk_449n5g.js"
+24:I[8821,["$4","$5","$6","$7","$8","$9","$a","$23"],"default"]
+25:"/_next/static/chunks/44qmxb7cxw5r5.js"
+26:I[98168,["$4","$5","$6","$7","$8","$9","$a","$25"],"default"]
+27:"/_next/static/chunks/06sii4js1qaph.js"
+28:"/_next/static/chunks/3t818w3pq07mc.js"
+29:I[17781,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],""]
+2a:I[89146,["$4","$5","$6","$7","$8","$9","$a"],"GlobalNavMenu"]
+21:["$","main",null,{"id":"main","className":"pt-24","children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$24","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/010tyk_449n5g.js","async":true,"nonce":"$undefined"}]],"template":["$","$L26",null,{"children":["$","$Lc",null,{}]}],"templateStyles":[],"templateScripts":[["$","script","script-0",{"src":"/_next/static/chunks/44qmxb7cxw5r5.js","async":true,"nonce":"$undefined"}]],"notFound":[["$","div",null,{"className":"shell relative","children":["$","div",null,{"className":"relative overflow-hidden rounded-[var(--radius-card)] border border-hairline bg-surface px-6 py-20 text-center backdrop-blur-xl","children":["$","div",null,{"className":"relative z-10 mx-auto max-w-md","children":[["$","p",null,{"className":"meta-label","children":"404 / Not Found"}],["$","h1",null,{"className":"mt-3 text-3xl font-semibold tracking-tight text-ink","children":"这个地址没有内容"}],["$","p",null,{"className":"mt-2 text-sm leading-relaxed text-muted","children":"可能是文章改名、合并了标签，或者链接拼错了。下面三个入口通常能找回你要的东西。"}],["$","div",null,{"className":"mt-6 flex flex-wrap items-center justify-center gap-2","children":[["$","$L29",null,{"href":"/posts","className":"inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-[transform,background-color,border-color,color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] disabled:pointer-events-none disabled:opacity-50 active:scale-[0.98] [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 outline-none focus-visible:ring-2 focus-visible:ring-signal/70 focus-visible:ring-offset-2 focus-visible:ring-offset-canvas bg-signal text-[var(--on-signal)] hover:brightness-105 border border-transparent h-10 px-4 py-2 rounded-[10px]","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left size-4","aria-hidden":"true","children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}]," 全部文章"]}],["$","$L29",null,{"href":"/search","className":"inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-[transform,background-color,border-color,color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] disabled:pointer-events-none disabled:opacity-50 active:scale-[0.98] [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 outline-none focus-visible:ring-2 focus-visible:ring-signal/70 focus-visible:ring-offset-2 focus-visible:ring-offset-canvas border border-hairline-strong bg-surface text-ink hover:bg-surface-strong backdrop-blur-xl h-10 px-4 py-2 rounded-[10px]","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-search size-4","aria-hidden":"true","children":[["$","path","14j7rj",{"d":"m21 21-4.34-4.34"}],["$","circle","4ej97u",{"cx":"11","cy":"11","r":"8"}],"$undefined"]}]," 搜索"]}],["$","$L29",null,{"href":"/contact","className":"inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-[transform,background-color,border-color,color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] disabled:pointer-events-none disabled:opacity-50 active:scale-[0.98] [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 outline-none focus-visible:ring-2 focus-visible:ring-signal/70 focus-visible:ring-offset-2 focus-visible:ring-offset-canvas text-muted hover:text-ink hover:bg-surface border border-transparent h-10 px-4 py-2 rounded-[10px]","children":"联系作者"}]]}]]}]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+22:["$","footer",null,{"className":"mt-24 border-t border-hairline","children":["$","div",null,{"className":"shell py-12","children":[["$","div",null,{"className":"grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_repeat(3,1fr)]","children":[["$","div",null,{"className":"max-w-xs","children":[["$","div",null,{"className":"flex items-center gap-2","children":[["$","svg",null,{"viewBox":"0 0 64 64","className":"size-7 shrink-0","aria-hidden":"true","focusable":"false","role":"presentation","children":[["$","rect",null,{"width":"64","height":"64","rx":14,"fill":"#1C1C1A"}],["$","rect",null,{"x":"4.5","y":"4.5","width":"55","height":"55","rx":"11","fill":"none","stroke":"#3A3A36","strokeWidth":"1.5"}],["$","path",null,{"d":"M20.5 14L36 14L47 25L47 46.5A3.5 3.5 0 0 1 43.5 50L20.5 50A3.5 3.5 0 0 1 17 46.5L17 17.5A3.5 3.5 0 0 1 20.5 14Z","fill":"none","stroke":"#E8E5DE","strokeWidth":"4.2","strokeLinejoin":"miter"}],["$","path",null,{"d":"M36 14L47 25L36 25Z","fill":"#8B5CF6"}],["$","path",null,{"d":"M25 40H41","fill":"none","stroke":"#E8E5DE","strokeWidth":"5","strokeLinecap":"square"}]]}],["$","span",null,{"className":"text-sm font-semibold tracking-tight","children":"煮雪话河山"}]]}],["$","p",null,{"className":"mt-3 text-sm leading-relaxed text-muted","children":"如月之恒，如日之升"}],["$","div",null,{"className":"mt-4 flex items-center gap-2","children":[["$","a",null,{"href":"/feed.xml","className":"inline-flex h-9 items-center gap-1.5 rounded-[var(--radius-control)] border border-hairline px-3 text-xs text-muted transition-colors hover:border-signal/40 hover:text-ink","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-rss size-3.5","aria-hidden":"true","children":[["$","path","pv89mb",{"d":"M4 11a9 9 0 0 1 9 9"}],["$","path","k0647b",{"d":"M4 4a16 16 0 0 1 16 16"}],["$","circle","bfqh0e",{"cx":"5","cy":"19","r":"1"}],"$undefined"]}]," RSS"]}],["$","a",null,{"href":"mailto:62405816@qq.com","className":"inline-flex h-9 items-center gap-1.5 rounded-[var(--radius-control)] border border-hairline px-3 text-xs text-muted transition-colors hover:border-signal/40 hover:text-ink","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-mail size-3.5","aria-hidden":"true","children":[["$","path","132q7q",{"d":"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"}],["$","rect","izxlao",{"x":"2","y":"4","width":"20","height":"16","rx":"2"}],"$undefined"]}]," 邮件"]}]]}],["$","div",null,{"className":"mt-3","children":["$","$L2a",null,{"recent":"$2:props:children:1:props:children:2:props:children:props:children:props:children:0:props:recent","subscription":{"status":"本机演示","label":"邮件订阅 · 本机演示","shortLabel":"邮件·本机演示","description":"邮箱只保存在当前浏览器，不会发送邮件。"}}]}]]}],[["$","nav","浏览",{"aria-label":"浏览","children":[["$","p",null,{"className":"meta-label","children":"浏览"}],["$","ul",null,{"className":"mt-3 space-y-2","children":[["$","li","/posts",{"children":["$","$L29",null,{"href":"/posts","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["全部文章",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}],["$","li","/murmurs",{"children":["$","$L29",null,{"href":"/murmurs","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["碎碎念",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}],["$","li","/projects",{"children":"$L2b"}],"$L2c"]}]]}],"$L2d","$L2e"]]}],"$L2f"]}]}]
+30:I[42080,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"TocProvider"]
+31:I[40919,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"ScrollProgress"]
+32:I[15685,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"ReadingPosition"]
+33:"ScrollToTopOnMount"
+34:I[99654,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"$33"]
+35:"ArticleTextTransition"
+36:I[86057,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"$35"]
+37:"ReturnToPostsLink"
+38:I[67788,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"$37"]
+39:I[62015,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"ArticleCover"]
+2b:["$","$L29",null,{"href":"/projects","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["项目",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]
+2c:["$","li","/links",{"children":["$","$L29",null,{"href":"/links","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["友联",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}]
+2d:["$","nav","跟进",{"aria-label":"跟进","children":[["$","p",null,{"className":"meta-label","children":"跟进"}],["$","ul",null,{"className":"mt-3 space-y-2","children":[["$","li","/feed.xml",{"children":["$","$L29",null,{"href":"/feed.xml","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["RSS 订阅",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}],["$","li","/subscribe",{"children":["$","$L29",null,{"href":"/subscribe","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["邮件订阅 · 本机演示",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}],["$","li","/bookmarks",{"children":["$","$L29",null,{"href":"/bookmarks","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["我的收藏",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}]]}]]}]
+2e:["$","nav","关于",{"aria-label":"关于","children":[["$","p",null,{"className":"meta-label","children":"关于"}],["$","ul",null,{"className":"mt-3 space-y-2","children":[["$","li","/about",{"children":["$","$L29",null,{"href":"/about","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["关于作者",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}],["$","li","/changelog",{"children":["$","$L29",null,{"href":"/changelog","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["更新日志",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}],["$","li","/contact",{"children":["$","$L29",null,{"href":"/contact","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["联系与合作",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}],["$","li","/privacy",{"children":["$","$L29",null,{"href":"/privacy","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["隐私与数据",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}],["$","li","/dashboard",{"children":["$","$L29",null,{"href":"/dashboard","className":"group inline-flex min-h-9 items-center gap-1 py-1 text-sm text-muted transition-colors hover:text-ink sm:min-h-0 sm:py-0","children":["内容概览",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-up-right size-3 opacity-0 transition-opacity group-hover:opacity-100","aria-hidden":"true","children":[["$","path","1tivn9",{"d":"M7 7h10v10"}],["$","path","1vkiza",{"d":"M7 17 17 7"}],"$undefined"]}]]}]}]]}]]}]
+2f:["$","div",null,{"className":"mt-10 flex flex-col gap-2 border-t border-hairline pt-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between","children":[["$","p",null,{"children":["© ",2026," ","煮雪话河山"," · 内容按 CC BY-NC-SA 4.0 授权"]}],["$","p",null,{"className":"text-xs tracking-wide","children":["RSS 可用 · ","邮件订阅 · 本机演示"]}]]}]
+10:[["$","$L30","6e3d8d51",{"items":[{"id":"什么是git","text":"什么是Git?","level":2},{"id":"git基础知识","text":"Git基础知识","level":2},{"id":"分支","text":"分支","level":2},{"id":"文件和提交","text":"文件和提交","level":2},{"id":"git的优势","text":"Git的优势","level":2},{"id":"同时开发","text":"同时开发","level":3},{"id":"更快的版本","text":"更快的版本","level":3},{"id":"内置集成","text":"内置集成","level":3},{"id":"强大的社区支持","text":"强大的社区支持","level":3},{"id":"git与任何团队合作","text":"Git与任何团队合作","level":3},{"id":"拉取请求","text":"拉取请求","level":3},{"id":"分支策略","text":"分支策略","level":3},{"id":"常用git命令清单","text":"常用Git命令清单","level":2},{"id":"创建仓库命令","text":"创建仓库命令","level":2},{"id":"配置","text":"配置","level":2},{"id":"增加删除文件","text":"增加/删除文件","level":2},{"id":"代码提交","text":"代码提交","level":2},{"id":"分支-1","text":"分支","level":2},{"id":"标签","text":"标签","level":2},{"id":"查看信息和历史","text":"查看信息和历史","level":2},{"id":"远程同步","text":"远程同步","level":2},{"id":"撤销","text":"撤销","level":2},{"id":"其他","text":"其他","level":2}],"children":[["$","$L31",null,{}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"Git基础命令速查表：简明指南\",\"description\":\"从创建仓库到撤销提交，按手头的任务查找 Git 命令和参数。\",\"datePublished\":\"2023-09-25T23:53:30.000Z\",\"dateModified\":\"2023-09-25T23:53:30.000Z\",\"author\":{\"@type\":\"Person\",\"name\":\"煮雪话河山\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"煮雪话河山\"},\"mainEntityOfPage\":\"https://blog.zhuux.cn/posts/6e3d8d51\",\"keywords\":\"git, tutorial, repost\",\"inLanguage\":\"zh-CN\"}"}}],["$","$L32",null,{"slug":"6e3d8d51"}],["$","$L34",null,{}],["$","$L36",null,{"slug":"6e3d8d51"}],["$","div",null,{"className":"shell","children":["$","div",null,{"data-print-article":true,"className":"grid gap-10 lg:grid-cols-[minmax(0,1fr)_248px] lg:gap-12","children":[["$","article",null,{"className":"min-w-0","children":[["$","header",null,{"className":"border-b border-hairline pb-7 sm:pb-8","children":[["$","nav",null,{"data-print-hide":true,"aria-label":"面包屑","className":"flex flex-wrap items-center gap-1.5","children":[["$","$L38",null,{"slug":"6e3d8d51","bookmarkChildren":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left size-4 transition-transform duration-200 group-hover:-translate-x-0.5","aria-hidden":true,"children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}],"我的收藏"],"className":"group inline-flex min-h-10 items-center gap-1.5 rounded-[9px] border border-hairline bg-surface px-3.5 text-[13px] font-medium text-ink transition-[background-color,border-color,transform] duration-200 hover:border-hairline-strong hover:bg-surface-strong active:scale-[0.98]","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left size-4 transition-transform duration-200 group-hover:-translate-x-0.5","aria-hidden":true,"children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}],"全部文章"]}],["$","span",null,{"aria-hidden":true,"className":"px-0.5 text-[12px] text-muted/40","children":"/"}],["$","$L29",null,{"href":"/posts?cat=git","className":"inline-flex min-h-10 items-center rounded-[9px] px-2.5 font-mono text-[13px] tracking-[0.01em] text-signal-ink transition-colors hover:bg-signal/[0.07]","children":"Git"}],false]}],["$","$L39",null,{"src":"https://img.cent1pedee.top/img/git1.png","slug":"6e3d8d51","label":"Git","className":"mt-5 aspect-[1200/630] w-full rounded-[var(--radius-card)] border border-hairline object-cover"}],["$","h1",null,{"data-article-title":true,"id":"$undefined","className":"mt-4 max-w-none text-balance text-[clamp(1.75rem,4vw,2.5rem)] font-semibold leading-[1.15] tracking-[-0.02em] text-ink sm:max-w-[26ch]","children":"Git基础命令速查表：简明指南"}],["$","p",null,{"data-article-summary":true,"className":"mt-3.5 max-w-[62ch] text-[15px] leading-relaxed text-muted","children":"从创建仓库到撤销提交，按手头的任务查找 Git 命令和参数。"}],["$","div",null,{"className":"mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[12px] text-muted","children":["$L3a","$L3b","$L3c","$undefined"]}],"$undefined","$L3d","$L3e"]}],false,null,"$L3f","$L40","$L41","$L42","$L43"]}],"$L44"]}]}]]}]]
+45:I[42080,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"TocMobile"]
+46:I[67077,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"ReadingSettings"]
+4a:I[33883,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"ArticleActions"]
+4b:I[44664,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"ArticleCardLink"]
+4c:I[94735,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"PostCard"]
+4d:I[199,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"FavoriteButton"]
+4e:I[781,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"Comments"]
+4f:I[42080,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"Toc"]
+50:I[11199,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"SpotlightCard"]
+3a:["$","span",null,{"className":"inline-flex items-center gap-1.5","children":["$","span",null,{"className":"font-medium text-ink","children":"煮雪话河山"}]}]
+3b:["$","span",null,{"className":"inline-flex items-center gap-1.5 font-mono","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-calendar-days size-3.5","aria-hidden":true,"children":[["$","path","1cmpym",{"d":"M8 2v4"}],["$","path","4m81vk",{"d":"M16 2v4"}],["$","rect","1hopcy",{"width":"18","height":"18","x":"3","y":"4","rx":"2"}],["$","path","8toen8",{"d":"M3 10h18"}],["$","path","6423bh",{"d":"M8 14h.01"}],["$","path","1etili",{"d":"M12 14h.01"}],["$","path","1gbofw",{"d":"M16 14h.01"}],["$","path","lrp35t",{"d":"M8 18h.01"}],["$","path","mhygvu",{"d":"M12 18h.01"}],["$","path","kzsmim",{"d":"M16 18h.01"}],"$undefined"]}],"2023-09-26"]}]
+3c:["$","span",null,{"className":"inline-flex items-center gap-1.5 font-mono","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-clock3 lucide-clock-3 size-3.5","aria-hidden":true,"children":[["$","path","135r8i",{"d":"M12 6v6h4"}],["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],"$undefined"]}],17," 分钟 · ",3350," 字"]}]
+3d:["$","div",null,{"className":"mt-4 flex flex-wrap gap-1.5","children":[["$","$L29","git",{"href":"/posts?tag=git","className":"inline-flex min-h-8 items-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-signal/70 sm:min-h-0","children":["$","span",null,{"data-slot":"badge","className":"inline-flex items-center gap-1 border tracking-[0.01em] border-hairline bg-surface-sunken text-muted max-w-full rounded-full px-2.5 py-1 text-[11.5px] font-normal transition-colors hover:border-signal/40 hover:text-signal-ink sm:py-0.5 sm:text-[11px]","children":["#","Git"]}]}],["$","$L29","tutorial",{"href":"/posts?tag=tutorial","className":"inline-flex min-h-8 items-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-signal/70 sm:min-h-0","children":["$","span",null,{"data-slot":"badge","className":"inline-flex items-center gap-1 border tracking-[0.01em] border-hairline bg-surface-sunken text-muted max-w-full rounded-full px-2.5 py-1 text-[11.5px] font-normal transition-colors hover:border-signal/40 hover:text-signal-ink sm:py-0.5 sm:text-[11px]","children":["#","教程"]}]}],["$","$L29","repost",{"href":"/posts?tag=repost","className":"inline-flex min-h-8 items-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-signal/70 sm:min-h-0","children":["$","span",null,{"data-slot":"badge","className":"inline-flex items-center gap-1 border tracking-[0.01em] border-hairline bg-surface-sunken text-muted max-w-full rounded-full px-2.5 py-1 text-[11.5px] font-normal transition-colors hover:border-signal/40 hover:text-signal-ink sm:py-0.5 sm:text-[11px]","children":["#","转载"]}]}]]}]
+3e:["$","div",null,{"data-print-hide":true,"className":"mt-5 flex flex-wrap items-center gap-2","children":[["$","$L45",null,{}],["$","$L46",null,{}],["$","$L29",null,{"href":"/contact","className":"inline-flex h-9 items-center gap-1.5 rounded-[10px] border border-hairline bg-surface px-3 text-xs text-muted backdrop-blur-xl transition-colors hover:text-ink","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-mail size-3.5","aria-hidden":"true","children":[["$","path","132q7q",{"d":"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"}],["$","rect","izxlao",{"x":"2","y":"4","width":"20","height":"16","rx":"2"}],"$undefined"]}]," 反馈与纠错"]}]]}]
+47:T7e8c,<p>Git部分基础知识转载自<a href="https://learn.microsoft.com/zh-cn/devops/develop/git/what-is-git">Microsoft DevOps 什么是Git?</a></p>
+<hr>
+<h2 id="什么是git"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#什么是git">#</a>什么是Git?</h2>
+<p>Git 已成为版本控制的全球标准。 那么，它到底是什么？</p>
+<p>Git 是分布式版本控制系统，这意味着项目的本地克隆是完整的版本控制存储库。 通过这些功能齐全的本地存储库，无论脱机还是远程都能轻松工作。 开发人员在本地提交工作，然后将存储库的副本与服务器上的副本同步。 这种范例不同于集中式版本控制，后者要求客户端必须先与服务器同步代码，然后才能创建新版代码。</p>
+<p>Git 的灵活性和受欢迎程度使其成为任何团队的绝佳选择。 许多开发人员和大学毕业生已经知道如何使用 Git。 Git 的用户社区已创建资源来训练开发人员和 Git 的受欢迎程度，以便在需要时轻松获取帮助。 几乎每个开发环境都有 Git 支持和 Git 命令行工具在每个主要操作系统上实现。</p>
+<h2 id="git基础知识"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#git基础知识">#</a>Git基础知识</h2>
+<p>每次保存工作时，Git 都会创建提交。 提交是某个时间点所有文件的快照。 如果文件未从一个提交更改为下一个提交，Git 将使用以前存储的文件。 此设计不同于存储文件的初始版本并随时间推移保留增量记录的其他系统。</p>
+<p>提交创建指向其他提交的链接，形成开发历史记录的图。 可以将代码还原到以前的提交，检查文件如何从一个提交更改为下一个提交，并查看更改的位置和时间等信息。 提交通过提交内容的唯一加密哈希在 Git 中标识。 由于所有内容都经过哈希处理，因此在未检测到 Git 的情况下无法进行更改、丢失信息或损坏文件。</p>
+<h2 id="分支"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#分支">#</a>分支</h2>
+<p>每个开发人员将更改保存到自己的本地代码存储库。 因此，根据同一提交，可能会进行许多不同的更改。 Git 提供了用于隔离更改并在以后将它们重新合并在一起的工具。 分支是用于工作的轻型指针，可管理此分离。 在分支中创建的工作完成后，可以合并回团队的主分支（或主干）。</p>
+<h2 id="文件和提交"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#文件和提交">#</a>文件和提交</h2>
+<p>Git 中的文件处于以下三种状态之一：已修改、暂存或提交。 首次修改文件时，更改仅存在于工作目录中。 它们尚不属于提交或开发历史记录。 开发人员必须 暂存 提交中要包含的已更改文件。 暂存区域包含下一个提交中要包括的所有更改。 开发人员对暂存文件感到满意后，文件将打包为 提交 ，其中包含描述更改的内容的消息。 此提交将成为开发历史记录的一部分。</p>
+<p>暂存允许开发人员选择要在提交中保存的文件更改，以便将大型更改分解为一系列较小的提交。 通过减少提交范围，可以更轻松地查看提交历史记录以查找特定文件更改。</p>
+<h2 id="git的优势"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#git的优势">#</a>Git的优势</h2>
+<h3 id="同时开发"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#同时开发">#</a>同时开发</h3>
+<p>每个人都有自己的本地代码副本，并且可以在自己的分支上同时工作。 Git 脱机工作，因为几乎所有操作都是本地操作。</p>
+<h3 id="更快的版本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#更快的版本">#</a>更快的版本</h3>
+<p>分支允许灵活且同时进行开发。 主分支包含发布的稳定、高质量的代码。 功能分支包含正在进行的工作，这些工作在完成后合并到主分支中。 通过将发布分支与正在进行的开发分开，可以更轻松地管理稳定的代码并更快地交付更新。</p>
+<h3 id="内置集成"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#内置集成">#</a>内置集成</h3>
+<p>由于它的受欢迎程度，Git 集成到大多数工具和产品中。 每个主要 IDE 都有内置的 Git 支持，许多工具都支持持续集成、持续部署、自动测试、工作项跟踪、指标和报告功能与 Git 集成。 此集成简化了日常工作流。</p>
+<h3 id="强大的社区支持"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#强大的社区支持">#</a>强大的社区支持</h3>
+<p>Git 是开源的，已成为版本控制的事实标准。 团队利用的工具和资源并不短缺。 与其他版本控制系统相比，社区对 Git 的支持量使得在需要时可以轻松获取帮助。</p>
+<h3 id="git与任何团队合作"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#git与任何团队合作">#</a>Git与任何团队合作</h3>
+<p>通过鼓励协作、强制实施策略、自动化流程以及提高工作的可见性和可追溯性，将 Git 与源代码管理工具配合使用可以提高团队的工作效率。 团队可以针对各个工具进行版本控制、工作项跟踪以及持续集成和部署。 或者，他们可以选择一个解决方案，例如<a href="https://github.com/">GitHub</a>或<a href="https://azure.microsoft.com/zh-cn/products/devops/repos/">Azure DevOps</a> ，该解决方案支持所有这些任务。</p>
+<h3 id="拉取请求"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#拉取请求">#</a>拉取请求</h3>
+<p>在将代码更改合并到主分支之前，请使用<a href="https://learn.microsoft.com/zh-cn/devops/develop/git/git-pull-requests">拉取请求</a>与团队讨论代码更改。 拉取请求中的讨论对于确保代码质量并提高团队的知识非常重要。 GitHub 和 Azure DevOps 等平台提供了丰富的拉取请求体验，开发人员可以浏览文件更改、留下批注、检查提交、查看生成和投票以批准代码。</p>
+<h3 id="分支策略"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#分支策略">#</a>分支策略</h3>
+<p>Teams 可以将 GitHub 和 Azure DevOps 配置为在整个团队中强制实施一致的工作流和流程。 他们可以设置<a href="https://learn.microsoft.com/zh-cn/azure/devops/repos/git/branch-policies?view=azure-devops&#x26;tabs=browser">分支策略</a>，以确保拉取请求满足完成前的要求。 分支策略通过防止直接推送、要求审阅者并确保干净生成来保护重要分支。</p>
+<h2 id="常用git命令清单"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#常用git命令清单">#</a>常用Git命令清单</h2>
+<p>在开始使用Git之前，我们需要先安装Git软件。Git是一个分布式版本控制系统，支持在Linux/Unix、Solaris、Mac和Windows等多个平台上运行。</p>
+<p>你可以从git-scm.com/downloads这个网站下载适合你操作系统的Git安装包。如果你的系统是Windows，你可以访问npm.taobao.org/mirrors/git来下载安装Git。安装Git后，你还需要进行一些配置来使其正常工作。</p>
+<p>以上是使用Git前需要安装Git软件的概述，具体的安装和配置过程可以参考菜鸟教程（runoob.com）上的相关指南。</p>
+<p>以下Git命令转载自稀土掘金<a href="https://juejin.cn/post/7133507623399194661#heading-4"><strong>奇想派</strong></a>，侵权请联系站长删除。</p>
+<h2 id="创建仓库命令"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#创建仓库命令">#</a>创建仓库命令</h2>
+<ul>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git init</span></span></code></span>: 初始化仓库就是在当前目录下创建一个.git目录，用于存储Git所需的元数据和文件版本记录。该目录包含了objects、refs/head、refs/tags和模板文件等基本部分。</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git clone [url]</span></span></code></span>: 拷贝一份远程仓库，也就是下载一个项目和它的整个代码历史。</p>
+</li>
+</ul>
+<h2 id="配置"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#配置">#</a>配置</h2>
+<ul>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git config --list</span></span></code></span>: 显示当前的Git配置</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git config -e [--global]</span></span></code></span>: 编辑Git配置文件</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git config [--global] user.name "[name]" / git config [--global] user.email "[email address]"</span></span></code></span>: 设置提交代码时的用户信息</p>
+</li>
+</ul>
+<h2 id="增加删除文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#增加删除文件">#</a>增加/删除文件</h2>
+<ul>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git add [file1] [file2] ...</span></span></code></span>: 添加指定文件到暂存区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git add [dir]</span></span></code></span>: 添加指定目录到暂存区，包括子目录</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git add .</span></span></code></span>: 添加当前目录的所有文件到暂存区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git add -p</span></span></code></span>: 添加每个变化前，都会要求确认，对于同一个文件的多处变化，可以实现分次提交</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git rm [file1] [file2] ...</span></span></code></span>: 删除工作区文件，并且将这次删除放入暂存区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git rm --cached [file]</span></span></code></span>: 停止追踪指定文件，但该文件会保留在工作区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git mv [file-original] [file-renamed]</span></span></code></span>: 改名文件，并且将这个改名放入暂存区</p>
+</li>
+</ul>
+<h2 id="代码提交"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#代码提交">#</a>代码提交</h2>
+<ul>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git commit -m [message]</span></span></code></span>: 提交暂存区到仓库区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git commit [file1] [file2] ... -m [message]</span></span></code></span>: 提交暂存区的指定文件到仓库区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git commit -a</span></span></code></span>: 提交工作区自上次commit之后的变化，直接到仓库区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git commit -v</span></span></code></span>: 提交时显示所有diff信息</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git commit --amend -m [message]</span></span></code></span>: 使用一次新的commit，替代上一次提交。如果代码没有任何新变化，则用来改写上一次commit的提交信息</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git commit --amend [file1] [file2] ...</span></span></code></span>: 重做上一次commit，并包括指定文件的新变化</p>
+</li>
+</ul>
+<h2 id="分支-1"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#分支-1">#</a>分支</h2>
+<ul>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git branch</span></span></code></span>: 列出所有本地分支</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git branch -r</span></span></code></span>: 列出所有远程分支</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git branch -a</span></span></code></span>: 列出所有本地分支和远程分支</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git branch [branch-name]</span></span></code></span>: 新建一个分支，但依然停留在当前分支</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git checkout -b [branch]</span></span></code></span>: 新建一个分支，并切换到该分支</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git branch [branch] [commit]</span></span></code></span>: 新建一个分支，指向指定commit</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git branch --track [branch] [remote-branch]</span></span></code></span>: 新建一个分支，与指定的远程分支建立追踪关系</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git checkout [branch-name]</span></span></code></span>: 切换到指定分支，并更新工作区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git checkout -</span></span></code></span>: 切换到上一个分支</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git branch --set-upstream [branch] [remote-branch]</span></span></code></span>: 建立追踪关系，在现有分支与指定的远程分支之间</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git merge [branch]</span></span></code></span>: 合并指定分支到当前分支</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git cherry-pick [commit]</span></span></code></span>: 选择一个commit，合并进当前分支</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git branch -d [branch-name]</span></span></code></span>: 删除分支</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git push origin --delete [branch-name] 或 git branch -dr [remote/branch]</span></span></code></span>: 删除远程分支</p>
+</li>
+</ul>
+<h2 id="标签"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#标签">#</a>标签</h2>
+<ul>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git tag</span></span></code></span>: 列出所有tag</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git tag [tag]</span></span></code></span>: 新建一个tag在当前commit</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git tag [tag] [commit]</span></span></code></span>: 新建一个tag在指定commit</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git tag -d [tag]</span></span></code></span>: 删除本地tag</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git push origin :refs/tags/[tagName]</span></span></code></span>: 删除远程tag</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git show [tag]</span></span></code></span>: 查看tag信息</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git push [remote] [tag]</span></span></code></span>: 提交指定tag</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git push [remote] --tags</span></span></code></span>: 	提交所有tag</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git checkout -b [branch] [tag]</span></span></code></span>: 新建一个分支，指向某个tag</p>
+</li>
+</ul>
+<h2 id="查看信息和历史"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#查看信息和历史">#</a>查看信息和历史</h2>
+<ul>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git status</span></span></code></span>: 显示有变更的文件</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git log</span></span></code></span>: 显示当前分支的版本历史</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git log --stat</span></span></code></span>: 显示commit历史，以及每次commit发生变更的文件</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git log -S [keyword]</span></span></code></span>: 搜索提交历史，根据关键词</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git log [tag] HEAD --pretty=format:%s</span></span></code></span>: 显示某个commit之后的所有变动，每个commit占据一行</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git log [tag] HEAD --grep feature</span></span></code></span>: 显示某个commit之后的所有变动，其"提交说明"必须符合搜索条件</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git log --follow [file] 或 git whatchanged [file]</span></span></code></span>: 显示某个文件的版本历史，包括文件改名</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git log -p [file]</span></span></code></span>: 显示指定文件相关的每一次diff</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git log -5 --pretty --oneline</span></span></code></span>: 显示过去5次提交</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git shortlog -sn</span></span></code></span>: 显示所有提交过的用户，按提交次数排序</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git blame [file]</span></span></code></span>: 显示指定文件是什么人在什么时间修改过</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git diff</span></span></code></span>: 显示暂存区和工作区的差异</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git diff --cached [file]</span></span></code></span>: 显示暂存区和上一个commit的差异</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git diff HEAD</span></span></code></span>: 显示工作区与当前分支最新commit之间的差异</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git diff [first-branch]...[second-branch]</span></span></code></span>: 显示两次提交之间的差异</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git diff --shortstat "@{0 day ago}"</span></span></code></span>: 显示今天你写了多少行代码</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git show [commit]</span></span></code></span>: 显示某次提交的元数据和内容变化</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git show --name-only [commit]</span></span></code></span>: 显示某次提交发生变化的文件</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git show [commit]:[filename]</span></span></code></span>: 显示某次提交时，某个文件的内容</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git reflog</span></span></code></span>: 显示当前分支的最近几次提交</p>
+</li>
+</ul>
+<h2 id="远程同步"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#远程同步">#</a>远程同步</h2>
+<ul>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git fetch [remote]</span></span></code></span>: 下载远程仓库的所有变动（远程新增或删除分支都能显示）</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git remote -v</span></span></code></span>: 显示所有远程仓库</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git config [--global] user.name "[name]" / git config [--global] user.email "[email address]"</span></span></code></span>: 设置提交代码时的用户信息</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git remote show [remote]</span></span></code></span>: 显示某个远程仓库的信息</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git remote add [shortname] [url]</span></span></code></span>: 增加一个新的远程仓库，并命名</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git pull [remote] [branch]</span></span></code></span>: 取回远程仓库的变化，并与本地分支合并</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git push [remote] [branch]</span></span></code></span>: 上传本地指定分支到远程仓库</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git push [remote] --force</span></span></code></span>: 强行推送当前分支到远程仓库，即使有冲突</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git push [remote] --all</span></span></code></span>: 推送所有分支到远程仓库</p>
+</li>
+</ul>
+<h2 id="撤销"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#撤销">#</a>撤销</h2>
+<ul>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git checkout [file]</span></span></code></span>: 恢复暂存区的指定文件到工作区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git checkout [commit] [file]</span></span></code></span>: 恢复某个commit的指定文件到暂存区和工作区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git checkout .</span></span></code></span>: 恢复暂存区的所有文件到工作区</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git reset [file]</span></span></code></span>: 重置暂存区的指定文件，与上一次commit保持一致，但工作区不变</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git reset --hard</span></span></code></span>: 重置暂存区与工作区，与上一次commit保持一致</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git reset [commit]</span></span></code></span>: 重置当前分支的指针为指定commit，同时重置暂存区，但工作区不变</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git reset --hard [commit]</span></span></code></span>: 重置当前分支的HEAD为指定commit，同时重置暂存区和工作区，与指定commit一致</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git reset --keep [commit]</span></span></code></span>: 重置当前HEAD为指定commit，但保持暂存区和工作区不变</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git revert [commit]</span></span></code></span>: 新建一个commit，用来撤销指定commit。后者的所有变化都将被前者抵消，并且应用到当前分支</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git stash</span></span></code></span>: 暂时将未提交的变化移除，稍后再移入</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git stash pop</span></span></code></span>: 暂时将未提交的变化移除，稍后再移入</p>
+</li>
+</ul>
+<h2 id="其他"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#其他">#</a>其他</h2>
+<ul>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git archive</span></span></code></span>: 生成一个可供发布的压缩包</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git repack</span></span></code></span>: 打包未归档文件</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git count-objects</span></span></code></span>: 计算解包的对象数量</p>
+</li>
+<li>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>git help 或 git --help</span></span></code></span>: Git帮助，查看git相关命令，如果想看某个特定命令的具体细节，可使用git [命令] --help,如 git commit --help 表示查看提交相关命令的帮助</p>
+</li>
+</ul>3f:["$","div",null,{"className":"mt-8","children":[["$","div",null,{"id":"article-root","tabIndex":0,"className":"prose-editorial","dangerouslySetInnerHTML":{"__html":"$47"}}],"$L48","$L49"]}]
+40:["$","div",null,{"data-print-hide":true,"className":"mt-10","children":["$","$L4a",null,{"slug":"6e3d8d51","title":"Git基础命令速查表：简明指南","summary":"从创建仓库到撤销提交，按手头的任务查找 Git 命令和参数。"}]}]
+41:["$","nav",null,{"data-print-hide":true,"aria-label":"相邻文章","className":"mt-8 grid gap-3 sm:grid-cols-2","children":[["$","$L29",null,{"href":"/posts/c375037e","className":"group glass-card flex flex-col justify-between gap-2 rounded-[var(--radius-card)] p-4 outline-none focus-visible:ring-2 focus-visible:ring-signal/70","children":[["$","span",null,{"aria-hidden":true,"className":"glass-card-sheen"}],["$","span",null,{"className":"relative inline-flex items-center gap-1.5 font-mono text-[10.5px] text-muted","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left size-3 transition-transform duration-200 group-hover:-translate-x-0.5 group-hover:text-signal-ink","aria-hidden":true,"children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}],"上一篇 · ","2023-09-13"]}],["$","span",null,{"className":"relative line-clamp-2 text-[14px] font-medium leading-snug text-ink transition-colors group-hover:text-signal-ink","children":"快速部署AList到云服务器：Docker的最佳实践"}]]}],["$","$L29",null,{"href":"/posts/f730aac1","className":"group glass-card flex flex-col justify-between gap-2 rounded-[var(--radius-card)] p-4 text-right outline-none focus-visible:ring-2 focus-visible:ring-signal/70","children":[["$","span",null,{"aria-hidden":true,"className":"glass-card-sheen"}],["$","span",null,{"className":"relative inline-flex items-center justify-end gap-1.5 font-mono text-[10.5px] text-muted","children":["下一篇 · ","2023-10-21",["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-right size-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-signal-ink","aria-hidden":true,"children":[["$","path","1ays0h",{"d":"M5 12h14"}],["$","path","xquz4c",{"d":"m12 5 7 7-7 7"}],"$undefined"]}]]}],["$","span",null,{"className":"relative line-clamp-2 text-[14px] font-medium leading-snug text-ink transition-colors group-hover:text-signal-ink","children":"Hexo美化：自适应切换渐进式加载首页图"}]]}]]}]
+42:["$","section",null,{"data-print-hide":true,"aria-labelledby":"related-title","className":"mt-14","children":[["$","div",null,{"className":"flex items-center gap-3","children":[["$","h2",null,{"id":"related-title","className":"inline-flex items-center","children":["$","span",null,{"data-slot":"badge","className":"inline-flex items-center gap-1 border tracking-[0.01em] transition-colors border-signal/45 bg-signal/10 text-signal-ink rounded-full px-3 py-0.5 text-[11px]","children":"接着读"}]}],["$","span",null,{"aria-hidden":true,"className":"h-px flex-1 bg-gradient-to-r from-hairline-strong via-hairline to-transparent"}],["$","span",null,{"className":"font-mono text-[10.5px] uppercase tracking-[0.14em] text-muted/75","children":"RELATED · 相关推荐"}]]}],["$","div",null,{"className":"mt-4 grid gap-4 sm:grid-cols-2","children":[["$","$L4b","9374da7d",{"slug":"9374da7d","label":"Hexo","className":"h-full","children":["$","$L4c",null,{"headingLevel":3,"post":{"slug":"9374da7d","title":"Hexo零成本方案：搭建Umami统计工具","summary":"创建数据库，在 Vercel 部署 Umami，再为 Hexo 博客接入访问统计。","date":"2024-08-31T21:26:00.000Z","updated":"$undefined","updateNote":"$undefined","readingMinutes":3,"category":{"slug":"hexo","name":"Hexo"},"tags":[{"slug":"hexo","name":"Hexo"},{"slug":"umami","name":"Umami"},{"slug":"tutorial","name":"教程"}],"archived":false,"seriesTitle":"$undefined","seriesOrder":"$undefined","cover":"https://icdn.amarea.cn/upload/2022/04/625f01b68d30d.jpg","featured":false,"views":null},"reason":"同标签 · 教程","className":"h-full","footerExtra":["$","$L4d",null,{"slug":"9374da7d","title":"Hexo零成本方案：搭建Umami统计工具"}]}]}],["$","$L4b","c375037e",{"slug":"c375037e","label":"Docker","className":"h-full","children":["$","$L4c",null,{"headingLevel":3,"post":{"slug":"c375037e","title":"快速部署AList到云服务器：Docker的最佳实践","summary":"用 1Panel 在云服务器安装 AList，配置反向代理并启用 HTTPS。","date":"2023-09-12T20:34:42.000Z","updated":"$undefined","updateNote":"$undefined","readingMinutes":11,"category":{"slug":"docker","name":"Docker"},"tags":[{"slug":"docker","name":"Docker"},{"slug":"alist","name":"AList"},{"slug":"tutorial","name":"教程"}],"archived":false,"seriesTitle":"$undefined","seriesOrder":"$undefined","cover":"https://img.cent1pedee.top/img/docker1.jpg","featured":false,"views":null},"reason":"同标签 · 教程","className":"h-full","footerExtra":["$","$L4d",null,{"slug":"c375037e","title":"快速部署AList到云服务器：Docker的最佳实践"}]}]}],["$","$L4b","2b7ee90",{"slug":"2b7ee90","label":"Docker","className":"h-full","children":["$","$L4c",null,{"headingLevel":3,"post":{"slug":"2b7ee90","title":"逐步学习Docker部署和容器管理","summary":"从运行第一个 Docker 容器开始，练习配置网络、挂载数据卷和编排多个服务。","date":"2023-09-09T11:33:52.000Z","updated":"$undefined","updateNote":"$undefined","readingMinutes":15,"category":{"slug":"docker","name":"Docker"},"tags":[{"slug":"docker","name":"Docker"},{"slug":"tutorial","name":"教程"}],"archived":false,"seriesTitle":"$undefined","seriesOrder":"$undefined","cover":"https://img.cent1pedee.top/img/docker5.jpg","featured":false,"views":null},"reason":"同标签 · 教程","className":"h-full","footerExtra":["$","$L4d",null,{"slug":"2b7ee90","title":"逐步学习Docker部署和容器管理"}]}]}],["$","$L4b","4e8dad09",{"slug":"4e8dad09","label":"转载","className":"h-full","children":["$","$L4c",null,{"headingLevel":3,"post":{"slug":"4e8dad09","title":"垃圾代码书写准则","summary":"从一组故意写反的示例里，看出哪些命名、缩进和错误处理习惯会给维护添麻烦。","date":"2023-09-02T01:45:23.000Z","updated":"$undefined","updateNote":"$undefined","readingMinutes":7,"category":{"slug":"repost","name":"转载"},"tags":[{"slug":"repost","name":"转载"}],"archived":false,"seriesTitle":"$undefined","seriesOrder":"$undefined","cover":"https://img.cent1pedee.top/img/shitcode.png","featured":false,"views":null},"reason":"同标签 · 转载","className":"h-full","footerExtra":["$","$L4d",null,{"slug":"4e8dad09","title":"垃圾代码书写准则"}]}]}]]}]]}]
+43:["$","$L4e",null,{"configured":false,"email":"62405816@qq.com","title":"Git基础命令速查表：简明指南","repo":"","repoId":"","category":"Announcements","categoryId":"","degradedText":"评论服务未配置（Giscus 需要仓库名与分类 ID）。当前为只读模式，正文、目录与分享不受影响。"}]
+44:["$","aside",null,{"data-print-hide":true,"className":"hidden lg:block","children":["$","div",null,{"className":"sticky top-24 space-y-5","children":[["$","$L4f",null,{}],["$","$L50",null,{"as":"div","className":"glass-panel overflow-hidden rounded-[var(--radius-card)] p-4.5","children":[["$","span",null,{"aria-hidden":true,"className":"glass-card-sheen"}],["$","p",null,{"className":"relative font-mono text-[10.5px] uppercase tracking-[0.14em] text-muted","children":"CONTACT · 反馈与联系"}],["$","p",null,{"className":"relative mt-2.5 text-xs leading-relaxed text-muted","children":"文中错误、版本失效或合作意向，都可以联系作者。"}],["$","$L29",null,{"href":"/contact","className":"relative mt-3.5 inline-flex h-8 items-center gap-1.5 rounded-full bg-signal px-3.5 text-xs font-medium text-[var(--on-signal)] shadow-[0_6px_16px_-8px_var(--signal)] transition-[filter,transform] duration-200 hover:-translate-y-px hover:brightness-105","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-mail size-3.5","aria-hidden":true,"children":[["$","path","132q7q",{"d":"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"}],["$","rect","izxlao",{"x":"2","y":"4","width":"20","height":"16","rx":"2"}],"$undefined"]}]," 联系作者"]}]]}]]}]}]
+51:I[88147,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"ArticleEnhancer"]
+52:I[99563,["$4","$5","$6","$7","$8","$9","$a","$27","$28"],"SelectionShare"]
+48:["$","$L51",null,{"slug":"6e3d8d51"}]
+49:["$","$L52",null,{"slug":"6e3d8d51","title":"Git基础命令速查表：简明指南","date":"2023-09-25T23:53:30.000Z","author":"煮雪话河山"}]
+16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+53:I[72131,["$4","$5","$6","$7","$8","$9","$a"],"IconMark"]
+13:null
+19:[["$","title","0",{"children":"Git基础命令速查表：简明指南 · 煮雪话河山"}],["$","meta","1",{"name":"description","content":"从创建仓库到撤销提交，按手头的任务查找 Git 命令和参数。"}],["$","meta","2",{"name":"author","content":"煮雪话河山"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","link","5",{"rel":"canonical","href":"https://blog.zhuux.cn/posts/6e3d8d51"}],["$","meta","6",{"property":"og:title","content":"Git基础命令速查表：简明指南"}],["$","meta","7",{"property":"og:description","content":"从创建仓库到撤销提交，按手头的任务查找 Git 命令和参数。"}],["$","meta","8",{"property":"og:url","content":"https://blog.zhuux.cn/posts/6e3d8d51"}],["$","meta","9",{"property":"og:image","content":"https://img.cent1pedee.top/img/git1.png"}],["$","meta","10",{"property":"og:type","content":"article"}],["$","meta","11",{"property":"article:published_time","content":"2023-09-25T23:53:30.000Z"}],["$","meta","12",{"property":"article:modified_time","content":"2023-09-25T23:53:30.000Z"}],["$","meta","13",{"property":"article:author","content":"煮雪话河山"}],["$","meta","14",{"property":"article:tag","content":"git"}],["$","meta","15",{"property":"article:tag","content":"tutorial"}],["$","meta","16",{"property":"article:tag","content":"repost"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"Git基础命令速查表：简明指南"}],["$","meta","19",{"name":"twitter:description","content":"从创建仓库到撤销提交，按手头的任务查找 Git 命令和参数。"}],["$","meta","20",{"name":"twitter:image","content":"https://img.cent1pedee.top/img/git1.png"}],["$","link","21",{"rel":"icon","href":"/favicon.ico?favicon.1nt818prt6una.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","22",{"rel":"icon","href":"/icon.png?icon.3n5heicxy17s-.png","sizes":"64x64","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3xulv510crp5v.png","sizes":"180x180","type":"image/png"}],["$","$L53","24",{}]]

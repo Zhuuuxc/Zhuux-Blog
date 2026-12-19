@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>煮雪话河山 · Vue</title>
+    <link>https://blog.zhuux.cn/</link>
+    <description>如月之恒，如日之升</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 08 Jan 2025 15:41:28 GMT</lastBuildDate>
+    <managingEditor>62405816@qq.com (煮雪话河山)</managingEditor>
+    <atom:link href="https://blog.zhuux.cn/feed/cat/vue.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Vue项目准备工作</title>
+      <link>https://blog.zhuux.cn/posts/517785ce</link>
+      <guid isPermaLink="true">https://blog.zhuux.cn/posts/517785ce</guid>
+      <pubDate>Wed, 08 Jan 2025 15:41:28 GMT</pubDate>
+      <description>检查 Node.js 版本，创建 Vue 应用，整理项目目录并配置代码规范。</description>
+      <content:encoded><![CDATA[<h2 id="安装创建项目"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#安装创建项目">#</a>安装创建项目</h2>
+<h3 id="1-安装nodejs"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1-安装nodejs">#</a>1. 安装Node.js</h3>
+<p>Vue.js依赖于Node.js和npm（Node包管理器）。你可以从<a href="https://nodejs.org/zh-cn">Node.js官网</a>下载并安装最新版本的Node.js，这将同时安装npm。</p>
+<figure><pre><code class="language-bash"># 检查Node.js版本
+node -v
+ 
+# 检查npm版本
+npm -v</code></pre></figure>
+<p>推荐使用<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>pnpm</span></span></code></span>进行后续步骤的安装以及使用，pnpm 本质上就是一个包管理器，这一点跟 npm/yarn 没有区别，但它有两个很关键的优势：</p>
+<ul>
+<li>包安装速度极快</li>
+<li>磁盘空间利用非常高效</li>
+</ul>
+<p>它的安装也非常简单：</p>
+<figure><pre><code class="language-bash">npm i -g pnpm</code></pre></figure>
+<h3 id="2-创建一个vue应用"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2-创建一个vue应用">#</a>2. 创建一个Vue应用</h3>
+<p>确保你安装了最新版本的 <a href="https://nodejs.org/zh-cn">Node.js</a>，并且你的当前工作目录正是打算创建项目的目录。在命令行中运行以下命令：</p>
+<figure><pre><code class="language-bash">pnpm create vue@latest</code></pre></figure>
+<p>这一指令将会安装并执行 <a href="https://github.com/vuejs/create-vue">create-vue</a>，它是 Vue 官方的项目脚手架工具。你将会看到一些诸如 <a href="https://www.tslang.cn/">TypeScript</a> 和测试支持之类的可选功能提示：</p>
+<figure><pre><code class="language-text">✔ Project name: … &#x3C;your-project-name>
+✔ Add TypeScript? … No / Yes
+✔ Add JSX Support? … No / Yes
+✔ Add Vue Router for Single Page Application development? … No / Yes
+✔ Add Pinia for state management? … No / Yes
+✔ Add Vitest for Unit testing? … No / Yes
+✔ Add an End-to-End Testing Solution? … No / Cypress / Nightwatch / Playwright
+✔ Add ESLint for code quality? … No / Yes
+✔ Add Prettier for code formatting? … No / Yes
+✔ Add Vue DevTools 7 extension for debugging? (experimental) … No / Yes
+ 
+Scaffolding project in ./&#x3C;your-project-name>...
+Done.</code></pre></figure>
+<p>在项目被创建后，通过以下步骤安装依赖并启动开发服务器：</p>
+<figure><pre><code class="language-bash">cd &#x3C;your-project-name>
+pnpm install
+pnpm run dev</code></pre></figure>
+<h3 id="3-项目结构"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#3-项目结构">#</a>3. 项目结构</h3>
+<figure><pre><code class="language-text">my-project
+├── node_modules/    # 项目依赖
+├── public/          # 公共资源
+├── src/             # 源代码
+│   ├── api/         # 接口api
+│   ├── assets/      # 静态资源
+│   ├── router/      # Vue路由
+│   ├── components/  # Vue组件
+│   ├── utils/       # 全局工具函数
+│   ├── views/       # 视图文件
+│   ├── App.vue      # 根组件
+│   ├── main.js      # 入口文件
+├── .gitignore       # Git忽略文件
+├── package.json     # 项目配置文件
+├── README.md        # 项目说明文件</code></pre></figure>
+<h2 id="项目配置"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#项目配置">#</a>项目配置</h2>
+<h3 id="1-调整项目目录"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1-调整项目目录">#</a>1. 调整项目目录</h3>
+<p>默认生成的目录结构不满足我们的开发需求，因此需要做一些自定义改动。主要是两个工作：</p>
+<ul>
+<li>删除初始化的默认文件</li>
+<li>修改剩余代码内容</li>
+<li>新增调整我们需要的目录结构</li>
+<li>拷贝初始化资源文件，安装预处理器插件</li>
+</ul>
+<h4 id="11-删除多余文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#11-删除多余文件">#</a>1.1 删除多余文件</h4>
+<h4 id="12-修改文件内容"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#12-修改文件内容">#</a>1.2 修改文件内容</h4>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>src/router/index.js</span></span></code></span></p>
+<figure><pre><code class="language-js">import { createRouter, createWebHistory } from 'vue-router'
+ 
+const router = createRouter({
+  history: createWebHistory(import.meta.env.BASE_URL),
+  routes: []
+})
+ 
+export default router</code></pre></figure>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>src/App.vue</span></span></code></span></p>
+<figure><pre><code class="language-vue">&#x3C;script setup>&#x3C;/script>
+ 
+&#x3C;template>
+  &#x3C;div>
+    &#x3C;router-view>&#x3C;/router-view>
+  &#x3C;/div>
+&#x3C;/template>
+ 
+&#x3C;style scoped>&#x3C;/style></code></pre></figure>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>src/main.js</span></span></code></span></p>
+<figure><pre><code class="language-js">import { createApp } from 'vue'
+import { createPinia } from 'pinia'
+ 
+import App from './App.vue'
+import router from './router'
+ 
+const app = createApp(App)
+ 
+app.use(createPinia())
+app.use(router)
+app.mount('#app')</code></pre></figure>
+<h4 id="13-新增目录-api-utils"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#13-新增目录-api-utils">#</a>1.3 新增目录 /api /utils</h4>
+<h4 id="14-引入样式"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#14-引入样式">#</a>1.4 引入样式</h4>
+<p>将项目需要的全局样式 和 图片文件，复制到 assets 文件夹中,  并将全局样式在main.js中引入</p>
+<figure><pre><code class="language-js">import '@/assets/main.scss'</code></pre></figure>
+<h3 id="2-选择并配置代码风格与规范"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2-选择并配置代码风格与规范">#</a>2. 选择并配置代码风格与规范</h3>
+<p>为了确保团队中的每个开发者都有一致的代码风格，避免低质量代码和不一致的代码格式，配置 <em>ESlint</em> 来检查代码质量并使用 <em>Prittier</em> 自动格式化代码，使用 <em>Husky</em> 来自动触发 Git 提交前的检查。</p>
+<h4 id="21-eslint--prettier-配置代码风格"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#21-eslint--prettier-配置代码风格">#</a>2.1 ESLint &#x26; Prettier 配置代码风格</h4>
+<p><strong>环境同步：</strong></p>
+<ol>
+<li><strong>安装了插件 ESlint，开启保存自动修复</strong></li>
+<li><strong>禁用了插件 Prettier，并关闭保存自动格式化</strong></li>
+</ol>
+<figure><pre><code class="language-jsx">// ESlint插件 + Vscode配置 实现自动格式化修复
+"editor.codeActionsOnSave": {
+    "source.fixAll": 'always'
+},
+"editor.formatOnSave": false,</code></pre></figure>
+<p><strong>配置文件 eslint.config.js</strong></p>
+<ol>
+<li>
+<p>Prettier 风格配置 <a href="https://prettier.io/docs/en/options.html">https://prettier.io</a></p>
+<ul>
+<li>单引号</li>
+<li>不使用分号</li>
+<li>每行宽度至多80字符</li>
+<li>不加对象|数组最后逗号</li>
+<li>换行符号不限制（win mac 不一致）</li>
+</ul>
+</li>
+<li>
+<p>vue组件名称多单词组成（忽略index.vue）</p>
+</li>
+<li>
+<p>props解构（关闭）</p>
+</li>
+</ol>
+<figure><pre><code class="language-jsx">    rules: {
+      'prettier/prettier': [
+        'warn',
+        {
+          singleQuote: true, // 单引号
+          semi: false, // 无分号
+          printWidth: 100, // 每行宽度至多 100 字符
+          trailingComma: 'none', // 不加对象/数组最后的逗号
+          endOfLine: 'auto' // 换行符自动检测（Windows 和 Unix 系统兼容）
+        }
+      ],
+      'vue/multi-word-component-names': [
+        'warn',
+        {
+          ignores: ['index'] // 忽略 index.vue 的多词名称校验
+        }
+      ],
+      'vue/no-setup-props-destructure': 'off', // 允许 props 解构
+      'no-undef': 'error' // 未定义变量报错
+    }</code></pre></figure>
+<h4 id="22-基于-husky-的代码检查工作流"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#22-基于-husky-的代码检查工作流">#</a>2.2 基于 husky 的代码检查工作流</h4>
+<p>husky 是一个 git hooks 工具  ( git的钩子工具，可以在特定时机执行特定的命令 )</p>
+<p><strong>husky 配置</strong></p>
+<ol>
+<li>
+<p>git初始化 git init</p>
+</li>
+<li>
+<p>初始化 husky 工具配置  <a href="https://typicode.github.io/husky/">https://typicode.github.io/husky/</a></p>
+</li>
+</ol>
+<figure><pre><code class="language-bash">pnpm dlx husky-init &#x26;&#x26; pnpm install</code></pre></figure>
+<ol start="3">
+<li>修改 .husky/pre-commit 文件</li>
+</ol>
+<figure><pre><code class="language-bash">pnpm lint</code></pre></figure>
+<p><strong>问题：</strong> 默认进行的是全量检查，耗时问题，历史问题。</p>
+<h4 id="23-lint-staged-配置"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#23-lint-staged-配置">#</a>2.3 lint-staged 配置</h4>
+<ol>
+<li>安装</li>
+</ol>
+<figure><pre><code class="language-bash">pnpm i lint-staged -D</code></pre></figure>
+<ol start="2">
+<li>配置 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>package.json</span></span></code></span></li>
+</ol>
+<figure><pre><code class="language-jsx">{
+  // ... 省略 ...
+  "lint-staged": {
+    "*.{js,ts,vue}": [
+      "eslint --fix"
+    ]
+  }
+}
+ 
+{
+  "scripts": {
+    // ... 省略 ...
+    "lint-staged": "lint-staged"
+  }
+}</code></pre></figure>
+<ol start="3">
+<li>修改 .husky/pre-commit 文件</li>
+</ol>
+<figure><pre><code class="language-bash">pnpm lint-staged</code></pre></figure>
+<h3 id="3-pinia---构建用户仓库和持久化"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#3-pinia---构建用户仓库和持久化">#</a>3. Pinia - 构建用户仓库和持久化</h3>
+<p><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>官方文档</span></span></code></span>：<a href="https://prazdevs.github.io/pinia-plugin-persistedstate/zh/">https://prazdevs.github.io/pinia-plugin-persistedstate/zh/</a></p>
+<h4 id="31-安装使用配置插件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#31-安装使用配置插件">#</a>3.1 安装使用配置插件</h4>
+<ul>
+<li>安装插件 pinia-plugin-persistedstate</li>
+</ul>
+<figure><pre><code class="language-bash">pnpm add pinia-plugin-persistedstate -D</code></pre></figure>
+<ul>
+<li>使用 main.js</li>
+</ul>
+<figure><pre><code class="language-js">import persist from 'pinia-plugin-persistedstate'
+...
+app.use(createPinia().use(persist))</code></pre></figure>
+<ul>
+<li>配置 stores/user.js （这里以用户Token为例子）</li>
+</ul>
+<figure><pre><code class="language-js">import { defineStore } from 'pinia'
+import { ref } from 'vue'
+ 
+// 用户模块
+export const useUserStore = defineStore(
+  'big-user',
+  () => {
+    const token = ref('') // 定义 token
+    const setToken = (t) => (token.value = t) // 设置 token
+ 
+    return { token, setToken }
+  },
+  {
+    persist: true // 持久化
+  }
+)</code></pre></figure>
+<h4 id="32-配置仓库统一管理"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#32-配置仓库统一管理">#</a>3.2 配置仓库统一管理</h4>
+<p>将所有的<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>Pinia模块</span></span></code></span>集中在<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>store/index.js</span></span></code></span>中，可以作为状态管理的入口文件。通过这种方式，可以快速找到所有的状态管理逻辑，提高代码的可维护性和清晰度。</p>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>src/main.js</span></span></code></span>:</li>
+</ul>
+<figure><pre><code class="language-js">import { createApp } from 'vue'
+ 
+import App from './App.vue'
+import router from './router'
+ 
+import pinia from '@/stores/index'
+ 
+import '@/assets/main.scss'
+ 
+const app = createApp(App)
+ 
+app.use(pinia)
+app.use(router)
+ 
+app.mount('#app')</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>src/stores/index.js</span></span></code></span></li>
+</ul>
+<figure><pre><code class="language-js">import { createPinia } from 'pinia'
+import persist from 'pinia-plugin-persistedstate'
+ 
+const pinia = createPinia()
+pinia.use(persist)
+ 
+export default pinia
+ 
+//接收模块的所有按需导出
+//等价于
+// import { useUserStore } from './modules/user'
+// export { useUserStore }
+export * from './modules/user'</code></pre></figure>
+<p>至此，您已经完成了Pinia仓库的统一管理，现在由<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>stores/index.js</span></span></code></span>统一导出，导入路径统一<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>./stores</span></span></code></span>，仓库维护在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>src/stores/modules</span></span></code></span>中</p>
+<h3 id="4-axios---数据交互"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#4-axios---数据交互">#</a>4. Axios - 数据交互</h3>
+<p>大多数情况下都会使用<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>axios</span></span></code></span>来请求后端接口，一般都会对axios进行一些配置（比如：配置基础地址等等），一般项目开发中，对axios进行基本的二次封装，单独封装到一个模块中，便于使用</p>
+<ul>
+<li>1.安装<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>axios</span></span></code></span></li>
+</ul>
+<figure><pre><code class="language-bash">pnpm add axios</code></pre></figure>
+<ul>
+<li>2.新建<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>utils/request.js</span></span></code></span>封装<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>axios</span></span></code></span>模块</li>
+</ul>
+<p>利用<a href="http://www.axios-js.com/zh-cn/docs/#axios-create-config"><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>axios.create</span></span></code></span></a>来创建一个自定义的<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>axios</span></span></code></span>来使用：</p>
+<figure><pre><code class="language-js">import axios from 'axios'
+ 
+const baseURL = 'api基地址'
+ 
+const instance = axios.create({
+  // TODO 1. 基础地址，超时时间
+})
+ 
+instance.interceptors.request.use(
+  (config) => {
+    // TODO 2. 携带token
+    return config
+  },
+  (err) => Promise.reject(err)
+)
+ 
+instance.interceptors.response.use(
+  (res) => {
+    // TODO 3. 处理业务失败
+    // TODO 4. 摘取核心响应数据
+    return res
+  },
+  (err) => {
+    // TODO 5. 处理401错误
+    return Promise.reject(err)
+  }
+)
+ 
+export default instance</code></pre></figure>]]></content:encoded>
+      <category>Vue</category>
+      <category>Vue</category>
+      <category>学习笔记</category>
+    </item>
+  </channel>
+</rss>

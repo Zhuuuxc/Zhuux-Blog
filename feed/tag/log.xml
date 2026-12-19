@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>煮雪话河山 · 日志</title>
+    <link>https://blog.zhuux.cn/</link>
+    <description>如月之恒，如日之升</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 28 Oct 2024 20:37:27 GMT</lastBuildDate>
+    <managingEditor>62405816@qq.com (煮雪话河山)</managingEditor>
+    <atom:link href="https://blog.zhuux.cn/feed/tag/log.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hexo美化：本站日志创建及配置</title>
+      <link>https://blog.zhuux.cn/posts/bda0f2db</link>
+      <guid isPermaLink="true">https://blog.zhuux.cn/posts/bda0f2db</guid>
+      <pubDate>Mon, 28 Oct 2024 20:37:27 GMT</pubDate>
+      <description>用 Pug 和 YAML 给 Hexo 添加日志页，按时间记录每次站点改动。</description>
+      <content:encoded><![CDATA[<h2 id="前言"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#前言">#</a>前言</h2>
+<p>最近在鱼塘水群，有些萌萌哒新人问到了怎么实现<strong>本站日志</strong>这个功能。<strong>本站日志</strong>的目的正是为了记录我在学习和开发过程中所做的每一项尝试与成就。这不仅是对自己努力的见证，也是希望能为其他开发者提供灵感和参考。通过这份日志，我希望能与大家共同探讨、学习与进步。</p>
+<p>本文以本站使用的主题 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>anzhiyu</span></span></code></span> 主题为例，介绍如何为主题添加<strong>本站日志</strong>，当然目前是处于一个及其简陋的版本，很多地方或许达不到各位的审美标准，请各位大佬多多包容。</p>
+<h2 id="样式预览"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#样式预览">#</a>样式预览</h2>
+<p><img src="https://img.cent1pedee.top/img/build.png" alt=""></p>
+<h2 id="实现方式"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#实现方式">#</a>实现方式</h2>
+<h2 id="1-配置文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1-配置文件">#</a>1. 配置文件</h2>
+<ul>
+<li>在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>_config.anzhiyu.yml</span></span></code></span> 下的 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>menu:</span></span></code></span> 添加 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>本站日志: /update/ || xxx</span></span></code></span> , xxx 为你所想添加的图标，也可去掉。</li>
+</ul>
+<figure><pre><code class="language-yaml">关于:
+  关于本人: /about/ || anzhiyu-icon-paper-plane
+  闲言碎语: /essay/ || anzhiyu-icon-lightbulb
+  本站日志: /update/ || xxx</code></pre></figure>
+<h2 id="2-pug-文件修改"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2-pug-文件修改">#</a>2. Pug 文件修改</h2>
+<ul>
+<li>在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/layout/page.pug</span></span></code></span> 中添加以下内容</li>
+</ul>
+<figure><pre><code class="language-pug">      when 'update'
+        include includes/page/update.pug</code></pre></figure>
+<div class="hexo-note">
+<p>注意，Pug 文件的缩进十分严格，在 Pug 中，缩进用于表示层级结构。</p>
+</div>
+<h2 id="3-添加-updatepug-文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#3-添加-updatepug-文件">#</a>3. 添加 update.pug 文件</h2>
+<ul>
+<li>在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/layout/includes/page</span></span></code></span>下新建<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>update.pug</span></span></code></span>文件，并添加以下内容：</li>
+</ul>
+<figure><pre><code class="language-pug">#update
+  if site.data.update
+    each i in site.data.update
+      .author-content.author-content-item.UpdatePage.single(style = `background: url(${i.top_background}) left 37% / cover no-repeat !important;`)
+        .card-content
+          .author-content-item-tips=i.class_name
+          span.author-content-item-title=i.description
+          .content-bottom
+            .tips=i.tip
+          .banner-button-group
+            a.banner-button(href=i.buttonLink)
+              i.anzhiyufont.anzhiyu-icon-arrow-circle-right(style='font-size: 1.3rem')
+              span.banner-button-text=i.buttonText
+ 
+  #article-container
+    != page.content</code></pre></figure>
+<div class="hexo-note">
+<p>注意，Pug 文件的缩进十分严格，在 Pug 中，缩进用于表示层级结构。</p>
+</div>
+<h2 id="4-添加-updateyml-文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#4-添加-updateyml-文件">#</a>4. 添加 update.yml 文件</h2>
+<ul>
+<li>在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>source/_data</span></span></code></span> 下新建 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>update.yml</span></span></code></span> 文件，并添加以下内容：</li>
+</ul>
+<figure><pre><code class="language-yaml">- top_background: "https://xxxxxx.png"
+  class_name: "Update Class 1"
+  description: "Description of the first update"
+  tip: "Tip for the first update"
+  buttonLink: "http://link_to_update1.com"
+  buttonText: "More"</code></pre></figure>
+<div class="hexo-note">
+<p><strong>top_background</strong> 请自行替换为自己所喜欢的壁纸。</p>
+</div>
+<h2 id="5-新建-update-页面"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#5-新建-update-页面">#</a>5. 新建 Update 页面</h2>
+<p>使用 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>Hexo new page update</span></span></code></span> 命令新建页面，并在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>Front-matter</span></span></code></span> 中添加 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>type: update</span></span></code></span>。</p>
+<h2 id="6-大功告成"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#6-大功告成">#</a>6. 大功告成</h2>
+<p>此时你已经完成了 <strong>本站日志</strong> 的创建，<strong>如果需要添加内容，只需在 update 文件目录下的 index.md</strong>中添加即可，页面支持 Markdown 格式，同时也支持 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>anzhiyu</span></span></code></span> 主题下的外挂标签。你可以通过顶部的关于下的本站日志浏览完成后的效果，也可以通过下面的外挂链接浏览。</p>]]></content:encoded>
+      <category>Hexo</category>
+      <category>Hexo</category>
+      <category>美化</category>
+      <category>日志</category>
+    </item>
+  </channel>
+</rss>

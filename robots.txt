@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+Disallow: /search
+Disallow: /bookmarks
+Disallow: /subscribe/manage
+Disallow: /dashboard
+
+Host: https://blog.zhuux.cn
+Sitemap: https://blog.zhuux.cn/sitemap.xml
