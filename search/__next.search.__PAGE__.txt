@@ -1,0 +1,39 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0zmmx5eipc8ag.js"
+4:"/_next/static/chunks/0c7ii9v4k5op9.js"
+5:"/_next/static/chunks/0_3177a7c2cif.js"
+6:"/_next/static/chunks/0c4bbs92_usk2.js"
+7:"/_next/static/chunks/1spbf6hgf-zim.js"
+8:"/_next/static/chunks/12rsflw0c9hu9.js"
+9:"/_next/static/chunks/2r_stfziw-51a.js"
+a:"/_next/static/chunks/3cg55u3iphbvu.js"
+b:I[12096,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+c:I[22512,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+12:"/_next/static/chunks/3cnsjss8fqufw.js"
+13:"/_next/static/chunks/2n23tfzwenq0j.js"
+14:"/_next/static/chunks/3_chud8w-je7t.js"
+15:I[17781,["$3","$4","$5","$6","$7","$8","$9","$a","$12","$13","$14"],""]
+16:"$Sreact.suspense"
+17:"SearchPageClient"
+18:I[12435,["$3","$4","$5","$6","$7","$8","$9","$a","$12","$13","$14"],"$17"]
+19:I[89801,["$3","$4","$5","$6","$7","$8","$9","$a"],"OutletBoundary"]
+1c:"ViewportBoundary"
+1d:I[89801,["$3","$4","$5","$6","$7","$8","$9","$a"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[89801,["$3","$4","$5","$6","$7","$8","$9","$a"],"$1e"]
+20:I[72131,["$3","$4","$5","$6","$7","$8","$9","$a"],"IconMark"]
+e:X
+e:C
+f:X
+11:["搜索需要启用 JavaScript。你也可以浏览",["$","$L15",null,{"prefetch":false,"className":"underline","href":"/posts","children":"全部文章"}],"、",["$","$L15",null,{"prefetch":false,"className":"underline","href":"/projects","children":"项目"}],"和",["$","$L15",null,{"prefetch":false,"className":"underline","href":"/murmurs","children":"碎碎念"}],"。"]
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell pb-16 sm:pb-20","children":["$","div",null,{"className":"mx-auto w-full max-w-(--listing-max)","children":[["$","header",null,{"data-route-heading":"","className":"border-b border-hairline pb-3 sm:pb-4","children":["$","div",null,{"className":"flex flex-wrap items-baseline justify-between gap-2","children":[["$","h1",null,{"className":"masthead-title","children":"站内搜索"}],["$","details",null,{"className":"page-note max-w-xl text-xs text-muted sm:text-[13px]","children":[["$","summary",null,{"className":"cursor-pointer py-2 hover:text-ink","children":["先查正文前 ",2400," 字符，再搜全文"]}],["$","p",null,{"className":"py-2 leading-6","children":"文章标题、章节、项目与碎碎念会先显示匹配结果，完整正文加载后自动补全。"}]]}]]}]}],["$","div",null,{"className":"mt-3 sm:mt-5","children":[["$","noscript",null,{"children":"$11"}],["$","$16",null,{"fallback":["$","div",null,{"aria-hidden":true,"className":"space-y-4 [@media(scripting:none)]:hidden","children":[["$","div",null,{"className":"glass-panel h-32 rounded-[var(--radius-card)] opacity-60"}],["$","div",null,{"className":"glass-panel h-24 rounded-[var(--radius-card)] opacity-50"}],["$","div",null,{"className":"glass-panel h-24 rounded-[var(--radius-card)] opacity-45"}]]}],"children":["$","$L18",null,{"categories":[{"slug":"hexo","name":"Hexo"},{"slug":"python","name":"Python"},{"slug":"repost","name":"转载"},{"slug":"docker","name":"Docker"},{"slug":"git","name":"Git"},{"slug":"hello-world","name":"Hello World!"},{"slug":"tag-plugins","name":"Tag Plugins"},{"slug":"vue","name":"Vue"}]}]}]]}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/3cnsjss8fqufw.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2n23tfzwenq0j.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3_chud8w-je7t.js","async":true}]],["$","$L19",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$f"}}]]
+1:[["children",{"s":"search","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@d","v":"$e","s":"$f"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"站内搜索 · 煮雪话河山"}],["$","meta","1",{"name":"description","content":"可搜项目、碎碎念和文章。输入关键词即可搜全文。全文加载前，先匹配标题、章节和正文前 2400 字符。"}],["$","meta","2",{"name":"author","content":"煮雪话河山"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","link","5",{"rel":"canonical","href":"https://blog.zhuux.cn"}],["$","link","6",{"rel":"alternate","type":"application/rss+xml","href":"https://blog.zhuux.cn/feed.xml"}],["$","meta","7",{"property":"og:title","content":"煮雪话河山 · 一个野人的构建笔记"}],["$","meta","8",{"property":"og:description","content":"如月之恒，如日之升"}],["$","meta","9",{"property":"og:url","content":"https://blog.zhuux.cn"}],["$","meta","10",{"property":"og:site_name","content":"煮雪话河山"}],["$","meta","11",{"property":"og:locale","content":"zh-CN"}],["$","meta","12",{"property":"og:image","content":"https://blog.zhuux.cn/og-default.png"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"煮雪话河山 · 如月之恒，如日之升"}],["$","meta","16",{"property":"og:type","content":"website"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"煮雪话河山 · 一个野人的构建笔记"}],["$","meta","19",{"name":"twitter:description","content":"如月之恒，如日之升"}],["$","meta","20",{"name":"twitter:image","content":"https://blog.zhuux.cn/og-default.png"}],["$","link","21",{"rel":"icon","href":"/favicon.ico?favicon.1nt818prt6una.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","22",{"rel":"icon","href":"/icon.png?icon.3n5heicxy17s-.png","sizes":"64x64","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3xulv510crp5v.png","sizes":"180x180","type":"image/png"}],["$","$L20","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@21","v":null,"s":"$f"}},"a":"$@22","u":"$@23","b":"Qp7hsvw_CHe1-MTOSTJcg"}
+1a:null
+23:true
+f:300
+f:C
+22:0
+d:"$undefined"
+21:"$undefined"
+1b:"$undefined"

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="168" viewBox="0 0 400 210">
+  <style>
+    :root{--bg:#eeece6;--paper:#faf9f5;--ink:#393735;--accent:#b9aaca}
+    @media (prefers-color-scheme:dark){
+      :root{--bg:#1c1d1d;--paper:#252627;--ink:#e2dfd7;--accent:#aa99be}
+    }
+    .paper{fill:var(--paper)}.accent{fill:var(--accent)}.ink{fill:var(--ink)}
+    .hatch{fill:url(#lines)}.fine{stroke-width:1.65}
+  </style>
+  <defs>
+    <pattern id="lines" width="8" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="9" height="5" fill="var(--paper)"/>
+      <path d="M1 0V5" stroke="var(--ink)" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="210" fill="var(--bg)"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M150 50H133V160H150M250 50H267V160H250"/>
+    <rect class="accent" x="184" y="48" width="32" height="114" rx="16"/>
+    <circle class="paper" cx="161" cy="69" r="8"/><circle class="ink" cx="200" cy="69" r="8"/><circle class="paper" cx="239" cy="69" r="8"/><circle class="paper" cx="161" cy="105" r="8"/><circle class="ink" cx="200" cy="105" r="8"/><circle class="paper" cx="239" cy="105" r="8"/><circle class="paper" cx="161" cy="141" r="8"/><circle class="ink" cx="200" cy="141" r="8"/><circle class="paper" cx="239" cy="141" r="8"/>
+  </g>
+</svg>

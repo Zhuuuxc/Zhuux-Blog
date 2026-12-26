@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="168" viewBox="0 0 400 210">
+  <style>
+    :root{--bg:#eeece6;--paper:#faf9f5;--ink:#393735;--accent:#b9aaca}
+    @media (prefers-color-scheme:dark){
+      :root{--bg:#1c1d1d;--paper:#252627;--ink:#e2dfd7;--accent:#aa99be}
+    }
+    .paper{fill:var(--paper)}.accent{fill:var(--accent)}.ink{fill:var(--ink)}
+    .hatch{fill:url(#lines)}.fine{stroke-width:1.65}
+  </style>
+  <defs>
+    <pattern id="lines" width="8" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="9" height="5" fill="var(--paper)"/>
+      <path d="M1 0V5" stroke="var(--ink)" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="210" fill="var(--bg)"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round">
+    <rect class="hatch" x="131" y="61" width="124" height="70" rx="12"/>
+    <rect class="paper" x="131" y="53" width="124" height="70" rx="12"/>
+    <path d="M148 70H161M148 70V83M238 70H225"/>
+    <path class="accent" d="M188 88L270 120L239 130L256 156L238 166L222 140L200 162Z"/>
+  </g>
+</svg>

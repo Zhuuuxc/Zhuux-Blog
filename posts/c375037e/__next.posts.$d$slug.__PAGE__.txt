@@ -1,0 +1,322 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0zmmx5eipc8ag.js"
+4:"/_next/static/chunks/0c7ii9v4k5op9.js"
+5:"/_next/static/chunks/0_3177a7c2cif.js"
+6:"/_next/static/chunks/0c4bbs92_usk2.js"
+7:"/_next/static/chunks/1spbf6hgf-zim.js"
+8:"/_next/static/chunks/12rsflw0c9hu9.js"
+9:"/_next/static/chunks/2r_stfziw-51a.js"
+a:"/_next/static/chunks/3cg55u3iphbvu.js"
+b:I[12096,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+c:I[22512,["$3","$4","$5","$6","$7","$8","$9","$a"],"default"]
+13:"/_next/static/chunks/1sx5frtc38uox.js"
+14:I[42080,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"TocProvider"]
+15:I[40919,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"ScrollProgress"]
+16:I[15685,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"ReadingPosition"]
+17:"ScrollToTopOnMount"
+18:I[99654,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"$17"]
+19:"ArticleTextTransition"
+1a:I[86057,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"$19"]
+1b:"ReturnToPostsLink"
+1c:I[67788,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"$1b"]
+2e:"ViewportBoundary"
+2f:I[89801,["$3","$4","$5","$6","$7","$8","$9","$a"],"$2e"]
+30:"MetadataBoundary"
+31:I[89801,["$3","$4","$5","$6","$7","$8","$9","$a"],"$30"]
+32:"$Sreact.suspense"
+33:I[72131,["$3","$4","$5","$6","$7","$8","$9","$a"],"IconMark"]
+e:X
+e:C
+f:X
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L14","c375037e",{"items":[{"id":"什么是alist","text":"什么是AList?","level":2},{"id":"alist部署方式","text":"AList部署方式","level":2},{"id":"1一键脚本","text":"1.一键脚本","level":2},{"id":"安装","text":"安装","level":3,"examples":[{"ordinal":0,"label":"curl -fsSL \"https://alist.nn.ci/v3.sh\" | bash -s install"}]},{"id":"更新","text":"更新","level":3,"examples":[{"ordinal":1,"label":"curl -fsSL \"https://alist.nn.ci/v3.sh\" | bash -s update"}]},{"id":"卸载","text":"卸载","level":3,"examples":[{"ordinal":2,"label":"curl -fsSL \"https://alist.nn.ci/v3.sh\" | bash -s uninstall"}]},{"id":"自定义路径","text":"自定义路径","level":3,"examples":[{"ordinal":3,"label":"# Install"}]},{"id":"获取密码","text":"获取密码","level":3,"examples":[{"ordinal":4,"label":"./alist admin"},{"ordinal":5,"label":"# 随机生成一个密码"}]},{"id":"2手动安装","text":"2.手动安装","level":2},{"id":"获取alist","text":"获取AList","level":3},{"id":"手动运行","text":"手动运行","level":3,"examples":[{"ordinal":6,"label":"# 解压下载的文件，得到可执行文件："},{"ordinal":7,"label":"# 解压下载的文件，得到可执行文件："},{"ordinal":8,"label":"# 解压下载的文件，得到可执行文件："},{"ordinal":9,"label":"# 安装"}]},{"id":"守护进程","text":"守护进程","level":3,"examples":[{"ordinal":10,"label":"[Unit]"},{"ordinal":11,"label":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>"}]},{"id":"方法1","text":"方法1","level":3},{"id":"方法2","text":"方法2","level":3},{"id":"两个启动脚本","text":"两个启动脚本","level":3,"examples":[{"ordinal":12,"label":"Dim ws"},{"ordinal":13,"label":"Dim ws"}]},{"id":"相关信息","text":"相关信息","level":3,"examples":[{"ordinal":14,"label":"# 携带`--force-bin-dir`参数启动服务"}]},{"id":"如何更新","text":"如何更新","level":3},{"id":"利用1panel快速部署alist","text":"利用1panel快速部署AList","level":2},{"id":"1安装1panel","text":"1.安装1panel","level":3,"examples":[{"ordinal":15,"label":"curl -sSL https://resource.fit2cloud.com/1panel/package/quick_star"},{"ordinal":16,"label":"curl -sSL https://resource.fit2cloud.com/1panel/package/quick_star"},{"ordinal":17,"label":"curl -sSL https://resource.fit2cloud.com/1panel/package/quick_star"},{"ordinal":18,"label":"http://目标服务器 IP 地址:目标端口/安全入口"}]},{"id":"2安装应用","text":"2.安装应用","level":3},{"id":"3配置alist","text":"3.配置AList","level":3}],"children":[["$","$L15",null,{}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"快速部署AList到云服务器：Docker的最佳实践\",\"description\":\"用 1Panel 在云服务器安装 AList，配置反向代理并启用 HTTPS。\",\"datePublished\":\"2023-09-12T20:34:42.000Z\",\"dateModified\":\"2023-09-12T20:34:42.000Z\",\"author\":{\"@type\":\"Person\",\"name\":\"煮雪话河山\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"煮雪话河山\"},\"mainEntityOfPage\":\"https://blog.zhuux.cn/posts/c375037e\",\"keywords\":\"docker, alist, tutorial\",\"inLanguage\":\"zh-CN\"}"}}],["$","$L16",null,{"slug":"c375037e"}],["$","$L18",null,{}],["$","$L1a",null,{"slug":"c375037e"}],["$","div",null,{"className":"shell","children":["$","div",null,{"data-print-article":true,"className":"mx-auto grid max-w-(--article-width) gap-10 lg:grid-cols-[minmax(0,1fr)_var(--rail-width)] lg:gap-16","children":[["$","article",null,{"className":"mx-auto w-full min-w-0 max-w-[688px]","children":[["$","header",null,{"className":"border-b border-hairline pb-4 sm:pb-5 lg:pb-2.5","children":[["$","nav",null,{"data-print-hide":true,"aria-label":"面包屑","className":"flex flex-wrap items-center gap-1.5","children":[["$","$L1c",null,{"slug":"c375037e","bookmarkChildren":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left size-4 transition-transform duration-200 group-hover:-translate-x-0.5","aria-hidden":true,"children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}],"我的收藏"],"className":"group inline-flex min-h-10 items-center gap-1.5 rounded-[9px] border border-hairline bg-surface px-3.5 text-[13px] font-medium text-ink transition-[background-color,border-color,transform] duration-200 hover:border-hairline-strong hover:bg-surface-strong active:scale-[0.98]","children":["$L1d","全部文章"]}],"$L1e","$L1f",false,"$L20"]}],"$L21","$L22","$L23","$undefined","$L24"]}],false,"$L25",null,"$L26","$L27","$L28","$L29"]}],"$L2a"]}]}]]}]],["$L2b"],"$L2c"]}],"p":"$@2d","v":null,"s":"$f"}}]]
+10:[["children",{"s":{"n":"slug","t":"d","k":"c375037e","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@11","v":"$e","s":"$f"},"c":"$Q12"}]]
+1:[["children",{"s":"posts","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@d","v":"$e","s":"$f"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"快速部署AList到云服务器：Docker的最佳实践 · 煮雪话河山"}],["$","meta","1",{"name":"description","content":"用 1Panel 在云服务器安装 AList，配置反向代理并启用 HTTPS。"}],["$","meta","2",{"name":"author","content":"煮雪话河山"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","link","5",{"rel":"canonical","href":"https://blog.zhuux.cn/posts/c375037e"}],["$","meta","6",{"property":"og:title","content":"快速部署AList到云服务器：Docker的最佳实践"}],["$","meta","7",{"property":"og:description","content":"用 1Panel 在云服务器安装 AList，配置反向代理并启用 HTTPS。"}],["$","meta","8",{"property":"og:url","content":"https://blog.zhuux.cn/posts/c375037e"}],["$","meta","9",{"property":"og:image","content":"https://blog.zhuux.cn/covers/line/storage.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"快速部署AList到云服务器：Docker的最佳实践"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"property":"article:published_time","content":"2023-09-12T20:34:42.000Z"}],["$","meta","15",{"property":"article:modified_time","content":"2023-09-12T20:34:42.000Z"}],["$","meta","16",{"property":"article:author","content":"煮雪话河山"}],["$","meta","17",{"property":"article:tag","content":"docker"}],["$","meta","18",{"property":"article:tag","content":"alist"}],["$","meta","19",{"property":"article:tag","content":"tutorial"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"快速部署AList到云服务器：Docker的最佳实践"}],["$","meta","22",{"name":"twitter:description","content":"用 1Panel 在云服务器安装 AList，配置反向代理并启用 HTTPS。"}],["$","meta","23",{"name":"twitter:image","content":"https://blog.zhuux.cn/covers/line/storage.png"}],["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.1nt818prt6una.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","25",{"rel":"icon","href":"/icon.png?icon.3n5heicxy17s-.png","sizes":"64x64","type":"image/png"}],["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3xulv510crp5v.png","sizes":"180x180","type":"image/png"}],["$","$L33","27",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@34","v":null,"s":"$f"}},"a":"$@35","u":"$@36","b":"Qp7hsvw_CHe1-MTOSTJcg"}
+37:I[17781,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],""]
+38:I[42080,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"TocMobile"]
+39:I[67077,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"ReadingSettings"]
+3a:I[62015,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"ArticleCover"]
+3e:I[33883,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"ArticleActions"]
+3f:I[44664,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"ArticleCardLink"]
+40:I[94735,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"PostCard"]
+41:I[199,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"FavoriteButton"]
+42:I[781,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"Comments"]
+43:I[42080,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"Toc"]
+44:I[89801,["$3","$4","$5","$6","$7","$8","$9","$a"],"OutletBoundary"]
+1d:["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left size-4 transition-transform duration-200 group-hover:-translate-x-0.5","aria-hidden":true,"children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}]
+1e:["$","span",null,{"aria-hidden":true,"className":"px-0.5 text-[12px] text-muted/40","children":"/"}]
+1f:["$","$L37",null,{"href":"/posts?cat=docker","className":"inline-flex min-h-10 items-center rounded-[9px] px-2.5 font-mono text-[13px] tracking-[0.01em] text-signal-ink transition-colors hover:bg-signal/[0.07]","children":"Docker"}]
+20:["$","a",null,{"href":"#article-root","className":"ml-auto rounded-lg px-2 py-2 text-xs text-muted hover:text-signal-ink print:hidden","children":"跳到正文 ↓"}]
+21:["$","h1",null,{"aria-label":"快速部署AList到云服务器：Docker的最佳实践","data-article-title":true,"className":"mt-4 max-w-none text-balance font-[family-name:var(--font-display)] text-[clamp(1.75rem,4vw,2.5rem)] font-bold leading-[1.25] text-ink","children":"快速部署AList到云服务器：Docker的最佳实践"}]
+22:["$","p",null,{"data-article-summary":true,"className":"mt-3.5 lg:mt-2 max-w-[62ch] text-[15px] leading-relaxed text-muted","children":"用 1Panel 在云服务器安装 AList，配置反向代理并启用 HTTPS。"}]
+23:["$","div",null,{"className":"mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-[12px] text-muted","children":[["$","span",null,{"className":"inline-flex items-center gap-1.5 font-mono","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-calendar-days size-3.5","aria-hidden":true,"children":[["$","path","1cmpym",{"d":"M8 2v4"}],["$","path","4m81vk",{"d":"M16 2v4"}],["$","rect","1hopcy",{"width":"18","height":"18","x":"3","y":"4","rx":"2"}],["$","path","8toen8",{"d":"M3 10h18"}],["$","path","6423bh",{"d":"M8 14h.01"}],["$","path","1etili",{"d":"M12 14h.01"}],["$","path","1gbofw",{"d":"M16 14h.01"}],["$","path","lrp35t",{"d":"M8 18h.01"}],["$","path","mhygvu",{"d":"M12 18h.01"}],["$","path","kzsmim",{"d":"M16 18h.01"}],"$undefined"]}],"2023-09-13"]}],["$","span",null,{"className":"inline-flex items-center gap-1.5 font-mono","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-clock3 lucide-clock-3 size-3.5","aria-hidden":true,"children":[["$","path","135r8i",{"d":"M12 6v6h4"}],["$","circle","1mglay",{"cx":"12","cy":"12","r":"10"}],"$undefined"]}],11," 分钟"]}],"$undefined",["$","div",null,{"data-print-hide":true,"className":"flex w-full flex-wrap items-center gap-2 lg:ml-auto lg:w-auto","children":[["$","$L38",null,{}],["$","$L39",null,{}]]}]]}]
+24:["$","$L3a","c375037e",{"src":"/covers/line/storage.svg","slug":"c375037e","label":"Docker","className":"article-cover mt-5 aspect-[1200/630] w-full rounded-[var(--radius-card)] border border-hairline print:hidden"}]
+3b:T7d8f,<h2 id="什么是alist"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#什么是alist">#</a>什么是AList?</h2>
+<p>AList是一个文件列表程序，支持多种存储，支持网页浏览和WebDAV，后端基于golang最好的http框架gin，前端使用vue和ant design。它可以将你的网盘挂载到一起，方便统一管理。</p>
+<p>支持的网盘有：本地电脑磁盘、FTP、SFTP、WebDAV、SMB、对象存储、115、123、百度、阿里云、MEGA、谷歌云盘、谷歌相册、移动、天翼、onedrive、pikpak、迅雷、夸克、蓝奏云、迅雷、Cloudreve等等。</p>
+<p>官网 <a href="https://alist.nn.ci/zh/">Home | AList Docs (nn.ci)</a></p>
+<hr>
+<h2 id="alist部署方式"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#alist部署方式">#</a>AList部署方式</h2>
+<p>为了方便使用直接搬运一份进博客里，个人使用的是云服务器进行部署，下文会有详细说明。
+AList部署方式来源<a href="https://alist.nn.ci/zh/guide/install/script.html">AList</a></p>
+<h2 id="1一键脚本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1一键脚本">#</a>1.一键脚本</h2>
+<p>仅适用于Linux amd64/arm64 平台</p>
+<h3 id="安装"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#安装">#</a>安装</h3>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s install</span></span></code></pre></figure>
+<h3 id="更新"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#更新">#</a>更新</h3>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s update</span></span></code></pre></figure>
+<h3 id="卸载"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#卸载">#</a>卸载</h3>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s uninstall</span></span></code></pre></figure>
+<h3 id="自定义路径"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#自定义路径">#</a>自定义路径</h3>
+<p>默认安装在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>/opt/alist</span></span></code></span> 中。 自定义安装路径，将安装路径作为第二个参数添加，必须是绝对路径（如果路径以 alist 结尾，则直接安装到给定路径，否则会安装在给定路径 alist 目录下），如 安装到 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>/root</span></span></code></span>：</p>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span># Install</span></span>
+<span data-line=""><span>curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s install /root</span></span>
+<span data-line=""><span># update</span></span>
+<span data-line=""><span>curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s update /root</span></span>
+<span data-line=""><span># Uninstall</span></span>
+<span data-line=""><span>curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s uninstall /root</span></span></code></pre></figure>
+<ul>
+<li>启动: <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl start alist</span></span></code></span></li>
+<li>关闭: <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl stop alist</span></span></code></span></li>
+<li>状态: <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl status alist</span></span></code></span></li>
+<li>重启: <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl restart alist</span></span></code></span></li>
+</ul>
+<h3 id="获取密码"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#获取密码">#</a>获取密码</h3>
+<p>需要进入脚本安装AList的目录文件夹內执行如下命令</p>
+<h4 id="低于v3250版本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#低于v3250版本">#</a>低于v3.25.0版本</h4>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>./alist admin</span></span></code></pre></figure>
+<h4 id="高于v3250版本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#高于v3250版本">#</a>高于v3.25.0版本</h4>
+<p>3.25.0以上版本将密码改成加密方式存储的hash值，无法直接反算出密码，如果忘记了密码只能通过重新<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>随机生成</span></span></code></span>或者<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>手动设置</span></span></code></span></p>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span># 随机生成一个密码</span></span>
+<span data-line=""><span>./alist admin random</span></span>
+<span data-line=""><span># 手动设置一个密码,`NEW_PASSWORD`是指你需要设置的密码</span></span>
+<span data-line=""><span>./alist admin set NEW_PASSWORD</span></span></code></pre></figure>
+<h2 id="2手动安装"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2手动安装">#</a>2.手动安装</h2>
+<h3 id="获取alist"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#获取alist">#</a>获取AList</h3>
+<p>打开<a href="https://github.com/alist-org/alist/releases">AList Release</a>下载待部署系统对应的文件。最新版的前端已经和后端打包好了，不用再下载前端文件了。</p>
+<p>xxxx 指的是不同系统/架构对应的名称，一般 Linux-x86/64 为 alist-linux-amd64。<a href="https://alist.nn.ci/zh/faq/why.html#%E5%A6%82%E4%BD%95%E6%96%B0%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%AE%8C%E5%85%A8%E7%A9%BA%E7%99%BD%E7%9A%84%E6%96%87%E4%BB%B6%E5%A4%B9">如果你的 glibc 版本太低</a>，建议下载 musl 版本</p>
+<p>当你看到<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>start server@0.0.0.0:5244</span></span></code></span>的输出，之后没有报错，说明操作成功。 第一次运行时会输出初始密码。程序默认监听 5244 端口。 现在打开<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>http://ip:5244</span></span></code></span>可以看到登录页面，WebDAV 请参阅<a href="https://alist.nn.ci/zh/guide/webdav.html">WebDav</a>。</p>
+<h3 id="手动运行"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#手动运行">#</a>手动运行</h3>
+<p>v3.25.0以上版本将密码改成加密方式存储的hash值，无法直接反算出密码，如果忘记了密码只能通过重新<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>随机生成</span></span></code></span>或者<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>手动设置</span></span></code></span></p>
+
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span># 解压下载的文件，得到可执行文件：</span></span>
+<span data-line=""><span>tar -zxvf alist-xxxx.tar.gz</span></span>
+<span data-line=""><span># 授予程序执行权限：</span></span>
+<span data-line=""><span>chmod +x alist</span></span>
+<span data-line=""><span># 运行程序</span></span>
+<span data-line=""><span>./alist server</span></span>
+<span data-line=""> </span>
+<span data-line=""><span># 获得管理员信息 以下两个不同版本，新版本也有随机生成和手动设置</span></span>
+<span data-line=""><span># 低于v3.25.0版本</span></span>
+<span data-line=""><span>./alist admin</span></span>
+<span data-line=""> </span>
+<span data-line=""><span># 高于v3.25.0版本</span></span>
+<span data-line=""><span># 随机生成一个密码</span></span>
+<span data-line=""><span>./alist admin random</span></span>
+<span data-line=""><span># 手动设置一个密码 `NEW_PASSWORD`是指你需要设置的密码</span></span>
+<span data-line=""><span>./alist admin set NEW_PASSWORD</span></span></code></pre></figure>
+
+
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span># 解压下载的文件，得到可执行文件：</span></span>
+<span data-line=""><span>tar -zxvf alist-xxxx.tar.gz</span></span>
+<span data-line=""><span># 授予程序执行权限：</span></span>
+<span data-line=""><span>chmod +x alist</span></span>
+<span data-line=""><span># 运行程序</span></span>
+<span data-line=""><span>./alist server</span></span>
+<span data-line=""> </span>
+<span data-line=""><span># 获得管理员信息 以下两个不同版本，新版本也有随机生成和手动设置</span></span>
+<span data-line=""><span># 低于v3.25.0版本</span></span>
+<span data-line=""><span>./alist admin</span></span>
+<span data-line=""><span>#高于v3.25.0版本</span></span>
+<span data-line=""><span># 随机生成一个密码</span></span>
+<span data-line=""><span>./alist admin random</span></span>
+<span data-line=""><span># 手动设置一个密码 `NEW_PASSWORD`是指你需要设置的密码</span></span>
+<span data-line=""><span>./alist admin set NEW_PASSWORD</span></span></code></pre></figure>
+
+
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span># 解压下载的文件，得到可执行文件：</span></span>
+<span data-line=""><span>unzip alist-xxxx.zip</span></span>
+<span data-line=""><span># 运行程序</span></span>
+<span data-line=""><span>.\alist.exe server</span></span>
+<span data-line=""> </span>
+<span data-line=""><span># 获得管理员信息 以下两个不同版本，新版本也有随机生成和手动设置</span></span>
+<span data-line=""><span># 低于v3.25.0版本</span></span>
+<span data-line=""><span>.\alist.exe admin</span></span>
+<span data-line=""> </span>
+<span data-line=""><span># 高于v3.25.0版本</span></span>
+<span data-line=""><span># 随机生成一个密码</span></span>
+<span data-line=""><span>.\alist.exe admin random</span></span>
+<span data-line=""><span># 手动设置一个密码 `NEW_PASSWORD`是指你需要设置的密码</span></span>
+<span data-line=""><span>.\alist.exe admin set NEW_PASSWORD</span></span></code></pre></figure>
+
+
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span># 安装</span></span>
+<span data-line=""><span>scoop install alist</span></span>
+<span data-line=""><span># 运行</span></span>
+<span data-line=""><span>alist server</span></span></code></pre></figure>
+
+<h3 id="守护进程"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#守护进程">#</a>守护进程</h3>
+
+<p>使用任意方式编辑<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>/usr/lib/systemd/system/alist.service</span></span></code></span>并添加如下内容，其中 path_alist 为 AList 所在的路径</p>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>[Unit]</span></span>
+<span data-line=""><span>Description=alist</span></span>
+<span data-line=""><span>After=network.target</span></span>
+<span data-line=""><span> </span></span>
+<span data-line=""><span>[Service]</span></span>
+<span data-line=""><span>Type=simple</span></span>
+<span data-line=""><span>WorkingDirectory=path_alist</span></span>
+<span data-line=""><span>ExecStart=path_alist/alist server</span></span>
+<span data-line=""><span>Restart=on-failure</span></span>
+<span data-line=""><span> </span></span>
+<span data-line=""><span>[Install]</span></span>
+<span data-line=""><span>WantedBy=multi-user.target</span></span></code></pre></figure>
+<p>然后，执行<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl daemon-reload</span></span></code></span>重载配置，现在你可以使用这些命令来管理程序：</p>
+<ul>
+<li>启动:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl start alist</span></span></code></span></li>
+<li>关闭:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl stop alist</span></span></code></span></li>
+<li>配置开机自启:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl enable alist</span></span></code></span></li>
+<li>取消开机自启:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl disable alist</span></span></code></span></li>
+<li>状态:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl status alist</span></span></code></span></li>
+<li>重启:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl restart alist</span></span></code></span></li>
+</ul>
+
+
+<p>使用任意方式编辑<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>~/Library/LaunchAgents/ci.nn.alist.plist</span></span></code></span>并添加如下内容，修改<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>path_alist</span></span></code></span>为 AList 所在的路径，<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>path/to/working/dir</span></span></code></span>为 AList的工作路径</p>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>&#x3C;?xml version="1.0" encoding="UTF-8"?></span></span>
+<span data-line=""><span>&#x3C;!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"></span></span>
+<span data-line=""><span>&#x3C;plist version="1.0"></span></span>
+<span data-line=""><span>    &#x3C;dict></span></span>
+<span data-line=""><span>        &#x3C;key>Label&#x3C;/key></span></span>
+<span data-line=""><span>        &#x3C;string>ci.nn.alist&#x3C;/string></span></span>
+<span data-line=""><span>        &#x3C;key>KeepAlive&#x3C;/key></span></span>
+<span data-line=""><span>        &#x3C;true/></span></span>
+<span data-line=""><span>        &#x3C;key>ProcessType&#x3C;/key></span></span>
+<span data-line=""><span>        &#x3C;string>Background&#x3C;/string></span></span>
+<span data-line=""><span>        &#x3C;key>RunAtLoad&#x3C;/key></span></span>
+<span data-line=""><span>        &#x3C;true/></span></span>
+<span data-line=""><span>        &#x3C;key>WorkingDirectory&#x3C;/key></span></span>
+<span data-line=""><span>        &#x3C;string>path/to/working/dir&#x3C;/string></span></span>
+<span data-line=""><span>        &#x3C;key>ProgramArguments&#x3C;/key></span></span>
+<span data-line=""><span>        &#x3C;array></span></span>
+<span data-line=""><span>            &#x3C;string>path_alist/alist&#x3C;/string></span></span>
+<span data-line=""><span>            &#x3C;string>server&#x3C;/string></span></span>
+<span data-line=""><span>        &#x3C;/array></span></span>
+<span data-line=""><span>    &#x3C;/dict></span></span>
+<span data-line=""><span>&#x3C;/plist></span></span></code></pre></figure>
+<p>执行<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>launchctl load ~/Library/LaunchAgents/ci.nn.alist.plist</span></span></code></span>加载配置，现在你可以使用这些命令来管理程序：</p>
+<ul>
+<li>开启:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>launchctl start ~/Library/LaunchAgents/ci.nn.alist.plist</span></span></code></span></li>
+<li>关闭:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>launchctl stop ~/Library/LaunchAgents/ci.nn.alist.plist</span></span></code></span></li>
+<li>卸载配置:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>launchctl unload ~/Library/LaunchAgents/ci.nn.alist.plist</span></span></code></span></li>
+</ul>
+
+
+<h3 id="方法1"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#方法1">#</a>方法1</h3>
+<ol>
+<li>在 <a href="https://nssm.cc/download">https://nssm.cc/download</a> 下载最新版本的<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>nssm</span></span></code></span>；</li>
+<li>在解压后的文件夹内按住 Shift 并右击空白处，选择“在此处打开 Powershell 窗口”；</li>
+<li>在弹出的窗口中输入<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>.\nssm.exe install alist</span></span></code></span>；</li>
+<li>Path 选择 alist.exe 的路径，如<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>D:\alist\alist.exe</span></span></code></span>，Arguments 填<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>server</span></span></code></span>；</li>
+<li>Details 选项卡中可以自定义标题和描述，可以选择服务的自启动模式（自动|延迟启动|手动|禁用）；</li>
+<li>在 I/O 选项卡为 Output (stdout) 和 Output (stderr) 各自指定一个日志文件的路径，如<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>D:\alist\stdout.log</span></span></code></span>，文件本身（<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>stdout.log</span></span></code></span>）可以不存在，但是指定的目录（<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>D:\alist</span></span></code></span>）必须存在；</li>
+<li>点击“Install Service”即可。
+此后可以直接在服务中启动<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>alist</span></span></code></span>。</li>
+</ol>
+<h3 id="方法2"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#方法2">#</a>方法2</h3>
+<p>用<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>.VBS</span></span></code></span>脚本启动和停止，分别创建两个脚本 分别是 启动.vbs 和 停止.vbs</p>
+<p>直接在和Alist启动程序同级文件夹里面双击启动即可，不用担心没有反应 直接去 浏览器访问即可</p>
+<div class="hexo-note">
+<h3 id="两个启动脚本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#两个启动脚本">#</a>两个启动脚本</h3>
+<h4 id="启动vbs"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#启动vbs">#</a>启动.vbs</h4>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>Dim ws</span></span>
+<span data-line=""><span>Set ws = Wscript.CreateObject("Wscript.Shell")</span></span>
+<span data-line=""><span>ws.run "alist.exe server",vbhide</span></span>
+<span data-line=""><span>Wscript.quit</span></span></code></pre></figure>
+<h4 id="停止vbs"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#停止vbs">#</a>停止.vbs</h4>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>Dim ws</span></span>
+<span data-line=""><span>Set ws = Wscript.CreateObject("Wscript.Shell")</span></span>
+<span data-line=""><span>ws.run "taskkill /f /im alist.exe",0</span></span>
+<span data-line=""><span>Wscript.quit</span></span></code></pre></figure>
+</div>
+
+<div class="hexo-note">
+<h3 id="相关信息"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#相关信息">#</a>相关信息</h3>
+<h4 id="对于所有平台您可以使用以下命令来静默启动停止和重新启动-v340-及更高版本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#对于所有平台您可以使用以下命令来静默启动停止和重新启动-v340-及更高版本">#</a>对于所有平台，您可以使用以下命令来静默启动、停止和重新启动。 （v3.4.0 及更高版本）</h4>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span># 携带`--force-bin-dir`参数启动服务</span></span>
+<span data-line=""><span>alist start</span></span>
+<span data-line=""><span># 通过pid停止服务</span></span>
+<span data-line=""><span>alist stop</span></span>
+<span data-line=""><span># 通过pid重启服务</span></span>
+<span data-line=""><span>alist restart</span></span></code></pre></figure>
+</div>
+<h3 id="如何更新"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#如何更新">#</a>如何更新</h3>
+<p>下载新版Alist，把之前的替换了即可。</p>
+<h2 id="利用1panel快速部署alist"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#利用1panel快速部署alist">#</a>利用1panel快速部署AList</h2>
+<h3 id="1安装1panel"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1安装1panel">#</a>1.安装1panel</h3>
+<h4 id="在线安装"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#在线安装">#</a>在线安装</h4>
+<h5 id="1环境要求"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1环境要求">#</a>1.环境要求</h5>
+<div class="hexo-note">
+<p><strong>安装前请确保您的系统符合安装条件：</strong></p>
+<ul>
+<li>操作系统：支持主流 Linux 发行版本（基于 Debian / RedHat，包括国产操作系统）；</li>
+<li>服务器架构：x86_64、aarch64、armv7l、ppc64le、s390x；</li>
+<li>内存要求：建议可用内存在 1GB 以上；</li>
+<li>浏览器要求：请使用 Chrome、FireFox、IE10+、Edge等现代浏览器；</li>
+<li>可访问互联网。</li>
+</ul>
+</div>
+<h5 id="2安装部署"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2安装部署">#</a>2.安装部署</h5>
+<div class="hexo-note">
+<p>GitHub release 链接: <a href="https://github.com/1Panel-dev/1Panel/releases">https://github.com/1Panel-dev/1Panel/releases</a></p>
+</div>
+
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>curl -sSL https://resource.fit2cloud.com/1panel/package/quick_start.sh -o quick_start.sh &#x26;&#x26; sh quick_start.sh</span></span></code></pre></figure>
+
+
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>curl -sSL https://resource.fit2cloud.com/1panel/package/quick_start.sh -o quick_start.sh &#x26;&#x26; sudo bash quick_start.sh</span></span></code></pre></figure>
+
+
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>curl -sSL https://resource.fit2cloud.com/1panel/package/quick_start.sh -o quick_start.sh &#x26;&#x26; bash quick_start.sh</span></span></code></pre></figure>
+
+<div class="hexo-note">
+<p>安装成功后，控制台会打印面板访问信息，可通过浏览器访问 1Panel：</p>
+<figure data-rehype-pretty-code-figure=""><pre tabindex="0" data-language="text" data-theme="github-light-default github-dark-default"><code data-language="text" data-theme="github-light-default github-dark-default" style="display: grid;"><span data-line=""><span>http://目标服务器 IP 地址:目标端口/安全入口</span></span></code></pre></figure>
+<ul>
+<li>如果使用的是云服务器，请至安全组开放目标端口。</li>
+<li>ssh 登录 1Panel 服务器后，执行 1pctl user-info 命令可获取安全入口（entrance）</li>
+</ul>
+</div>
+<div class="hexo-note">
+<p>安装成功后，可使用 <a href="https://1panel.cn/docs/installation/cli/">1pctl</a> 命令行工具来维护 1Panel</p>
+</div>
+<h3 id="2安装应用"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2安装应用">#</a>2.安装应用</h3>
+<ol>
+<li>登录之后，点击<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>应用商店</span></span></code></span>进入应用详情</li>
+<li>下载<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>OpenResty</span></span></code></span>，<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>AList</span></span></code></span>以便后续操作(版本随意，我这里选择的是最新版本)</li>
+<li>按顺序点击面板左侧的<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>网站</span></span></code></span>,<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>创建网站</span></span></code></span>,<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>反向代理</span></span></code></span>,并填写相关参数</li>
+<li>申请免费SSL证书，按顺序点击<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>网站</span></span></code></span>,<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>网站设置</span></span></code></span>,<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>HTTPS</span></span></code></span>,启用HTTPS并填入相关证书</li>
+<li>去域名提供商解析所需的二级域名</li>
+<li>成功,访问解析的二级域名即可</li>
+</ol>
+<h3 id="3配置alist"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#3配置alist">#</a>3.配置AList</h3>
+<p>在设置完登录所需的账号密码之后,照着AList提供的文档进行<a href="https://alist.nn.ci/zh/guide/drivers/common.html">配置存储</a></p>25:["$","div",null,{"className":"mt-5","children":[["$","div",null,{"id":"article-root","tabIndex":0,"className":"prose-editorial","dangerouslySetInnerHTML":{"__html":"$3b"}}],"$L3c","$L3d"]}]
+26:["$","div",null,{"data-print-hide":true,"className":"mt-6","children":[["$","div",null,{"className":"mt-4 flex flex-wrap gap-1.5","children":[["$","$L37","docker",{"href":"/posts?tag=docker","className":"inline-flex min-h-8 items-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-signal/70 sm:min-h-0","children":["$","span",null,{"data-slot":"badge","className":"inline-flex items-center gap-1 border tracking-[0.01em] border-hairline bg-surface-sunken text-muted max-w-full rounded-full px-2.5 py-1 text-[11.5px] font-normal transition-colors hover:border-signal/40 hover:text-signal-ink sm:py-0.5 sm:text-[11px]","children":["#","Docker"]}]}],["$","$L37","alist",{"href":"/posts?tag=alist","className":"inline-flex min-h-8 items-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-signal/70 sm:min-h-0","children":["$","span",null,{"data-slot":"badge","className":"inline-flex items-center gap-1 border tracking-[0.01em] border-hairline bg-surface-sunken text-muted max-w-full rounded-full px-2.5 py-1 text-[11.5px] font-normal transition-colors hover:border-signal/40 hover:text-signal-ink sm:py-0.5 sm:text-[11px]","children":["#","AList"]}]}],["$","$L37","tutorial",{"href":"/posts?tag=tutorial","className":"inline-flex min-h-8 items-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-signal/70 sm:min-h-0","children":["$","span",null,{"data-slot":"badge","className":"inline-flex items-center gap-1 border tracking-[0.01em] border-hairline bg-surface-sunken text-muted max-w-full rounded-full px-2.5 py-1 text-[11.5px] font-normal transition-colors hover:border-signal/40 hover:text-signal-ink sm:py-0.5 sm:text-[11px]","children":["#","教程"]}]}]]}],["$","div",null,{"className":"my-4 flex items-center justify-between gap-2","children":[["$","span",null,{"className":"text-xs text-muted","children":["煮雪话河山"," · ",2157," 字"]}],["$","$L37",null,{"href":"/contact?post=c375037e","className":"inline-flex h-10 items-center gap-1.5 rounded-full border border-hairline bg-surface px-3 text-xs text-muted backdrop-blur-xl transition-colors hover:text-ink","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-mail size-3.5","aria-hidden":"true","children":[["$","path","132q7q",{"d":"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"}],["$","rect","izxlao",{"x":"2","y":"4","width":"20","height":"16","rx":"2"}],"$undefined"]}]," 反馈与纠错"]}]]}],["$","$L3e",null,{"slug":"c375037e","title":"快速部署AList到云服务器：Docker的最佳实践","summary":"用 1Panel 在云服务器安装 AList，配置反向代理并启用 HTTPS。"}]]}]
+27:["$","nav",null,{"data-print-hide":true,"aria-label":"相邻文章","className":"mt-8 grid gap-3 sm:grid-cols-2","children":[["$","$L37",null,{"href":"/posts/2b7ee90","className":"group glass-card flex flex-col justify-between gap-2 rounded-[var(--radius-card)] p-4 outline-none focus-visible:ring-2 focus-visible:ring-signal/70","children":[["$","span",null,{"aria-hidden":true,"className":"glass-card-sheen"}],["$","span",null,{"className":"relative inline-flex items-center gap-1.5 font-mono text-[10.5px] text-muted","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left size-3 transition-transform duration-200 group-hover:-translate-x-0.5 group-hover:text-signal-ink","aria-hidden":true,"children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}],"上一篇 · ","2023-09-09"]}],["$","span",null,{"className":"relative line-clamp-2 text-[14px] font-medium leading-snug text-ink transition-colors group-hover:text-signal-ink","children":"逐步学习Docker部署和容器管理"}]]}],["$","$L37",null,{"href":"/posts/6e3d8d51","className":"group glass-card flex flex-col justify-between gap-2 rounded-[var(--radius-card)] p-4 text-right outline-none focus-visible:ring-2 focus-visible:ring-signal/70","children":[["$","span",null,{"aria-hidden":true,"className":"glass-card-sheen"}],["$","span",null,{"className":"relative inline-flex items-center justify-end gap-1.5 font-mono text-[10.5px] text-muted","children":["下一篇 · ","2023-09-26",["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-right size-3 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-signal-ink","aria-hidden":true,"children":[["$","path","1ays0h",{"d":"M5 12h14"}],["$","path","xquz4c",{"d":"m12 5 7 7-7 7"}],"$undefined"]}]]}],["$","span",null,{"className":"relative line-clamp-2 text-[14px] font-medium leading-snug text-ink transition-colors group-hover:text-signal-ink","children":"Git基础命令速查表：简明指南"}]]}]]}]
+28:["$","section",null,{"data-print-hide":true,"aria-labelledby":"related-title","className":"mt-14","children":[["$","div",null,{"className":"flex items-center gap-3","children":[["$","h2",null,{"id":"related-title","className":"inline-flex items-center","children":["$","span",null,{"data-slot":"badge","className":"inline-flex items-center gap-1 border tracking-[0.01em] transition-colors border-signal/45 bg-signal/10 text-signal-ink rounded-full px-3 py-0.5 text-[11px]","children":"接着读"}]}],["$","span",null,{"aria-hidden":true,"className":"h-px flex-1 bg-gradient-to-r from-hairline-strong via-hairline to-transparent"}],["$","span",null,{"className":"font-mono text-[10.5px] uppercase tracking-[0.14em] text-muted/75","children":"RELATED · 相关推荐"}]]}],["$","div",null,{"className":"mt-4 grid gap-4 sm:grid-cols-2","children":[["$","$L3f","9374da7d",{"slug":"9374da7d","label":"Hexo","className":"h-full","children":["$","$L40",null,{"headingLevel":3,"post":{"slug":"9374da7d","title":"Hexo零成本方案：搭建Umami统计工具","summary":"创建数据库，在 Vercel 部署 Umami，再为 Hexo 博客接入访问统计。","date":"2024-08-31T21:26:00.000Z","readingMinutes":4,"category":{"slug":"hexo","name":"Hexo"},"tags":[{"slug":"hexo","name":"Hexo"},{"slug":"umami","name":"Umami"},{"slug":"tutorial","name":"教程"}],"archived":false,"cover":"/covers/line/analytics.svg","featured":false,"views":null},"reason":"同标签 · 教程","className":"h-full","footerExtra":["$","$L41",null,{"slug":"9374da7d","title":"Hexo零成本方案：搭建Umami统计工具"}]}]}]]}]]}]
+29:["$","$L42",null,{"configured":false,"email":"62405816@qq.com","title":"快速部署AList到云服务器：Docker的最佳实践","repo":"","repoId":"","category":"Announcements","categoryId":"","degradedText":"评论服务未配置（Giscus 需要仓库名与分类 ID）。当前为只读模式，正文、目录与分享不受影响。"}]
+2a:["$","aside",null,{"data-print-hide":true,"className":"hidden lg:block","children":["$","div",null,{"className":"reading-rail sticky top-24","children":["$","$L43",null,{}]}]}]
+2b:["$","script","script-0",{"src":"/_next/static/chunks/1sx5frtc38uox.js","async":true}]
+2c:["$","$L44",null,{"children":["$","$32",null,{"name":"Next.MetadataOutlet","children":"$@45"}]}]
+36:true
+46:I[88147,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"ArticleEnhancer"]
+47:I[99563,["$3","$4","$5","$6","$7","$8","$9","$a","$13"],"SelectionShare"]
+f:300
+3c:["$","$L46",null,{"slug":"c375037e"}]
+3d:["$","$L47",null,{"slug":"c375037e","title":"快速部署AList到云服务器：Docker的最佳实践","date":"2023-09-12T20:34:42.000Z","author":"煮雪话河山"}]
+45:null
+f:C
+35:0
+11:"$undefined"
+d:"$undefined"
+34:"$undefined"
+2d:"$undefined"

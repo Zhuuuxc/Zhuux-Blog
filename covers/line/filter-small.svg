@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="168" viewBox="0 0 400 210">
+  <style>
+    :root{--bg:#eeece6;--paper:#faf9f5;--ink:#393735;--accent:#b9aaca}
+    @media (prefers-color-scheme:dark){
+      :root{--bg:#1c1d1d;--paper:#252627;--ink:#e2dfd7;--accent:#aa99be}
+    }
+    .paper{fill:var(--paper)}.accent{fill:var(--accent)}.ink{fill:var(--ink)}
+    .hatch{fill:url(#lines)}.fine{stroke-width:1.65}
+  </style>
+  <defs>
+    <pattern id="lines" width="8" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="9" height="5" fill="var(--paper)"/>
+      <path d="M1 0V5" stroke="var(--ink)" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="210" fill="var(--bg)"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round">
+    <rect class="paper" x="125" y="51" width="126" height="98" rx="7"/>
+    <path class="hatch" d="M125 72V58Q125 51 132 51H244Q251 51 251 58V72Z"/>
+    <path d="M125 97H251M125 122H181M159 72V149M202 72V149"/>
+    <path class="accent" d="M186 90H277V100L242 135V157L222 166V135L186 100Z"/>
+    <path d="M186 100H277"/>
+  </g>
+</svg>

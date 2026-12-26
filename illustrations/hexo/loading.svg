@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="552" viewBox="0 0 600 276">
+  <style>
+    :root { --bg:#eeece6; --paper:#faf9f5; --ink:#393735; --accent:#b9aaca; --muted:#665579 }
+    @media (prefers-color-scheme:dark) {
+      :root { --bg:#1c1d1d; --paper:#252627; --ink:#e2dfd7; --accent:#aa99be; --muted:#c2b2d5 }
+    }
+    .paper { fill:var(--paper) }
+    .accent { fill:var(--accent) }
+    @media (prefers-reduced-motion:no-preference) {
+      .shape { transform-box:fill-box; transform-origin:center; animation:float 10s ease-in-out infinite }
+      .arm { transform-origin:353px 168px; animation:lift 10s ease-in-out infinite }
+    }
+    @keyframes float {
+      0% { transform:translateY(var(--drop)) rotate(0turn) }
+      12% { transform:translateY(0) rotate(-.02turn) }
+      55%,58% { transform:translateY(0) rotate(-1turn) }
+      64%,100% { transform:translateY(var(--drop)) rotate(-1turn) }
+    }
+    @keyframes lift {
+      0%,64%,100% { transform:rotate(-24deg) }
+      10%,58% { transform:rotate(5deg) }
+      34% { transform:rotate(0deg) }
+    }
+  </style>
+  <rect width="600" height="276" fill="var(--bg)"/>
+  <g fill="none" stroke="var(--ink)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+    <path d="M105 221H495M331 232H401" opacity=".4"/>
+    <g transform="translate(-22 0)">
+      <g class="shape" style="--drop:80px"><circle class="paper" cx="145" cy="120" r="20"/></g>
+      <g class="shape" style="--drop:117px"><rect class="accent" x="187" y="63" width="40" height="40" rx="3"/></g>
+      <g class="shape" style="--drop:145px"><path class="paper" d="M267 33L291 75H243Z"/></g>
+    </g>
+    <g class="arm">
+      <path class="paper" d="M294 157Q275 156 266 141L283 144L278 133L308 145L306 157Z"/>
+      <path class="accent" d="M361 146L292 139L288 175L352 188Z"/>
+      <path d="M302 141L298 176"/>
+    </g>
+    <path class="accent" d="M317 220L341 151Q346 131 377 131Q407 131 416 151L448 220Z"/>
+    <path class="paper" d="M339 98L330 117L339 121Q334 155 316 167Q367 181 391 145Q406 127 401 98Z"/>
+    <path d="M340 128Q354 122 368 129M358 140L344 153"/>
+    <circle cx="351" cy="110" r="2" fill="var(--ink)"/>
+    <path class="accent" d="M320 98L340 82Q351 42 416 35Q398 56 406 81L425 98Z"/>
+    <path d="M340 82H406M379 61L383 68L390 71L383 74L379 81L376 74L369 71L376 68Z" class="paper"/>
+    <path class="paper" d="M377 190Q358 192 353 174L368 178L366 167L389 178Z"/>
+    <path class="accent" d="M408 156L372 174L379 202L423 185"/>
+    <path d="M356 204H340L347 181M385 169L392 196"/>
+  </g>
+</svg>

@@ -1,0 +1,1504 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>煮雪话河山 · 美化</title>
+    <link>https://blog.zhuux.cn/</link>
+    <description>如月之恒，如日之升</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 28 Oct 2024 20:37:27 GMT</lastBuildDate>
+    <managingEditor>62405816@qq.com (煮雪话河山)</managingEditor>
+    <atom:link href="https://blog.zhuux.cn/feed/tag/beautify.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hexo美化：本站日志创建及配置</title>
+      <link>https://blog.zhuux.cn/posts/bda0f2db</link>
+      <guid isPermaLink="true">https://blog.zhuux.cn/posts/bda0f2db</guid>
+      <pubDate>Mon, 28 Oct 2024 20:37:27 GMT</pubDate>
+      <description>用 Pug 和 YAML 给 Hexo 添加日志页，按时间记录每次站点改动。</description>
+      <content:encoded><![CDATA[<h2 id="前言"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#前言">#</a>前言</h2>
+<p>最近在鱼塘水群，有些萌萌哒新人问到了怎么实现<strong>本站日志</strong>这个功能。<strong>本站日志</strong>的目的正是为了记录我在学习和开发过程中所做的每一项尝试与成就。这不仅是对自己努力的见证，也是希望能为其他开发者提供灵感和参考。通过这份日志，我希望能与大家共同探讨、学习与进步。</p>
+<p>本文以本站使用的主题 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>anzhiyu</span></span></code></span> 主题为例，介绍如何为主题添加<strong>本站日志</strong>，当然目前是处于一个及其简陋的版本，很多地方或许达不到各位的审美标准，请各位大佬多多包容。</p>
+<h2 id="样式预览"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#样式预览">#</a>样式预览</h2>
+<p><img src="https://blog.zhuux.cn/illustrations/hexo/update.svg" alt="本站日志布局示意，右侧标出 update.yml 中对应的字段" width="1200" height="552" loading="lazy" decoding="async"></p>
+<h2 id="实现方式"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#实现方式">#</a>实现方式</h2>
+<h2 id="1-配置文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1-配置文件">#</a>1. 配置文件</h2>
+<ul>
+<li>在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>_config.anzhiyu.yml</span></span></code></span> 下的 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>menu:</span></span></code></span> 添加 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>本站日志: /update/ || xxx</span></span></code></span> , xxx 为你所想添加的图标，也可去掉。</li>
+</ul>
+<figure><pre><code class="language-yaml">关于:
+  关于本人: /about/ || anzhiyu-icon-paper-plane
+  闲言碎语: /essay/ || anzhiyu-icon-lightbulb
+  本站日志: /update/ || xxx</code></pre></figure>
+<h2 id="2-pug-文件修改"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2-pug-文件修改">#</a>2. Pug 文件修改</h2>
+<ul>
+<li>在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/layout/page.pug</span></span></code></span> 中添加以下内容</li>
+</ul>
+<figure><pre><code class="language-pug">      when 'update'
+        include includes/page/update.pug</code></pre></figure>
+<div class="hexo-note">
+<p>注意，Pug 文件的缩进十分严格，在 Pug 中，缩进用于表示层级结构。</p>
+</div>
+<h2 id="3-添加-updatepug-文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#3-添加-updatepug-文件">#</a>3. 添加 update.pug 文件</h2>
+<ul>
+<li>在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/layout/includes/page</span></span></code></span>下新建<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>update.pug</span></span></code></span>文件，并添加以下内容：</li>
+</ul>
+<figure><pre><code class="language-pug">#update
+  if site.data.update
+    each i in site.data.update
+      .author-content.author-content-item.UpdatePage.single(style = `background: url(${i.top_background}) left 37% / cover no-repeat !important;`)
+        .card-content
+          .author-content-item-tips=i.class_name
+          span.author-content-item-title=i.description
+          .content-bottom
+            .tips=i.tip
+          .banner-button-group
+            a.banner-button(href=i.buttonLink)
+              i.anzhiyufont.anzhiyu-icon-arrow-circle-right(style='font-size: 1.3rem')
+              span.banner-button-text=i.buttonText
+ 
+  #article-container
+    != page.content</code></pre></figure>
+<div class="hexo-note">
+<p>注意，Pug 文件的缩进十分严格，在 Pug 中，缩进用于表示层级结构。</p>
+</div>
+<h2 id="4-添加-updateyml-文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#4-添加-updateyml-文件">#</a>4. 添加 update.yml 文件</h2>
+<ul>
+<li>在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>source/_data</span></span></code></span> 下新建 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>update.yml</span></span></code></span> 文件，并添加以下内容：</li>
+</ul>
+<figure><pre><code class="language-yaml">- top_background: "https://xxxxxx.png"
+  class_name: "Update Class 1"
+  description: "Description of the first update"
+  tip: "Tip for the first update"
+  buttonLink: "http://link_to_update1.com"
+  buttonText: "More"</code></pre></figure>
+<div class="hexo-note">
+<p><strong>top_background</strong> 请自行替换为自己所喜欢的壁纸。</p>
+</div>
+<h2 id="5-新建-update-页面"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#5-新建-update-页面">#</a>5. 新建 Update 页面</h2>
+<p>使用 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>Hexo new page update</span></span></code></span> 命令新建页面，并在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>Front-matter</span></span></code></span> 中添加 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>type: update</span></span></code></span>。</p>
+<h2 id="6-大功告成"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#6-大功告成">#</a>6. 大功告成</h2>
+<p>此时你已经完成了 <strong>本站日志</strong> 的创建，<strong>如果需要添加内容，只需在 update 文件目录下的 index.md</strong>中添加即可，页面支持 Markdown 格式，同时也支持 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>anzhiyu</span></span></code></span> 主题下的外挂标签。你可以通过顶部的关于下的本站日志浏览完成后的效果，也可以通过下面的外挂链接浏览。</p>]]></content:encoded>
+      <category>Hexo</category>
+      <category>Hexo</category>
+      <category>美化</category>
+      <category>日志</category>
+    </item>
+    <item>
+      <title>Hexo美化：个性化鼠标指针样式</title>
+      <link>https://blog.zhuux.cn/posts/c57f6a8e</link>
+      <guid isPermaLink="true">https://blog.zhuux.cn/posts/c57f6a8e</guid>
+      <pubDate>Tue, 21 Nov 2023 11:30:27 GMT</pubDate>
+      <description>用两条样式规则，让鼠标移到链接上时切换成另一枚自定义指针。</description>
+      <content:encoded><![CDATA[<div class="hexo-note">
+<p>该方法通过外部引入，无需修改主题源文件</p>
+</div>
+<h2 id="前言"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#前言">#</a>前言</h2>
+<p>当我们使用电脑进行日常操作时，鼠标指针是我们与计算机界面直接交互的关键元素之一。然而，在大多数情况下，我们使用的鼠标指针样式都是统一的，这往往会导致视觉疲劳和操作困难。因此，个性化鼠标指针样式的重要性愈发凸显。定制化的鼠标指针不仅可以提升用户体验，也能够在繁忙的工作中带来更高的效率和愉悦感。随着个性化需求的不断增长，个性化鼠标指针样式已经成为了提升用户体验的重要途径之一。</p>
+<p>文以本站使用的主题 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>anzhiyu</span></span></code></span> 为例，我将用最易操作的方式更改本站鼠标指针样式。</p>
+<h2 id="样式预览"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#样式预览">#</a>样式预览</h2>
+<p><img src="https://cdn.jsdelivr.net/gh/kaix2301/pictures/img202201071208706.cur" alt="默认指针样式" loading="lazy" decoding="async"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/kaix2301/pictures/img202201071205091.cur" alt="链接悬停指针样式" loading="lazy" decoding="async"></p>
+<h2 id="实现方式"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#实现方式">#</a>实现方式</h2>
+<ul>
+<li>在<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/source/_layout/</span></span></code></span>里，新建文件cursor.styl，内容如下</li>
+</ul>
+<figure><pre><code class="language-stylus">body {
+	cursor: url(https://cdn.jsdelivr.net/gh/kaix2301/pictures/img202201071208706.cur), auto;
+}
+a {
+	cursor: url(https://cdn.jsdelivr.net/gh/kaix2301/pictures/img202201071205091.cur), auto!important;
+}</code></pre></figure>
+<h2 id="大功告成"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#大功告成">#</a>大功告成</h2>
+<p>到这时候，如果你的文件路径正确，可以执行Hexo的三连命令来查看效果了！</p>
+<ul>
+<li>部分教程链接：</li>
+</ul>]]></content:encoded>
+      <category>Hexo</category>
+      <category>Hexo</category>
+      <category>美化</category>
+      <category>指针</category>
+    </item>
+    <item>
+      <title>Hexo美化：个性化主题加载页设计方案</title>
+      <link>https://blog.zhuux.cn/posts/576038b4</link>
+      <guid isPermaLink="true">https://blog.zhuux.cn/posts/576038b4</guid>
+      <pubDate>Mon, 13 Nov 2023 09:06:01 GMT</pubDate>
+      <description>修改安知鱼主题的模板和样式，给 Hexo 博客换上自定义加载动画。</description>
+      <content:encoded><![CDATA[<div class="hexo-note">
+<p>该方法需要对源码进行一定程度上的修改，在修改代码前请务必备份一份在本地</p>
+</div>
+<h2 id="前言"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#前言">#</a>前言</h2>
+<p>Hexo是一款快速、简洁且高效的静态博客框架，它的加载页是展示个人品牌和风格的重要组成部分。通过定制加载页，你可以为你的网站增添个性化的风格，提升用户体验，以及传达特定的信息。</p>
+<p>本文以本站使用的主题 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>anzhiyu</span></span></code></span> 为例，在本教程中，我们将深入探讨如何更换Hexo加载页，从简单的概念到具体的实施步骤，帮助你轻松地定制属于自己的加载页。</p>
+<ul>
+<li>
+<p><strong>加载页的作用</strong>：加载页是指在网页加载完成之前显示的页面，通常用于展示品牌标识、加载进度和欢迎信息。它不仅可以提升用户体验，还可以传达网站的特色和个性。</p>
+</li>
+<li>
+<p><strong>加载页设计的考虑因素</strong>：在定制加载页时，需要考虑网站的整体风格和目标受众。加载页应该与主题风格一致，同时尽量简洁明了，以保持用户的注意力和耐心。</p>
+</li>
+</ul>
+<p>原教程中使用的是<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>butterfly</span></span></code></span>主题，本教程将以<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>anzhiyu</span></span></code></span>的格式进行更改。在此，感谢<strong>百里飞洋</strong>整合并提供了详细的配置教程，以及<strong>小旦</strong>为本站首页效果提供了宝贵的帮助。他们的博客链接如下：</p>
+<h2 id="样式预览"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#样式预览">#</a>样式预览</h2>
+<p><img src="https://blog.zhuux.cn/illustrations/hexo/loading.svg" alt="按下文关键帧简绘的加载动画示意，巫师抬手时三种图形浮起并旋转" width="1200" height="552" loading="lazy" decoding="async"></p>
+<h2 id="操作步骤"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#操作步骤">#</a>操作步骤</h2>
+<h2 id="1新建文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1新建文件">#</a>1、新建文件</h2>
+<ul>
+<li>在<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/layout/includes/loading/</span></span></code></span>里，新建文件wizard.pug，内容如下</li>
+</ul>
+<figure><pre><code class="language-pug">#loading-box
+  .loading-left-bg
+  .loading-right-bg
+  .wizard-scene
+    .wizard-objects
+      .wizard-square
+      .wizard-circle
+      .wizard-triangle
+    .wizard
+      .wizard-body
+      .wizard-right-arm
+        .wizard-right-hand
+      .wizard-left-arm
+        .wizard-left-hand
+      .wizard-head
+        .wizard-beard
+        .wizard-face
+          .wizard-adds
+        .wizard-hat
+          .wizard-hat-of-the-hat
+          .wizard-four-point-star.--first
+          .wizard-four-point-star.--second
+          .wizard-four-point-star.--third
+ 
+script.
+  const preloader = {
+    endLoading: () => {
+      document.getElementById('loading-box').classList.add("loaded");
+    },
+    initLoading: () => {
+      document.getElementById('loading-box').classList.remove("loaded")
+    }
+  }
+  window.addEventListener('load',()=> { preloader.endLoading() })
+  setTimeout(function(){preloader.endLoading();},10000)</code></pre></figure>
+<h2 id="2修改indexpug"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2修改indexpug">#</a>2、修改index.pug</h2>
+<ul>
+<li>找到<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/layout/includes/loading/</span></span></code></span>的<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>index.pug</span></span></code></span>文件，并替换文件内容</li>
+</ul>
+<figure><pre><code class="language-pug">if theme.preloader.source === 1
+  include ./fullpage-loading.pug
+else if theme.preloader.source === 2
+  include ./pace.pug
+else if theme.preloader.source === 3
+  include ./fullpage-loading.pug
+  include ./pace.pug
+else 
+  include ./wizard.pug</code></pre></figure>
+<h2 id="3修改loadingstyl"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#3修改loadingstyl">#</a>3、修改loading.styl</h2>
+<ul>
+<li>找到<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/source/css/_global/</span></span></code></span>,拷贝一份<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>loading.styl</span></span></code></span>并重命名为<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>default.styl</span></span></code></span></li>
+<li>为了便于后续管理,在此目录下新建<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>load_style</span></span></code></span>文件夹，将<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>default.styl</span></span></code></span>放入<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>load_style</span></span></code></span>文件夹中</li>
+<li>修改<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>loading.styl</span></span></code></span>文件，并替换以下内容</li>
+</ul>
+<figure><pre><code class="language-stylus">if hexo-config('preloader.enable')
+  if hexo-config('preloader.source') == '1'
+    @import './personalized/_load_style/default.styl'
+  else if hexo-config('preloader.source') == '2'
+    @import './personalized/_load_style/default.styl'
+  else if hexo-config('preloader.source') == '3'
+    @import './personalized/_load_style/default.styl'
+  else
+    @import './personalized/_load_style/wizard.styl'</code></pre></figure>
+<h2 id="4新建wizardstyl"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#4新建wizardstyl">#</a>4、新建wizard.styl</h2>
+<ul>
+<li>找到<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/source/css/_global/load_style/</span></span></code></span>并新建一个<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>wizard.styl</span></span></code></span>，内容如下</li>
+</ul>
+<figure><pre><code class="language-stylus">.loading-bg
+  position fixed
+  z-index 1000
+  width 50%
+  height 100%
+  background var(--anzhiyu-card-bg)
+  
+#loading-box
+  .loading-left-bg
+    @extend .loading-bg
+    left 0
+  .loading-right-bg
+    @extend .loading-bg
+    right 0
+  &#x26;.loaded
+    z-index -1000
+    .loading-left-bg
+      transition all 1.0s
+      transform translate(-100%, 0)
+    .loading-right-bg
+      transition all 1.0s
+      transform translate(100%, 0)
+      
+#loading-box
+  position fixed
+  z-index 1000
+  display -webkit-box
+  display flex
+  -webkit-box-align center
+  align-items center
+  -webkit-box-pack center
+  justify-content center
+  -webkit-box-orient vertical
+  -webkit-box-direction normal
+  flex-direction column
+  flex-wrap wrap
+  width 100vw
+  height 100vh
+  overflow hidden
+ 
+  &#x26;.loaded
+    .wizard-scene
+      display none
+ 
+.wizard-scene
+  position fixed
+  z-index 1001
+  display -webkit-box
+  display flex
+ 
+.wizard
+  position relative
+  width 190px
+  height 240px
+ 
+.wizard-body
+  position absolute
+  bottom 0
+  left 68px
+  height 100px
+  width 60px
+  background #3f64ce
+  &#x26;::after
+    content ""
+    position absolute
+    bottom 0
+    left 20px
+    height 100px
+    width 60px
+    background #3f64ce
+    -webkit-transform skewX(14deg)
+    transform skewX(14deg)
+ 
+.wizard-right-arm
+  position absolute
+  bottom 74px
+  left 110px
+  height 44px
+  width 90px
+  background #3f64ce
+  border-radius 22px
+  -webkit-transform-origin 16px 22px
+  transform-origin 16px 22px
+  -webkit-transform rotate(70deg)
+  transform rotate(70deg)
+  -webkit-animation right_arm 10s ease-in-out infinite
+  animation right_arm 10s ease-in-out infinite
+  .right-hand
+    position absolute
+    right 8px
+    bottom 8px
+    width 30px
+    height 30px
+    border-radius 50%
+    background #f1c5b4
+    -webkit-transform-origin center center
+    transform-origin center center
+    -webkit-transform rotate(-40deg)
+    transform rotate(-40deg)
+    -webkit-animation right_hand 10s ease-in-out infinite
+    animation right_hand 10s ease-in-out infinite
+  .wizard-right-hand
+    &#x26;::after
+      content ""
+      position absolute
+      right 0px
+      top -8px
+      width 15px
+      height 30px
+      border-radius 10px
+      background #f1c5b4
+      -webkit-transform translateY(16px)
+      transform translateY(16px)
+      -webkit-animation right_finger 10s ease-in-out infinite
+      animation right_finger 10s ease-in-out infinite
+ 
+.wizard-left-arm
+  position absolute
+  bottom 74px
+  left 26px
+  height 44px
+  width 70px
+  background #3f64ce
+  border-bottom-left-radius 8px
+  -webkit-transform-origin 60px 26px
+  transform-origin 60px 26px
+  -webkit-transform rotate(-70deg)
+  transform rotate(-70deg)
+  -webkit-animation left_arm 10s ease-in-out infinite
+  animation left_arm 10s ease-in-out infinite
+  .wizard-left-hand
+    position absolute
+    left -18px
+    top 0
+    width 18px
+    height 30px
+    border-top-left-radius 35px
+    border-bottom-left-radius 35px
+    background #f1c5b4
+    &#x26;::after
+      content ""
+      position absolute
+      right 0
+      top 0
+      width 30px
+      height 15px
+      border-radius 20px
+      background #f1c5b4
+      -webkit-transform-origin right bottom
+      transform-origin right bottom
+      -webkit-transform scaleX(0)
+      transform scaleX(0)
+      -webkit-animation left_finger 10s ease-in-out infinite
+      animation left_finger 10s ease-in-out infinite
+ 
+.wizard-head
+  position absolute
+  top 0
+  left 14px
+  width 160px
+  height 210px
+  -webkit-transform-origin center center
+  transform-origin center center
+  -webkit-transform rotate(-3deg)
+  transform rotate(-3deg)
+  -webkit-animation head 10s ease-in-out infinite
+  animation head 10s ease-in-out infinite
+  .wizard-beard
+    position absolute
+    bottom 0
+    left 38px
+    height 106px
+    width 80px
+    border-bottom-right-radius 55%
+    background #ffffff
+    &#x26;::after
+      content ""
+      position absolute
+      top 16px
+      left -10px
+      width 40px
+      height 20px
+      border-radius 20px
+      background #ffffff
+  .wizard-face
+    position absolute
+    bottom 76px
+    left 38px
+    height 30px
+    width 60px
+    background #f1c5b4
+    &#x26;::before
+      content ""
+      position absolute
+      top 0px
+      left 40px
+      width 20px
+      height 40px
+      border-bottom-right-radius 20px
+      border-bottom-left-radius 20px
+      background #f1c5b4
+    &#x26;::after
+      content ""
+      position absolute
+      top 16px
+      left -10px
+      width 50px
+      height 20px
+      border-radius 20px
+      border-bottom-right-radius 0px
+      background #ffffff
+    .wizard-adds
+      position absolute
+      top 0px
+      left -10px
+      width 40px
+      height 20px
+      border-radius 20px
+      background #f1c5b4
+      &#x26;::after
+        content ""
+        position absolute
+        top 5px
+        left 80px
+        width 15px
+        height 20px
+        border-bottom-right-radius 20px
+        border-top-right-radius 20px
+        background #f1c5b4
+  .wizard-hat
+    position absolute
+    bottom 106px
+    left 0
+    width 160px
+    height 20px
+    border-radius 20px
+    background #3f64ce
+    &#x26;::before
+      content ""
+      position absolute
+      top -70px
+      left 50%
+      -webkit-transform translatex(-50%)
+      transform translatex(-50%)
+      width 0
+      height 0
+      border-style solid
+      border-width 0 34px 70px 50px
+      border-color transparent transparent #3f64ce transparent
+    &#x26;::after
+      content ""
+      position absolute
+      top 0
+      left 0
+      width 160px
+      height 20px
+      background #3f64ce
+      border-radius 20px
+    .wizard-hat-of-the-hat
+      position absolute
+      bottom 78px
+      left 79px
+      width 0
+      height 0
+      border-style solid
+      border-width 0 25px 25px 19px
+      border-color transparent transparent #3f64ce transparent
+      &#x26;::after
+        content ""
+        position absolute
+        top 6px
+        left -4px
+        width 35px
+        height 10px
+        border-radius 10px
+        border-bottom-left-radius 0px
+        background #3f64ce
+        -webkit-transform rotate(40deg)
+        transform rotate(40deg)
+    .wizard-four-point-star
+      position absolute
+      width 12px
+      height 12px
+      &#x26;::after
+        -webkit-transform rotate(156.66deg) skew(45deg)
+        transform rotate(156.66deg) skew(45deg)
+      &#x26;.--first
+        bottom 28px
+        left 46px
+      &#x26;.--second
+        bottom 40px
+        left 80px
+      &#x26;.--third
+        bottom 15px
+        left 108px
+ 
+.wizard-head .wizard-hat .wizard-four-point-star::after, .wizard-head .wizard-hat .wizard-four-point-star::before
+  content ""
+  position absolute
+  background #ffffff
+  display block
+  left 0
+  width 141.4213%
+  top 0
+  bottom 0
+  border-radius 10%
+  -webkit-transform rotate(66.66deg) skewX(45deg)
+  transform rotate(66.66deg) skewX(45deg)
+ 
+.wizard-objects
+  position relative
+  width 200px
+  height 240px
+ 
+.wizard-square
+  position absolute
+  bottom -60px
+  left -5px
+  width 120px
+  height 120px
+  border-radius 50%
+  -webkit-transform rotate(-360deg)
+  transform rotate(-360deg)
+  -webkit-animation path_square 10s ease-in-out infinite
+  animation path_square 10s ease-in-out infinite
+  &#x26;::after
+    content ""
+    position absolute
+    top 10px
+    left 0
+    width 50px
+    height 50px
+    background #9ab3f5
+ 
+.wizard-circle
+  position absolute
+  bottom 10px
+  left 0
+  width 100px
+  height 100px
+  border-radius 50%
+  -webkit-transform rotate(-360deg)
+  transform rotate(-360deg)
+  -webkit-animation path_circle 10s ease-in-out infinite
+  animation path_circle 10s ease-in-out infinite
+  &#x26;::after
+    content ""
+    position absolute
+    bottom -10px
+    left 25px
+    width 50px
+    height 50px
+    border-radius 50%
+    background #c56183
+ 
+.wizard-triangle
+  position absolute
+  bottom -62px
+  left -10px
+  width 110px
+  height 110px
+  border-radius 50%
+  -webkit-transform rotate(-360deg)
+  transform rotate(-360deg)
+  -webkit-animation path_triangle 10s ease-in-out infinite
+  animation path_triangle 10s ease-in-out infinite
+  &#x26;::after
+    content ""
+    position absolute
+    top 0
+    right -10px
+    width 0
+    height 0
+    border-style solid
+    border-width 0 28px 48px 28px
+    border-color transparent transparent #89beb3 transparent
+ 
+ 
+/** 10s animation - 10% = 1s */
+@-webkit-keyframes right_arm
+  0%
+    -webkit-transform rotate(70deg)
+    transform rotate(70deg)
+  10%
+    -webkit-transform rotate(8deg)
+    transform rotate(8deg)
+  15%
+    -webkit-transform rotate(20deg)
+    transform rotate(20deg)
+  20%
+    -webkit-transform rotate(10deg)
+    transform rotate(10deg)
+  25%
+    -webkit-transform rotate(26deg)
+    transform rotate(26deg)
+  30%
+    -webkit-transform rotate(10deg)
+    transform rotate(10deg)
+  35%
+    -webkit-transform rotate(28deg)
+    transform rotate(28deg)
+  40%
+    -webkit-transform rotate(9deg)
+    transform rotate(9deg)
+  45%
+    -webkit-transform rotate(28deg)
+    transform rotate(28deg)
+  50%
+    -webkit-transform rotate(8deg)
+    transform rotate(8deg)
+  58%
+    -webkit-transform rotate(74deg)
+    transform rotate(74deg)
+  62%
+    -webkit-transform rotate(70deg)
+    transform rotate(70deg)
+ 
+@keyframes right_arm
+  0%
+    -webkit-transform rotate(70deg)
+    transform rotate(70deg)
+  10%
+    -webkit-transform rotate(8deg)
+    transform rotate(8deg)
+  15%
+    -webkit-transform rotate(20deg)
+    transform rotate(20deg)
+  20%
+    -webkit-transform rotate(10deg)
+    transform rotate(10deg)
+  25%
+    -webkit-transform rotate(26deg)
+    transform rotate(26deg)
+  30%
+    -webkit-transform rotate(10deg)
+    transform rotate(10deg)
+  35%
+    -webkit-transform rotate(28deg)
+    transform rotate(28deg)
+  40%
+    -webkit-transform rotate(9deg)
+    transform rotate(9deg)
+  45%
+    -webkit-transform rotate(28deg)
+    transform rotate(28deg)
+  50%
+    -webkit-transform rotate(8deg)
+    transform rotate(8deg)
+  58%
+    -webkit-transform rotate(74deg)
+    transform rotate(74deg)
+  62%
+    -webkit-transform rotate(70deg)
+    transform rotate(70deg)
+ 
+@-webkit-keyframes left_arm
+  0%
+    -webkit-transform rotate(-70deg)
+    transform rotate(-70deg)
+  10%
+    -webkit-transform rotate(6deg)
+    transform rotate(6deg)
+  15%
+    -webkit-transform rotate(-18deg)
+    transform rotate(-18deg)
+  20%
+    -webkit-transform rotate(5deg)
+    transform rotate(5deg)
+  25%
+    -webkit-transform rotate(-18deg)
+    transform rotate(-18deg)
+  30%
+    -webkit-transform rotate(5deg)
+    transform rotate(5deg)
+  35%
+    -webkit-transform rotate(-17deg)
+    transform rotate(-17deg)
+  40%
+    -webkit-transform rotate(5deg)
+    transform rotate(5deg)
+  45%
+    -webkit-transform rotate(-18deg)
+    transform rotate(-18deg)
+  50%
+    -webkit-transform rotate(6deg)
+    transform rotate(6deg)
+  58%
+    -webkit-transform rotate(-74deg)
+    transform rotate(-74deg)
+  62%
+    -webkit-transform rotate(-70deg)
+    transform rotate(-70deg)
+ 
+@keyframes left_arm
+  0%
+    -webkit-transform rotate(-70deg)
+    transform rotate(-70deg)
+  10%
+    -webkit-transform rotate(6deg)
+    transform rotate(6deg)
+  15%
+    -webkit-transform rotate(-18deg)
+    transform rotate(-18deg)
+  20%
+    -webkit-transform rotate(5deg)
+    transform rotate(5deg)
+  25%
+    -webkit-transform rotate(-18deg)
+    transform rotate(-18deg)
+  30%
+    -webkit-transform rotate(5deg)
+    transform rotate(5deg)
+  35%
+    -webkit-transform rotate(-17deg)
+    transform rotate(-17deg)
+  40%
+    -webkit-transform rotate(5deg)
+    transform rotate(5deg)
+  45%
+    -webkit-transform rotate(-18deg)
+    transform rotate(-18deg)
+  50%
+    -webkit-transform rotate(6deg)
+    transform rotate(6deg)
+  58%
+    -webkit-transform rotate(-74deg)
+    transform rotate(-74deg)
+  62%
+    -webkit-transform rotate(-70deg)
+    transform rotate(-70deg)
+ 
+@-webkit-keyframes right_hand
+  0%
+    -webkit-transform rotate(-40deg)
+    transform rotate(-40deg)
+  10%
+    -webkit-transform rotate(-20deg)
+    transform rotate(-20deg)
+  15%
+    -webkit-transform rotate(-5deg)
+    transform rotate(-5deg)
+  20%
+    -webkit-transform rotate(-60deg)
+    transform rotate(-60deg)
+  25%
+    -webkit-transform rotate(0deg)
+    transform rotate(0deg)
+  30%
+    -webkit-transform rotate(-60deg)
+    transform rotate(-60deg)
+  35%
+    -webkit-transform rotate(0deg)
+    transform rotate(0deg)
+  40%
+    -webkit-transform rotate(-40deg)
+    transform rotate(-40deg)
+  45%
+    -webkit-transform rotate(-60deg)
+    transform rotate(-60deg)
+  50%
+    -webkit-transform rotate(10deg)
+    transform rotate(10deg)
+  60%
+    -webkit-transform rotate(-40deg)
+    transform rotate(-40deg)
+ 
+ 
+@keyframes right_hand
+  0%
+    -webkit-transform rotate(-40deg)
+    transform rotate(-40deg)
+  10%
+    -webkit-transform rotate(-20deg)
+    transform rotate(-20deg)
+  15%
+    -webkit-transform rotate(-5deg)
+    transform rotate(-5deg)
+  20%
+    -webkit-transform rotate(-60deg)
+    transform rotate(-60deg)
+  25%
+    -webkit-transform rotate(0deg)
+    transform rotate(0deg)
+  30%
+    -webkit-transform rotate(-60deg)
+    transform rotate(-60deg)
+  35%
+    -webkit-transform rotate(0deg)
+    transform rotate(0deg)
+  40%
+    -webkit-transform rotate(-40deg)
+    transform rotate(-40deg)
+  45%
+    -webkit-transform rotate(-60deg)
+    transform rotate(-60deg)
+  50%
+    -webkit-transform rotate(10deg)
+    transform rotate(10deg)
+  60%
+    -webkit-transform rotate(-40deg)
+    transform rotate(-40deg)
+ 
+@-webkit-keyframes right_finger
+  0%
+    -webkit-transform translateY(16px)
+    transform translateY(16px)
+  10%
+    -webkit-transform none
+    transform none
+  50%
+    -webkit-transform none
+    transform none
+  60%
+    -webkit-transform translateY(16px)
+    transform translateY(16px)
+ 
+@keyframes right_finger
+  0%
+    -webkit-transform translateY(16px)
+    transform translateY(16px)
+  10%
+    -webkit-transform none
+    transform none
+  50%
+    -webkit-transform none
+    transform none
+  60%
+    -webkit-transform translateY(16px)
+    transform translateY(16px)
+ 
+@-webkit-keyframes left_finger
+  0%
+    -webkit-transform scaleX(0)
+    transform scaleX(0)
+  10%
+    -webkit-transform scaleX(1) rotate(6deg)
+    transform scaleX(1) rotate(6deg)
+  15%
+    -webkit-transform scaleX(1) rotate(0deg)
+    transform scaleX(1) rotate(0deg)
+  20%
+    -webkit-transform scaleX(1) rotate(8deg)
+    transform scaleX(1) rotate(8deg)
+  25%
+    -webkit-transform scaleX(1) rotate(0deg)
+    transform scaleX(1) rotate(0deg)
+  30%
+    -webkit-transform scaleX(1) rotate(7deg)
+    transform scaleX(1) rotate(7deg)
+  35%
+    -webkit-transform scaleX(1) rotate(0deg)
+    transform scaleX(1) rotate(0deg)
+  40%
+    -webkit-transform scaleX(1) rotate(5deg)
+    transform scaleX(1) rotate(5deg)
+  45%
+    -webkit-transform scaleX(1) rotate(0deg)
+    transform scaleX(1) rotate(0deg)
+  50%
+    -webkit-transform scaleX(1) rotate(6deg)
+    transform scaleX(1) rotate(6deg)
+  58%
+    -webkit-transform scaleX(0)
+    transform scaleX(0)
+ 
+@keyframes left_finger
+  0%
+    -webkit-transform scaleX(0)
+    transform scaleX(0)
+  10%
+    -webkit-transform scaleX(1) rotate(6deg)
+    transform scaleX(1) rotate(6deg)
+  15%
+    -webkit-transform scaleX(1) rotate(0deg)
+    transform scaleX(1) rotate(0deg)
+  20%
+    -webkit-transform scaleX(1) rotate(8deg)
+    transform scaleX(1) rotate(8deg)
+  25%
+    -webkit-transform scaleX(1) rotate(0deg)
+    transform scaleX(1) rotate(0deg)
+  30%
+    -webkit-transform scaleX(1) rotate(7deg)
+    transform scaleX(1) rotate(7deg)
+  35%
+    -webkit-transform scaleX(1) rotate(0deg)
+    transform scaleX(1) rotate(0deg)
+  40%
+    -webkit-transform scaleX(1) rotate(5deg)
+    transform scaleX(1) rotate(5deg)
+  45%
+    -webkit-transform scaleX(1) rotate(0deg)
+    transform scaleX(1) rotate(0deg)
+  50%
+    -webkit-transform scaleX(1) rotate(6deg)
+    transform scaleX(1) rotate(6deg)
+  58%
+    -webkit-transform scaleX(0)
+    transform scaleX(0)
+ 
+@-webkit-keyframes head
+  0%
+    -webkit-transform rotate(-3deg)
+    transform rotate(-3deg)
+  10%
+    -webkit-transform translatex(10px) rotate(7deg)
+    transform translatex(10px) rotate(7deg)
+  50%
+    -webkit-transform translatex(0px) rotate(0deg)
+    transform translatex(0px) rotate(0deg)
+  56%
+    -webkit-transform rotate(-3deg)
+    transform rotate(-3deg)
+ 
+@keyframes head
+  0%
+    -webkit-transform rotate(-3deg)
+    transform rotate(-3deg)
+  10%
+    -webkit-transform translatex(10px) rotate(7deg)
+    transform translatex(10px) rotate(7deg)
+  50%
+    -webkit-transform translatex(0px) rotate(0deg)
+    transform translatex(0px) rotate(0deg)
+  56%
+    -webkit-transform rotate(-3deg)
+    transform rotate(-3deg)
+/** 10s animation - 10% = 1s */
+@-webkit-keyframes path_circle
+  0%
+    -webkit-transform translateY(0)
+    transform translateY(0)
+  10%
+    -webkit-transform translateY(-100px) rotate(-5deg)
+    transform translateY(-100px) rotate(-5deg)
+  55%
+    -webkit-transform translateY(-100px) rotate(-360deg)
+    transform translateY(-100px) rotate(-360deg)
+  58%
+    -webkit-transform translateY(-100px) rotate(-360deg)
+    transform translateY(-100px) rotate(-360deg)
+  63%
+    -webkit-transform rotate(-360deg)
+    transform rotate(-360deg)
+ 
+@keyframes path_circle
+  0%
+    -webkit-transform translateY(0)
+    transform translateY(0)
+  10%
+    -webkit-transform translateY(-100px) rotate(-5deg)
+    transform translateY(-100px) rotate(-5deg)
+  55%
+    -webkit-transform translateY(-100px) rotate(-360deg)
+    transform translateY(-100px) rotate(-360deg)
+  58%
+    -webkit-transform translateY(-100px) rotate(-360deg)
+    transform translateY(-100px) rotate(-360deg)
+  63%
+    -webkit-transform rotate(-360deg)
+    transform rotate(-360deg)
+ 
+@-webkit-keyframes path_square
+  0%
+    -webkit-transform translateY(0)
+    transform translateY(0)
+  10%
+    -webkit-transform translateY(-155px) translatex(-15px) rotate(10deg)
+    transform translateY(-155px) translatex(-15px) rotate(10deg)
+  55%
+    -webkit-transform translateY(-155px) translatex(-15px) rotate(-350deg)
+    transform translateY(-155px) translatex(-15px) rotate(-350deg)
+  57%
+    -webkit-transform translateY(-155px) translatex(-15px) rotate(-350deg)
+    transform translateY(-155px) translatex(-15px) rotate(-350deg)
+  63%
+    -webkit-transform rotate(-360deg)
+    transform rotate(-360deg)
+ 
+@keyframes path_square
+  0%
+    -webkit-transform translateY(0)
+    transform translateY(0)
+  10%
+    -webkit-transform translateY(-155px) translatex(-15px) rotate(10deg)
+    transform translateY(-155px) translatex(-15px) rotate(10deg)
+  55%
+    -webkit-transform translateY(-155px) translatex(-15px) rotate(-350deg)
+    transform translateY(-155px) translatex(-15px) rotate(-350deg)
+  57%
+    -webkit-transform translateY(-155px) translatex(-15px) rotate(-350deg)
+    transform translateY(-155px) translatex(-15px) rotate(-350deg)
+  63%
+    -webkit-transform rotate(-360deg)
+    transform rotate(-360deg)
+ 
+@-webkit-keyframes path_triangle
+  0%
+    -webkit-transform translateY(0)
+    transform translateY(0)
+  10%
+    -webkit-transform translateY(-172px) translatex(10px) rotate(-10deg)
+    transform translateY(-172px) translatex(10px) rotate(-10deg)
+  55%
+    -webkit-transform translateY(-172px) translatex(10px) rotate(-365deg)
+    transform translateY(-172px) translatex(10px) rotate(-365deg)
+  58%
+    -webkit-transform translateY(-172px) translatex(10px) rotate(-365deg)
+    transform translateY(-172px) translatex(10px) rotate(-365deg)
+  63%
+    -webkit-transform rotate(-360deg)
+    transform rotate(-360deg)
+ 
+@keyframes path_triangle
+  0%
+    -webkit-transform translateY(0)
+    transform translateY(0)
+  10%
+    -webkit-transform translateY(-172px) translatex(10px) rotate(-10deg)
+    transform translateY(-172px) translatex(10px) rotate(-10deg)
+  55%
+    -webkit-transform translateY(-172px) translatex(10px) rotate(-365deg)
+    transform translateY(-172px) translatex(10px) rotate(-365deg)
+  58%
+    -webkit-transform translateY(-172px) translatex(10px) rotate(-365deg)
+    transform translateY(-172px) translatex(10px) rotate(-365deg)
+  63%
+    -webkit-transform rotate(-360deg)
+    transform rotate(-360deg)</code></pre></figure>
+<h2 id="5修改主题配置文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#5修改主题配置文件">#</a>5、修改主题配置文件</h2>
+<ul>
+<li>在主题配置文件中找到<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>preloader</span></span></code></span>,修改如下</li>
+</ul>
+<figure><pre><code class="language-yaml"># Loading Animation (加载动画)
+preloader:
+  enable: true
+  # source
+  # 1. fullpage-loading
+  # 2. pace (progress bar)
+  # 3. all
+  # 4. wizard(custom)
+  source: 4
+  # pace theme (see https://codebyzach.github.io/pace/)
+  pace_css_url:
+  avatar: xxx # 自定加载动画义头像</code></pre></figure>
+<h2 id="6大功告成"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#6大功告成">#</a>6、大功告成</h2>
+<p>到这时候，如果你的文件配置正确，可以执行Hexo的三连命令来查看效果了！</p>
+<ul>
+<li>改动参考</li>
+</ul>]]></content:encoded>
+      <category>Hexo</category>
+      <category>Hexo</category>
+      <category>美化</category>
+      <category>加载页</category>
+    </item>
+    <item>
+      <title>Hexo美化：自适应切换渐进式加载首页图</title>
+      <link>https://blog.zhuux.cn/posts/f730aac1</link>
+      <guid isPermaLink="true">https://blog.zhuux.cn/posts/f730aac1</guid>
+      <pubDate>Sat, 21 Oct 2023 11:48:57 GMT</pubDate>
+      <description>为手机和桌面分别配置首页图，先显示模糊缩略图，再切换到清晰大图。</description>
+      <content:encoded><![CDATA[<div class="hexo-note">
+<p>该方法通过外部引入，无需修改主题源文件</p>
+</div>
+<h2 id="前言"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#前言">#</a>前言</h2>
+<p>随着互联网技术的发展，越来越多的人选择使用静态博客来展示自己的个人风格和内容。在一个偶然的机会下，我接触了<strong>Hexo</strong>静态博客的搭建与使用，并且对其进行了美化。</p>
+<p>本文以本站使用的主题 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>anzhiyu</span></span></code></span> 为例，介绍了如何为首页顶部图配置渐进式加载。渐进式加载是一种优化网页性能和用户体验的技术，它可以让图片在加载过程中逐渐显示出清晰度，从而避免了图片加载缓慢或失败时出现的空白或占位符。这个方法同样适用于一图流的博客背景，因此我们只需要更改部分代码即可实现本站首页效果。为了方便读者的阅读和参考，本文将详细描述操作步骤，并提供相关的截图和示例。在此，我要感谢<strong>石头姐</strong>提供了详细的配置教程，以及<strong>小旦</strong>为本站首页效果提供了宝贵的帮助。他们的博客链接如下：</p>
+<p>通过本文的介绍，我希望能够帮助更多的<strong>Hexo</strong>用户实现渐进式加载的效果，提升博客的美观性和性能。</p>
+<h2 id="样式预览"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#样式预览">#</a>样式预览</h2>
+<p><img src="https://bu.dusays.com/2023/09/28/6515293424689.gif" alt="图片渐进加载效果" width="480" height="272" loading="lazy" decoding="async"></p>
+<ul>
+<li>原理是先加载小图文件并进行高斯模糊处理，在大图加载完成后再对大图进行加载。</li>
+</ul>
+<h2 id="操作步骤"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#操作步骤">#</a>操作步骤</h2>
+<h2 id="1新建文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1新建文件">#</a>1、新建文件</h2>
+<ul>
+<li>新建文件<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/source/js/imgloaded.js</span></span></code></span>新增以下内容，并按照注释调整照片路径</li>
+</ul>
+
+<figure><pre><code class="language-json">// 首页头图加载优化
+/**
+ * @description 实现medium的渐进加载背景的效果
+ */
+class ProgressiveLoad {
+    constructor(smallSrc, largeSrc) {
+      this.smallSrc = smallSrc;
+      this.largeSrc = largeSrc;
+      this.initTpl();
+    }
+  
+    /**
+     * @description 生成ui模板
+     */
+    initTpl() {
+      this.container = document.createElement('div');
+      this.smallStage = document.createElement('div');
+      this.largeStage = document.createElement('div');
+      this.smallImg = new Image();
+      this.largeImg = new Image();
+      this.container.className = 'pl-container';
+      this.smallStage.className = 'pl-img pl-blur';
+      this.largeStage.className = 'pl-img';
+      this.container.appendChild(this.smallStage);
+      this.container.appendChild(this.largeStage);
+      this.smallImg.onload = this._onSmallLoaded.bind(this);
+      this.largeImg.onload = this._onLargeLoaded.bind(this);
+    }
+  
+    /**
+     * @description 加载背景
+     */
+    progressiveLoad() {
+      this.smallImg.src = this.smallSrc;
+      this.largeImg.src = this.largeSrc;
+    }
+  
+    /**
+     * @description 大图加载完成
+     */
+    _onLargeLoaded() {
+      this.largeStage.classList.add('pl-visible');
+      this.largeStage.style.backgroundImage = `url('${this.largeSrc}')`;
+    }
+  
+    /**
+     * @description 小图加载完成
+     */
+    _onSmallLoaded() {
+      this.smallStage.classList.add('pl-visible');
+      this.smallStage.style.backgroundImage = `url('${this.smallSrc}')`;
+    }
+  }
+  
+  const executeLoad = (config, target) => {
+    console.log('执行渐进背景替换');
+    const isMobile = window.matchMedia('(max-width: 767px)').matches;
+    const loader = new ProgressiveLoad(
+      isMobile ? config.mobileSmallSrc : config.smallSrc,
+      isMobile ? config.mobileLargeSrc : config.largeSrc
+    );
+    // 和背景图颜色保持一致，防止高斯模糊后差异较大
+    if (target.children[0]) {
+      target.insertBefore(loader.container, target.children[0]);
+    }
+    loader.progressiveLoad();
+  };
+  
+  const config = {
+    smallSrc: '/img/xiaotu.jpg', // 小图链接 尽可能配置小于100k的图片
+    largeSrc: '/img/tu.jpg', // 大图链接 最终显示的图片
+    mobileSmallSrc: '/img/sjxt.jpg', // 手机端小图链接 尽可能配置小于100k的图片
+    mobileLargeSrc: '/img/sjdt.jpg', // 手机端大图链接 最终显示的图片
+    enableRoutes: ['/'],
+    };
+ 
+  function initProgressiveLoad(config) {
+    const target = document.getElementById('page-header');
+    if (target &#x26;&#x26; target.classList.contains('full_page')) {
+      executeLoad(config, target);
+    }
+  }
+  
+  function onPJAXComplete(config) {
+    const target = document.getElementById('page-header');
+    if (target &#x26;&#x26; target.classList.contains('full_page')) {
+      initProgressiveLoad(config);
+    }
+  }
+ 
+  document.addEventListener("DOMContentLoaded", function() {
+    initProgressiveLoad(config);
+  });
+  
+  document.addEventListener("pjax:complete", function() {
+    onPJAXComplete(config);
+  });
+  </code></pre></figure>
+
+
+<figure><pre><code class="language-json">// 首页一图流加载优化
+/**
+ * @description 实现medium的渐进加载背景的效果
+ */
+(function() {
+  class ProgressiveLoad {
+    constructor(smallSrc, largeSrc) {
+      this.smallSrc = smallSrc;
+      this.largeSrc = largeSrc;
+      this.initTpl();
+      this.container.addEventListener('animationend', () => {
+        this.smallStage.style.display = 'none'; 
+      }, {once: true});
+    }
+ 
+    initTpl() {
+      this.container = document.createElement('div');
+      this.smallStage = document.createElement('div');
+      this.largeStage = document.createElement('div');
+      this.smallImg = new Image();
+      this.largeImg = new Image();
+      this.container.className = 'pl-container';
+      this.smallStage.className = 'pl-img pl-blur';
+      this.largeStage.className = 'pl-img';
+      this.container.appendChild(this.smallStage);
+      this.container.appendChild(this.largeStage);
+      this.smallImg.onload = this._onSmallLoaded.bind(this);
+      this.largeImg.onload = this._onLargeLoaded.bind(this);
+    }
+ 
+    progressiveLoad() {
+      this.smallImg.src = this.smallSrc;
+      this.largeImg.src = this.largeSrc;
+    }
+ 
+    _onLargeLoaded() {
+      this.largeStage.classList.add('pl-visible');
+      this.largeStage.style.backgroundImage = `url('${this.largeSrc}')`;
+    }
+ 
+    _onSmallLoaded() {
+      this.smallStage.classList.add('pl-visible');
+      this.smallStage.style.backgroundImage = `url('${this.smallSrc}')`;
+    }
+  }
+ 
+  const executeLoad = (config, target) => {
+    console.log('执行渐进背景替换');
+    const isMobile = window.matchMedia('(max-width: 767px)').matches;
+    const loader = new ProgressiveLoad(
+      isMobile ? config.mobileSmallSrc : config.smallSrc,
+      isMobile ? config.mobileLargeSrc : config.largeSrc
+    );
+    if (target.children[0]) {
+      target.insertBefore(loader.container, target.children[0]);
+    }
+    loader.progressiveLoad();
+  };
+ 
+  const ldconfig = {
+    light: {
+	  smallSrc: '/img/bg2_80kbver.jpg', //浅色模式 小图链接 尽可能配置小于100k的图片 
+	  largeSrc: '/img/bg2.jpg', //浅色模式 大图链接 最终显示的图片
+	  mobileSmallSrc: '/img/bg2_80kbver.jpg', //手机端浅色小图链接 尽可能配置小于100k的图片
+	  mobileLargeSrc: '/img/bg2.jpg', //手机端浅色大图链接 最终显示的图片
+	  enableRoutes: ['/'],
+	  },
+	dark: {
+	  smallSrc: '/img/bg1_80kbver.jpg', //深色模式 小图链接 尽可能配置小于100k的图片 
+	  largeSrc: '/img/bg1.jpg', //深色模式 大图链接 最终显示的图片
+	  mobileSmallSrc: '/img/bg1_80kbver.jpg', //手机端深色模式小图链接 尽可能配置小于100k的图片
+	  mobileLargeSrc: '/img/bg1.jpg', //手机端深色大图链接 最终显示的图片
+	  enableRoutes: ['/'],
+	  },
+	};
+ 
+    const getCurrentTheme = () => {
+      return document.documentElement.getAttribute('data-theme'); 
+    }
+ 
+    const onThemeChange = () => {
+      const currentTheme = getCurrentTheme();
+      const config = ldconfig[currentTheme];
+      initProgressiveLoad(config);
+      document.addEventListener("DOMContentLoaded", function() {
+        initProgressiveLoad(config);
+      });
+    
+      document.addEventListener("pjax:complete", function() {
+        onPJAXComplete(config);
+      });
+    }
+ 
+    let initTheme = getCurrentTheme();
+    let initConfig = ldconfig[initTheme];
+    initProgressiveLoad(initConfig);
+ 
+  const observer = new MutationObserver(mutations => {
+    mutations.forEach(mutation => {
+      if (mutation.attributeName === "data-theme" &#x26;&#x26; location.pathname === '/') {
+        onThemeChange();
+      }
+    });
+  });
+  
+  observer.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["data-theme"]  
+  });
+ 
+  function initProgressiveLoad(config) {
+    const container = document.querySelector('.pl-container');
+    if (container) {
+      container.remove();
+    }
+    const target = document.getElementById('page-header');
+    if (target &#x26;&#x26; target.classList.contains('full_page')) {
+      executeLoad(config, target);
+    }
+  }
+ 
+  function onPJAXComplete(config) {
+    const target = document.getElementById('page-header');
+    if (target &#x26;&#x26; target.classList.contains('full_page')) {
+      initProgressiveLoad(config);
+    }
+  }
+ 
+})();
+ </code></pre></figure>
+
+<ul>
+<li>新建文件<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/source/css/imgloaded.css</span></span></code></span>新增以下内容，并按照注释自行决定调整内容</li>
+</ul>
+
+<figure><pre><code class="language-css">/* 首页头图加载 */  
+.pl-container {  
+  width: 100%;  
+  height: 100%;  
+  position: relative;  /* 一图流这里改fixed */  
+  /* 一图流这里加z-index: -2; */ 
+  overflow: hidden;  
+  will-change: transform; /* 添加性能优化 */  
+  /* blur-to-clear模糊动画2s */
+  animation: blur-to-clear 2s cubic-bezier(.62,.21,.25,1) 0s 1 normal backwards running, scale 1.5s cubic-bezier(.62,.21,.25,1) 0s 1 both;  
+}  
+.pl-img {  
+  width: 100%;  
+  height: 100%;  
+  position: absolute;  
+  background-position: center;  
+  background-size: cover;  
+  background-repeat: no-repeat;  
+  opacity: 0;  
+  transition: opacity 1s;  
+}  
+  
+@keyframes blur-to-clear {  
+  0% {  
+    filter: blur(50px);  
+    opacity: 1;  
+  }  
+  100% {  
+    filter: blur(0);  
+    opacity: 1;  
+  }  
+}  
+  
+@keyframes scale {  
+  0% {  
+    transform: scale(1.5) translateZ(0);  
+    opacity: 0;  
+  }  
+  to {  
+    transform: scale(1) translateZ(0);  
+    opacity: 1;  
+  }  
+}  
+  
+.pl-visible {  
+  opacity: 1;  
+}  
+  
+.pl-blur {  
+  /* 小图锯齿多，增加高斯模糊 */  
+  filter: blur(50px);  
+}</code></pre></figure>
+
+
+<figure><pre><code class="language-css">/* 首页头图加载 */
+.pl-container {
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  position: fixed;
+  overflow: hidden;
+  will-change: transform; /* 添加性能优化 */
+  animation: blur-to-clear 2s cubic-bezier(.62,.21,.25,1) 0s 1 normal backwards running, scale 1.5s cubic-bezier(.62,.21,.25,1) 0s 1 both;
+}
+.pl-img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 1s;
+}
+ 
+@keyframes blur-to-clear {
+  0% {
+    filter: blur(50px);
+    opacity: 1;
+  }
+  100% {
+    filter: blur(0);
+    opacity: 1;
+  }
+}
+ 
+@keyframes scale {
+  0% {
+    transform: scale(1.5) translateZ(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateZ(0);
+    opacity: 1;
+  }
+}
+ 
+.pl-visible {
+  opacity: 1;
+}
+ 
+.pl-blur {
+  /* 小图锯齿多，增加高斯模糊 */
+  filter: blur(50px);
+}</code></pre></figure>
+
+<h2 id="2引入文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2引入文件">#</a>2、引入文件</h2>
+<ul>
+<li>在<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>_config.anzhiyu.yml</span></span></code></span>主题配置文件下<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>inject</span></span></code></span>配置项中<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>head</span></span></code></span>和<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>bottom</span></span></code></span>处</li>
+<li>分别引入<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>imgloaded.css</span></span></code></span>和<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>imgloaded.js</span></span></code></span>文件</li>
+</ul>
+<figure><pre><code class="language-yaml">inject:  
+  head:  
+    - &#x3C;link rel="stylesheet" href="https://blog.zhuux.cn/css/imgloaded.css?1">  
+  
+  bottom:  
+    - &#x3C;script async data-pjax src="https://blog.zhuux.cn/js/imgloaded.js?1">&#x3C;/script> # 首页图片渐进式加载</code></pre></figure>
+<h2 id="3配置图片"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#3配置图片">#</a>3、配置图片</h2>
+<ul>
+<li>为了使用顶部图功能，你必须在主题配置文件中设置<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>top_image</span></span></code></span>为<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>true</span></span></code></span>。然后，你可以在<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>top_image_url</span></span></code></span>中留空或者填写任意字符串，因为这个值不会影响图片的显示。图片的加载和渲染是由js文件实现的，所以你不需要在配置文件中提供图片的源地址。</li>
+</ul>
+<figure><pre><code class="language-yaml"># The banner image of home page
+index_img: "background: url() top / cover no-repeat"</code></pre></figure>
+<ul>
+<li>在<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>imgloaded.js</span></span></code></span>中的73到76行（或是83到86行）修改以下示例的部分</li>
+<li>若是首页一图流渐进式加载的<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>imgloaded.js</span></span></code></span>则修改56到71行</li>
+</ul>
+
+<figure><pre><code class="language-json">const config = {  
+  smallSrc: '/img/xiaotu.jpg', // 小图链接 尽可能配置小于100k的图片  
+  largeSrc: '/img/tu.jpg', // 大图链接 最终显示的图片  
+  mobileSmallSrc: '/img/sjxt.jpg', // 手机端小图链接 尽可能配置小于100k的图片  
+  mobileLargeSrc: '/img/sjdt.jpg', // 手机端大图链接 最终显示的图片  
+  enableRoutes: ['/'],  
+  };</code></pre></figure>
+
+
+<figure><pre><code class="language-json">const ldconfig = {
+    light: {
+	    smallSrc: '/img/bg2_80kbver.jpg', //浅色模式 小图链接 尽可能配置小于100k的图片 
+	    largeSrc: '/img/bg2.jpg', //浅色模式 大图链接 最终显示的图片
+	    mobileSmallSrc: '/img/bg2_80kbver.jpg', //手机端浅色小图链接 尽可能配置小于100k的图片
+	    mobileLargeSrc: '/img/bg2.jpg', //手机端浅色大图链接 最终显示的图片
+	    enableRoutes: ['/'],
+	    },
+    dark: {
+	    smallSrc: '/img/bg1_80kbver.jpg', //深色模式 小图链接 尽可能配置小于100k的图片 
+	    largeSrc: '/img/bg1.jpg', //深色模式 大图链接 最终显示的图片
+	    mobileSmallSrc: '/img/bg1_80kbver.jpg', //手机端深色模式小图链接 尽可能配置小于100k的图片
+	    mobileLargeSrc: '/img/bg1.jpg', //手机端深色大图链接 最终显示的图片
+	    enableRoutes: ['/'],
+	    },
+	};</code></pre></figure>
+
+<h2 id="4图片懒加载配置修改"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#4图片懒加载配置修改">#</a>4、图片懒加载配置修改</h2>
+<ul>
+<li>本文的这一部分是根据<strong>小旦</strong>的概括而写的，作者在此注明出处。</li>
+</ul>
+<figure><pre><code class="language-text">lazyload:
+  enable: true
+  field: post # site/post
+  placeholder:
+  blur: true
+  progressive: true</code></pre></figure>
+<h2 id="5大功告成"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#5大功告成">#</a>5、大功告成</h2>
+<p>到这时候，如果你的图片文件配置正确，可以执行Hexo的三连命令来查看效果了！</p>
+<ul>
+<li>部分教程链接：</li>
+</ul>]]></content:encoded>
+      <category>Hexo</category>
+      <category>Hexo</category>
+      <category>美化</category>
+      <category>背景</category>
+    </item>
+  </channel>
+</rss>

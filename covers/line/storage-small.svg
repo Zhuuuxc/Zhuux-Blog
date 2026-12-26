@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="168" viewBox="0 0 400 210">
+  <style>
+    :root{--bg:#eeece6;--paper:#faf9f5;--ink:#393735;--accent:#b9aaca}
+    @media (prefers-color-scheme:dark){
+      :root{--bg:#1c1d1d;--paper:#252627;--ink:#e2dfd7;--accent:#aa99be}
+    }
+    .paper{fill:var(--paper)}.accent{fill:var(--accent)}.ink{fill:var(--ink)}
+    .hatch{fill:url(#lines)}.fine{stroke-width:1.65}
+  </style>
+  <defs>
+    <pattern id="lines" width="8" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="9" height="5" fill="var(--paper)"/>
+      <path d="M1 0V5" stroke="var(--ink)" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="210" fill="var(--bg)"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round">
+    <path class="paper" d="M166 106C118 102 126 56 162 57C180 21 226 32 234 62C272 53 282 103 244 106Z"/>
+    <path class="accent" d="M193 113V77H179L200 54L221 77H207V113Z"/>
+    <path class="hatch" d="M129 122L151 98H249L271 122V150Q271 157 264 157H136Q129 157 129 150Z"/>
+    <rect class="paper" x="129" y="120" width="142" height="37" rx="7"/>
+    <circle class="accent" cx="148" cy="139" r="5"/><path d="M182 136H218V142H182Z"/>
+  </g>
+</svg>
