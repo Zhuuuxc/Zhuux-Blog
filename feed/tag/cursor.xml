@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>煮雪话河山 · 指针</title>
+    <link>https://blog.zhuux.cn/</link>
+    <description>如月之恒，如日之升</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 21 Nov 2023 11:30:27 GMT</lastBuildDate>
+    <managingEditor>62405816@qq.com (煮雪话河山)</managingEditor>
+    <atom:link href="https://blog.zhuux.cn/feed/tag/cursor.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hexo美化：个性化鼠标指针样式</title>
+      <link>https://blog.zhuux.cn/posts/c57f6a8e</link>
+      <guid isPermaLink="true">https://blog.zhuux.cn/posts/c57f6a8e</guid>
+      <pubDate>Tue, 21 Nov 2023 11:30:27 GMT</pubDate>
+      <description>用两条样式规则，让鼠标移到链接上时切换成另一枚自定义指针。</description>
+      <content:encoded><![CDATA[<div class="hexo-note">
+<p>该方法通过外部引入，无需修改主题源文件</p>
+</div>
+<h2 id="前言"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#前言">#</a>前言</h2>
+<p>当我们使用电脑进行日常操作时，鼠标指针是我们与计算机界面直接交互的关键元素之一。然而，在大多数情况下，我们使用的鼠标指针样式都是统一的，这往往会导致视觉疲劳和操作困难。因此，个性化鼠标指针样式的重要性愈发凸显。定制化的鼠标指针不仅可以提升用户体验，也能够在繁忙的工作中带来更高的效率和愉悦感。随着个性化需求的不断增长，个性化鼠标指针样式已经成为了提升用户体验的重要途径之一。</p>
+<p>文以本站使用的主题 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>anzhiyu</span></span></code></span> 为例，我将用最易操作的方式更改本站鼠标指针样式。</p>
+<h2 id="样式预览"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#样式预览">#</a>样式预览</h2>
+<p><img src="https://cdn.jsdelivr.net/gh/kaix2301/pictures/img202201071208706.cur" alt="默认指针样式" loading="lazy" decoding="async"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/kaix2301/pictures/img202201071205091.cur" alt="链接悬停指针样式" loading="lazy" decoding="async"></p>
+<h2 id="实现方式"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#实现方式">#</a>实现方式</h2>
+<ul>
+<li>在<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/source/_layout/</span></span></code></span>里，新建文件cursor.styl，内容如下</li>
+</ul>
+<figure><pre><code class="language-stylus">body {
+	cursor: url(https://cdn.jsdelivr.net/gh/kaix2301/pictures/img202201071208706.cur), auto;
+}
+a {
+	cursor: url(https://cdn.jsdelivr.net/gh/kaix2301/pictures/img202201071205091.cur), auto!important;
+}</code></pre></figure>
+<h2 id="大功告成"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#大功告成">#</a>大功告成</h2>
+<p>到这时候，如果你的文件路径正确，可以执行Hexo的三连命令来查看效果了！</p>
+<ul>
+<li>部分教程链接：</li>
+</ul>]]></content:encoded>
+      <category>Hexo</category>
+      <category>Hexo</category>
+      <category>美化</category>
+      <category>指针</category>
+    </item>
+  </channel>
+</rss>

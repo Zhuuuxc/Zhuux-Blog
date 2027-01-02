@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>煮雪话河山 · Docker</title>
+    <link>https://blog.zhuux.cn/</link>
+    <description>如月之恒，如日之升</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 12 Sep 2023 20:34:42 GMT</lastBuildDate>
+    <managingEditor>62405816@qq.com (煮雪话河山)</managingEditor>
+    <atom:link href="https://blog.zhuux.cn/feed/tag/docker.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>快速部署AList到云服务器：Docker的最佳实践</title>
+      <link>https://blog.zhuux.cn/posts/c375037e</link>
+      <guid isPermaLink="true">https://blog.zhuux.cn/posts/c375037e</guid>
+      <pubDate>Tue, 12 Sep 2023 20:34:42 GMT</pubDate>
+      <description>用 1Panel 在云服务器安装 AList，配置反向代理并启用 HTTPS。</description>
+      <content:encoded><![CDATA[<h2 id="什么是alist"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#什么是alist">#</a>什么是AList?</h2>
+<p>AList是一个文件列表程序，支持多种存储，支持网页浏览和WebDAV，后端基于golang最好的http框架gin，前端使用vue和ant design。它可以将你的网盘挂载到一起，方便统一管理。</p>
+<p>支持的网盘有：本地电脑磁盘、FTP、SFTP、WebDAV、SMB、对象存储、115、123、百度、阿里云、MEGA、谷歌云盘、谷歌相册、移动、天翼、onedrive、pikpak、迅雷、夸克、蓝奏云、迅雷、Cloudreve等等。</p>
+<p>官网 <a href="https://alist.nn.ci/zh/">Home | AList Docs (nn.ci)</a></p>
+<hr>
+<h2 id="alist部署方式"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#alist部署方式">#</a>AList部署方式</h2>
+<p>为了方便使用直接搬运一份进博客里，个人使用的是云服务器进行部署，下文会有详细说明。
+AList部署方式来源<a href="https://alist.nn.ci/zh/guide/install/script.html">AList</a></p>
+<h2 id="1一键脚本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1一键脚本">#</a>1.一键脚本</h2>
+<p>仅适用于Linux amd64/arm64 平台</p>
+<h3 id="安装"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#安装">#</a>安装</h3>
+<figure><pre><code class="language-text">curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s install</code></pre></figure>
+<h3 id="更新"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#更新">#</a>更新</h3>
+<figure><pre><code class="language-text">curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s update</code></pre></figure>
+<h3 id="卸载"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#卸载">#</a>卸载</h3>
+<figure><pre><code class="language-text">curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s uninstall</code></pre></figure>
+<h3 id="自定义路径"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#自定义路径">#</a>自定义路径</h3>
+<p>默认安装在 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>/opt/alist</span></span></code></span> 中。 自定义安装路径，将安装路径作为第二个参数添加，必须是绝对路径（如果路径以 alist 结尾，则直接安装到给定路径，否则会安装在给定路径 alist 目录下），如 安装到 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>/root</span></span></code></span>：</p>
+<figure><pre><code class="language-text"># Install
+curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s install /root
+# update
+curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s update /root
+# Uninstall
+curl -fsSL "https://alist.nn.ci/v3.sh" | bash -s uninstall /root</code></pre></figure>
+<ul>
+<li>启动: <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl start alist</span></span></code></span></li>
+<li>关闭: <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl stop alist</span></span></code></span></li>
+<li>状态: <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl status alist</span></span></code></span></li>
+<li>重启: <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl restart alist</span></span></code></span></li>
+</ul>
+<h3 id="获取密码"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#获取密码">#</a>获取密码</h3>
+<p>需要进入脚本安装AList的目录文件夹內执行如下命令</p>
+<h4 id="低于v3250版本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#低于v3250版本">#</a>低于v3.25.0版本</h4>
+<figure><pre><code class="language-text">./alist admin</code></pre></figure>
+<h4 id="高于v3250版本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#高于v3250版本">#</a>高于v3.25.0版本</h4>
+<p>3.25.0以上版本将密码改成加密方式存储的hash值，无法直接反算出密码，如果忘记了密码只能通过重新<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>随机生成</span></span></code></span>或者<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>手动设置</span></span></code></span></p>
+<figure><pre><code class="language-text"># 随机生成一个密码
+./alist admin random
+# 手动设置一个密码,`NEW_PASSWORD`是指你需要设置的密码
+./alist admin set NEW_PASSWORD</code></pre></figure>
+<h2 id="2手动安装"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2手动安装">#</a>2.手动安装</h2>
+<h3 id="获取alist"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#获取alist">#</a>获取AList</h3>
+<p>打开<a href="https://github.com/alist-org/alist/releases">AList Release</a>下载待部署系统对应的文件。最新版的前端已经和后端打包好了，不用再下载前端文件了。</p>
+<p>xxxx 指的是不同系统/架构对应的名称，一般 Linux-x86/64 为 alist-linux-amd64。<a href="https://alist.nn.ci/zh/faq/why.html#%E5%A6%82%E4%BD%95%E6%96%B0%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%AE%8C%E5%85%A8%E7%A9%BA%E7%99%BD%E7%9A%84%E6%96%87%E4%BB%B6%E5%A4%B9">如果你的 glibc 版本太低</a>，建议下载 musl 版本</p>
+<p>当你看到<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>start server@0.0.0.0:5244</span></span></code></span>的输出，之后没有报错，说明操作成功。 第一次运行时会输出初始密码。程序默认监听 5244 端口。 现在打开<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>http://ip:5244</span></span></code></span>可以看到登录页面，WebDAV 请参阅<a href="https://alist.nn.ci/zh/guide/webdav.html">WebDav</a>。</p>
+<h3 id="手动运行"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#手动运行">#</a>手动运行</h3>
+<p>v3.25.0以上版本将密码改成加密方式存储的hash值，无法直接反算出密码，如果忘记了密码只能通过重新<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>随机生成</span></span></code></span>或者<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>手动设置</span></span></code></span></p>
+
+<figure><pre><code class="language-text"># 解压下载的文件，得到可执行文件：
+tar -zxvf alist-xxxx.tar.gz
+# 授予程序执行权限：
+chmod +x alist
+# 运行程序
+./alist server
+ 
+# 获得管理员信息 以下两个不同版本，新版本也有随机生成和手动设置
+# 低于v3.25.0版本
+./alist admin
+ 
+# 高于v3.25.0版本
+# 随机生成一个密码
+./alist admin random
+# 手动设置一个密码 `NEW_PASSWORD`是指你需要设置的密码
+./alist admin set NEW_PASSWORD</code></pre></figure>
+
+
+<figure><pre><code class="language-text"># 解压下载的文件，得到可执行文件：
+tar -zxvf alist-xxxx.tar.gz
+# 授予程序执行权限：
+chmod +x alist
+# 运行程序
+./alist server
+ 
+# 获得管理员信息 以下两个不同版本，新版本也有随机生成和手动设置
+# 低于v3.25.0版本
+./alist admin
+#高于v3.25.0版本
+# 随机生成一个密码
+./alist admin random
+# 手动设置一个密码 `NEW_PASSWORD`是指你需要设置的密码
+./alist admin set NEW_PASSWORD</code></pre></figure>
+
+
+<figure><pre><code class="language-text"># 解压下载的文件，得到可执行文件：
+unzip alist-xxxx.zip
+# 运行程序
+.\alist.exe server
+ 
+# 获得管理员信息 以下两个不同版本，新版本也有随机生成和手动设置
+# 低于v3.25.0版本
+.\alist.exe admin
+ 
+# 高于v3.25.0版本
+# 随机生成一个密码
+.\alist.exe admin random
+# 手动设置一个密码 `NEW_PASSWORD`是指你需要设置的密码
+.\alist.exe admin set NEW_PASSWORD</code></pre></figure>
+
+
+<figure><pre><code class="language-text"># 安装
+scoop install alist
+# 运行
+alist server</code></pre></figure>
+
+<h3 id="守护进程"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#守护进程">#</a>守护进程</h3>
+
+<p>使用任意方式编辑<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>/usr/lib/systemd/system/alist.service</span></span></code></span>并添加如下内容，其中 path_alist 为 AList 所在的路径</p>
+<figure><pre><code class="language-text">[Unit]
+Description=alist
+After=network.target
+ 
+[Service]
+Type=simple
+WorkingDirectory=path_alist
+ExecStart=path_alist/alist server
+Restart=on-failure
+ 
+[Install]
+WantedBy=multi-user.target</code></pre></figure>
+<p>然后，执行<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl daemon-reload</span></span></code></span>重载配置，现在你可以使用这些命令来管理程序：</p>
+<ul>
+<li>启动:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl start alist</span></span></code></span></li>
+<li>关闭:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl stop alist</span></span></code></span></li>
+<li>配置开机自启:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl enable alist</span></span></code></span></li>
+<li>取消开机自启:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl disable alist</span></span></code></span></li>
+<li>状态:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl status alist</span></span></code></span></li>
+<li>重启:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>systemctl restart alist</span></span></code></span></li>
+</ul>
+
+
+<p>使用任意方式编辑<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>~/Library/LaunchAgents/ci.nn.alist.plist</span></span></code></span>并添加如下内容，修改<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>path_alist</span></span></code></span>为 AList 所在的路径，<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>path/to/working/dir</span></span></code></span>为 AList的工作路径</p>
+<figure><pre><code class="language-text">&#x3C;?xml version="1.0" encoding="UTF-8"?>
+&#x3C;!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+&#x3C;plist version="1.0">
+    &#x3C;dict>
+        &#x3C;key>Label&#x3C;/key>
+        &#x3C;string>ci.nn.alist&#x3C;/string>
+        &#x3C;key>KeepAlive&#x3C;/key>
+        &#x3C;true/>
+        &#x3C;key>ProcessType&#x3C;/key>
+        &#x3C;string>Background&#x3C;/string>
+        &#x3C;key>RunAtLoad&#x3C;/key>
+        &#x3C;true/>
+        &#x3C;key>WorkingDirectory&#x3C;/key>
+        &#x3C;string>path/to/working/dir&#x3C;/string>
+        &#x3C;key>ProgramArguments&#x3C;/key>
+        &#x3C;array>
+            &#x3C;string>path_alist/alist&#x3C;/string>
+            &#x3C;string>server&#x3C;/string>
+        &#x3C;/array>
+    &#x3C;/dict>
+&#x3C;/plist></code></pre></figure>
+<p>执行<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>launchctl load ~/Library/LaunchAgents/ci.nn.alist.plist</span></span></code></span>加载配置，现在你可以使用这些命令来管理程序：</p>
+<ul>
+<li>开启:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>launchctl start ~/Library/LaunchAgents/ci.nn.alist.plist</span></span></code></span></li>
+<li>关闭:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>launchctl stop ~/Library/LaunchAgents/ci.nn.alist.plist</span></span></code></span></li>
+<li>卸载配置:<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>launchctl unload ~/Library/LaunchAgents/ci.nn.alist.plist</span></span></code></span></li>
+</ul>
+
+
+<h3 id="方法1"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#方法1">#</a>方法1</h3>
+<ol>
+<li>在 <a href="https://nssm.cc/download">https://nssm.cc/download</a> 下载最新版本的<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>nssm</span></span></code></span>；</li>
+<li>在解压后的文件夹内按住 Shift 并右击空白处，选择“在此处打开 Powershell 窗口”；</li>
+<li>在弹出的窗口中输入<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>.\nssm.exe install alist</span></span></code></span>；</li>
+<li>Path 选择 alist.exe 的路径，如<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>D:\alist\alist.exe</span></span></code></span>，Arguments 填<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>server</span></span></code></span>；</li>
+<li>Details 选项卡中可以自定义标题和描述，可以选择服务的自启动模式（自动|延迟启动|手动|禁用）；</li>
+<li>在 I/O 选项卡为 Output (stdout) 和 Output (stderr) 各自指定一个日志文件的路径，如<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>D:\alist\stdout.log</span></span></code></span>，文件本身（<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>stdout.log</span></span></code></span>）可以不存在，但是指定的目录（<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>D:\alist</span></span></code></span>）必须存在；</li>
+<li>点击“Install Service”即可。
+此后可以直接在服务中启动<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>alist</span></span></code></span>。</li>
+</ol>
+<h3 id="方法2"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#方法2">#</a>方法2</h3>
+<p>用<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>.VBS</span></span></code></span>脚本启动和停止，分别创建两个脚本 分别是 启动.vbs 和 停止.vbs</p>
+<p>直接在和Alist启动程序同级文件夹里面双击启动即可，不用担心没有反应 直接去 浏览器访问即可</p>
+<div class="hexo-note">
+<h3 id="两个启动脚本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#两个启动脚本">#</a>两个启动脚本</h3>
+<h4 id="启动vbs"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#启动vbs">#</a>启动.vbs</h4>
+<figure><pre><code class="language-text">Dim ws
+Set ws = Wscript.CreateObject("Wscript.Shell")
+ws.run "alist.exe server",vbhide
+Wscript.quit</code></pre></figure>
+<h4 id="停止vbs"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#停止vbs">#</a>停止.vbs</h4>
+<figure><pre><code class="language-text">Dim ws
+Set ws = Wscript.CreateObject("Wscript.Shell")
+ws.run "taskkill /f /im alist.exe",0
+Wscript.quit</code></pre></figure>
+</div>
+
+<div class="hexo-note">
+<h3 id="相关信息"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#相关信息">#</a>相关信息</h3>
+<h4 id="对于所有平台您可以使用以下命令来静默启动停止和重新启动-v340-及更高版本"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#对于所有平台您可以使用以下命令来静默启动停止和重新启动-v340-及更高版本">#</a>对于所有平台，您可以使用以下命令来静默启动、停止和重新启动。 （v3.4.0 及更高版本）</h4>
+<figure><pre><code class="language-text"># 携带`--force-bin-dir`参数启动服务
+alist start
+# 通过pid停止服务
+alist stop
+# 通过pid重启服务
+alist restart</code></pre></figure>
+</div>
+<h3 id="如何更新"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#如何更新">#</a>如何更新</h3>
+<p>下载新版Alist，把之前的替换了即可。</p>
+<h2 id="利用1panel快速部署alist"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#利用1panel快速部署alist">#</a>利用1panel快速部署AList</h2>
+<h3 id="1安装1panel"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1安装1panel">#</a>1.安装1panel</h3>
+<h4 id="在线安装"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#在线安装">#</a>在线安装</h4>
+<h5 id="1环境要求"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1环境要求">#</a>1.环境要求</h5>
+<div class="hexo-note">
+<p><strong>安装前请确保您的系统符合安装条件：</strong></p>
+<ul>
+<li>操作系统：支持主流 Linux 发行版本（基于 Debian / RedHat，包括国产操作系统）；</li>
+<li>服务器架构：x86_64、aarch64、armv7l、ppc64le、s390x；</li>
+<li>内存要求：建议可用内存在 1GB 以上；</li>
+<li>浏览器要求：请使用 Chrome、FireFox、IE10+、Edge等现代浏览器；</li>
+<li>可访问互联网。</li>
+</ul>
+</div>
+<h5 id="2安装部署"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2安装部署">#</a>2.安装部署</h5>
+<div class="hexo-note">
+<p>GitHub release 链接: <a href="https://github.com/1Panel-dev/1Panel/releases">https://github.com/1Panel-dev/1Panel/releases</a></p>
+</div>
+
+<figure><pre><code class="language-text">curl -sSL https://resource.fit2cloud.com/1panel/package/quick_start.sh -o quick_start.sh &#x26;&#x26; sh quick_start.sh</code></pre></figure>
+
+
+<figure><pre><code class="language-text">curl -sSL https://resource.fit2cloud.com/1panel/package/quick_start.sh -o quick_start.sh &#x26;&#x26; sudo bash quick_start.sh</code></pre></figure>
+
+
+<figure><pre><code class="language-text">curl -sSL https://resource.fit2cloud.com/1panel/package/quick_start.sh -o quick_start.sh &#x26;&#x26; bash quick_start.sh</code></pre></figure>
+
+<div class="hexo-note">
+<p>安装成功后，控制台会打印面板访问信息，可通过浏览器访问 1Panel：</p>
+<figure><pre><code class="language-text">http://目标服务器 IP 地址:目标端口/安全入口</code></pre></figure>
+<ul>
+<li>如果使用的是云服务器，请至安全组开放目标端口。</li>
+<li>ssh 登录 1Panel 服务器后，执行 1pctl user-info 命令可获取安全入口（entrance）</li>
+</ul>
+</div>
+<div class="hexo-note">
+<p>安装成功后，可使用 <a href="https://1panel.cn/docs/installation/cli/">1pctl</a> 命令行工具来维护 1Panel</p>
+</div>
+<h3 id="2安装应用"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2安装应用">#</a>2.安装应用</h3>
+<ol>
+<li>登录之后，点击<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>应用商店</span></span></code></span>进入应用详情</li>
+<li>下载<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>OpenResty</span></span></code></span>，<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>AList</span></span></code></span>以便后续操作(版本随意，我这里选择的是最新版本)</li>
+<li>按顺序点击面板左侧的<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>网站</span></span></code></span>,<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>创建网站</span></span></code></span>,<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>反向代理</span></span></code></span>,并填写相关参数</li>
+<li>申请免费SSL证书，按顺序点击<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>网站</span></span></code></span>,<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>网站设置</span></span></code></span>,<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>HTTPS</span></span></code></span>,启用HTTPS并填入相关证书</li>
+<li>去域名提供商解析所需的二级域名</li>
+<li>成功,访问解析的二级域名即可</li>
+</ol>
+<h3 id="3配置alist"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#3配置alist">#</a>3.配置AList</h3>
+<p>在设置完登录所需的账号密码之后,照着AList提供的文档进行<a href="https://alist.nn.ci/zh/guide/drivers/common.html">配置存储</a></p>]]></content:encoded>
+      <category>Docker</category>
+      <category>Docker</category>
+      <category>AList</category>
+      <category>教程</category>
+    </item>
+    <item>
+      <title>逐步学习Docker部署和容器管理</title>
+      <link>https://blog.zhuux.cn/posts/2b7ee90</link>
+      <guid isPermaLink="true">https://blog.zhuux.cn/posts/2b7ee90</guid>
+      <pubDate>Sat, 09 Sep 2023 11:33:52 GMT</pubDate>
+      <description>从运行第一个 Docker 容器开始，练习配置网络、挂载数据卷和编排多个服务。</description>
+      <content:encoded><![CDATA[<h2 id="1-什么是docker"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1-什么是docker">#</a>1. 什么是Docker?</h2>
+<p>Docker 是一个开源平台，支持开发人员构建、部署、运行、更新和管理容器，这些容器是标准化的可执行组件，结合了应用源代码以及在任何环境中运行该代码所需的操作系统 (OS) 库和依赖项。</p>
+<p>容器简化了分布式应用的部署和交付过程。  随着组织转向云原生开发和混合多云环境，它们已变得越来越流行。     开发人员可以直接使用 Linux 和其他操作系统中内置的功能，在没有 Docker 的情况下创建容器。 但 Docker 使容器化更加迅速、简便和安全。 截至本文撰写之时，Docker 报告称，已有超过 1300 万名开发人员在使用该平台（链接位于 ibm.com 外部）。</p>
+<p>Docker 也指 Docker, Inc.（链接位于 ibm.com 外部），即销售 Docker 商业版本的企业，还可以是 Docker, Inc. 和许多其他组织和个人开展的 Docker 开源项目。</p>
+<p>info：<a href="https://www.ibm.com/cn-zh/topics/docker">IBM</a></p>
+<hr>
+<h2 id="2-docker的基本概念"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2-docker的基本概念">#</a>2. Docker的基本概念</h2>
+<ul>
+<li>镜像(Image) : 容器的基础，类似于模板，包含了运行应用所需的所有内容。</li>
+<li>容器（Container）：由镜像创建的运行实例，是一个独立的、隔离的运行环境。</li>
+<li>仓库（Repository）：用于存储和分享镜像的地方，可以公开或私有。</li>
+<li>Dockerfile：用于定义镜像内容的文本文件，可以通过其构建定制镜像。</li>
+</ul>
+<h2 id="3-docker的安装与配置"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#3-docker的安装与配置">#</a>3. Docker的安装与配置</h2>
+<ul>
+<li>安装Docker：根据不同Linux发行版选择合适的安装方式，如apt、yum或官方脚本，当然你也可以在Windows上安装Docker Desktop。</li>
+<li>配置镜像加速器：使用国内镜像加速器，加快镜像下载速度。</li>
+<li>用户权限设置：将用户添加到docker用户组，避免使用sudo运行Docker命令。</li>
+</ul>
+<h2 id="31-docker的基本常用命令"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#31-docker的基本常用命令">#</a>3.1 Docker的基本常用命令</h2>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker info</span></span></code></span>: 显示docker的系统信息，包括镜像和容器的数量</li>
+</ul>
+<figure><pre><code class="language-Docker">docker info</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker version</span></span></code></span>: 显示docker的版本信息</li>
+</ul>
+<figure><pre><code class="language-Docker">docker version</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker --help</span></span></code></span>: 显示基本帮助信息，包括常用命令的列表和全局选项</li>
+</ul>
+<figure><pre><code class="language-Docker">docker COMMAND --help</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker images</span></span></code></span>: 查看所有本地主机上的镜像 可以使用docker image ls代替</li>
+</ul>
+<figure><pre><code class="language-Docker">docker images</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker search</span></span></code></span>: 搜索镜像</li>
+</ul>
+<figure><pre><code class="language-Docker">docker search</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker pull</span></span></code></span>: 下载镜像 docker image pull</li>
+</ul>
+<figure><pre><code class="language-Docker">docker pull</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker rmi</span></span></code></span>: 删除镜像 docker image rm</li>
+</ul>
+<figure><pre><code class="language-Docker">docker rmi
+#docker删除指定容器
+    docker rm 容器id
+    #删除所有容器
+	    docker rm -f $(docker ps -aq)  	 #删除所有的容器
+	    docker ps -a -q|xargs docker rm  #删除所有的容器</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker run 镜像id</span></span></code></span>: 新建容器并启动。例如，在后台运行一个Nginx容器，并将主机的3306端口映射到容器的3306端口</li>
+</ul>
+<figure><pre><code class="language-Docker">docker run -d -p 3306:3306 --name my-nginx nginx</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker ps</span></span></code></span>: 列出所有正在运行的容器及其相关信息，如容器ID、名称、状态等</li>
+</ul>
+<figure><pre><code class="language-Docker">docker ps</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker build</span></span></code></span>: 通过Dockerfile构建镜像。例如，通过Dockerfile在当前目录下构建一个名为my-custom-image的镜像</li>
+</ul>
+<figure><pre><code class="language-Docker">docker build -t my-custom-image</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker push</span></span></code></span>: 将镜像推送到仓库。例如，先给镜像打上标签，然后将镜像推送到Docker Hub的仓库中</li>
+</ul>
+<figure><pre><code class="language-Docker">docker tag my-custom-image username/my-custom-image
+docker push username/my-custom-image</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker exec</span></span></code></span>: 在容器内执行命令。例如，进入容器的bash终端，允许您在容器内执行命令</li>
+</ul>
+<figure><pre><code class="language-Docker">docker exec -it container_id bash</code></pre></figure>
+<ul>
+<li><span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>docker stop/start</span></span></code></span>: 停止/启动容器。例如，停止指定ID的容器</li>
+</ul>
+<figure><pre><code class="language-Docker">docker stop/start container_id</code></pre></figure>
+<h2 id="4-容器网络"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#4-容器网络">#</a>4. 容器网络</h2>
+<ul>
+<li>主机网络（Host Network）：使用主机网络模式时，容器与宿主机共享网络命名空间。这意味着容器使用与宿主机相同的IP地址和端口，可以直接访问宿主机上的网络服务。</li>
+<li>桥接网络（Bridge Network）：桥接网络是Docker默认创建的网络类型。在桥接网络中，每个容器都被分配一个独立的IP地址，并且可以通过指定的名称进行通信。桥接网络允许容器之间和容器与主机之间进行相互通信。</li>
+<li>None网络（None Network）：在None网络模式下，容器将没有网络接口，因此无法直接访问网络。但是，你可以通过其他方式（例如主机网络或桥接网络）与容器进行通信。</li>
+<li>Overlay网络（Overlay Network）：Overlay网络允许多个Docker守护进程在不同主机上的容器进行通信。它使用VXLAN（Virtual Extensible LAN）技术在不同的主机之间创建隧道，使得容器之间可以透明地通信。Overlay网络通常用于构建分布式应用程序或跨主机容器集群。</li>
+</ul>
+<h2 id="5-数据管理"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#5-数据管理">#</a>5. 数据管理</h2>
+<ul>
+<li>数据卷（Volume）：数据卷是一个可供一个或多个容器使用的特殊目录，可以将其与容器内的目录进行挂载。数据卷可以用于在容器之间共享数据，以及将数据持久化保存。数据卷的好处是在容器删除后仍然保留，不受容器生命周期的影响。</li>
+<li>挂载主机目录（Bind Mount）：通过挂载主机目录，你可以将宿主机上的目录直接映射到容器中。这使得容器可以访问宿主机上的文件系统并读取或写入数据。挂载主机目录适用于需要与宿主机共享数据或访问宿主机文件系统的情况。</li>
+<li>匿名卷（Anonymous Volume）：可以通过指定VOLUME指令或在容器运行时使用-v选项来创建匿名卷。匿名卷是自动由Docker创建的，并且在容器删除后会保留在宿主机上，但它没有持久化的能力，仅用于临时存储数据。</li>
+<li>数据卷容器（Data Volume Container）：数据卷容器是一个专门用于管理数据卷的容器。你可以创建一个数据卷容器，并将其挂载到其他容器来共享数据。数据卷容器提供了更好的灵活性和数据管理能力，允许多个容器共享和访问相同的数据卷。</li>
+</ul>
+<h2 id="6-docker-compose"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#6-docker-compose">#</a>6. Docker Compose</h2>
+<ul>
+<li>定义服务：使用 Docker Compose，你可以定义多个服务（即容器）以及它们的配置。每个服务都可以包含容器的镜像、容器的名称、暴露的端口、挂载的卷以及其它配置选项。</li>
+<li>管理容器关系：你可以使用 Docker Compose 定义多个服务之间的关系和依赖关系。这使得你可以轻松地创建应用程序的整体架构，例如前端和后端服务的连接或数据库与应用程序的连接。</li>
+<li>配置容器参数：通过 Docker Compose，你可以为每个容器设置环境变量、启动命令、资源限制等参数。这使你可以方便地自定义容器的行为。</li>
+<li>启动和停止应用程序：使用 Docker Compose，你可以一键启动或停止整个应用程序。它会根据定义的配置自动创建和管理容器。</li>
+<li>扩展和更新应用程序：Docker Compose 允许你轻松扩展应用程序，例如增加多个副本或负载均衡容器。当配置文件发生变化时，你可以使用 Docker Compose 快速更新应用程序。</li>
+</ul>
+<h2 id="7-docker-swarm"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#7-docker-swarm">#</a>7. Docker Swarm</h2>
+<ul>
+<li>集群管理：Docker Swarm 允许你将多个 Docker 主机组成一个集群，形成一个单一的虚拟计算资源池。你可以使用一个主节点（manager）来管理整个集群，包括容器的部署、调度和监控。</li>
+<li>服务编排：使用 Docker Swarm，你可以定义服务，即容器的集合，并指定各个服务所需的镜像、资源配置、副本数等。Swarm 会负责将服务的容器分配到集群中的不同主机上，并自动处理容器启动、停止和失败转移等操作。</li>
+<li>冗余和高可用性：Docker Swarm 提供了冗余和高可用性功能，确保集群的稳定和容错能力。如果一个主节点失效，Swarm 会自动选举一个新的主节点来接管管理操作，保证集群的正常运行。</li>
+<li>服务扩展：使用 Docker Swarm，你可以根据需要快速扩展服务的规模。只需指定所需的副本数，Swarm 就会自动在集群中的不同主机上启动相应数量的容器，实现服务的水平扩展。</li>
+<li>跨主机网络：Docker Swarm 提供了内置的跨主机网络功能，使得容器之间可以直接通信，无需手动配置网络连接。这使得跨主机容器集群的构建和管理变得更加方便和灵活。</li>
+</ul>
+<h2 id="8-docker安全"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#8-docker安全">#</a>8. Docker安全</h2>
+<ul>
+<li>命名空间和隔离：Docker 使用 Linux 命名空间和控制组（cgroups）来实现容器的隔离。每个容器都有自己独立的文件系统、进程空间和网络栈，以及资源限制和权限控制，从而避免了容器之间的相互干扰。</li>
+<li>容器镜像的安全性：使用官方和受信任的容器镜像是保证容器安全性的重要一环。官方镜像经过 Docker 团队的审查和维护，有更高的可信度。同时，你也可以通过签名验证、镜像扫描工具等方式来确保镜像的完整性和安全性。</li>
+<li>容器的最小化和仅读模式：为了减少容器的攻击面，可以采用最小化容器的原则，即只安装运行所需的软件和依赖项。此外，可以将容器设置为仅读模式，以防止容器运行时被修改或恶意注入。</li>
+<li>安全配置和最佳实践：使用安全的配置和最佳实践是保护 Docker 安全的重要措施。例如，限制容器的权限，避免使用特权模式，及时更新容器镜像和宿主机操作系统等。</li>
+<li>容器网络的防火墙和访问控制：通过使用容器网络的防火墙和访问控制规则，可以限制容器之间和容器与外部网络的通信，从而保护容器的网络安全。</li>
+</ul>
+<h2 id="9-docker在cicd中的应用"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#9-docker在cicd中的应用">#</a>9. Docker在CI/CD中的应用</h2>
+<ul>
+<li>环境一致性：Docker 提供了容器化的环境，使得开发、测试和生产环境之间可以保持一致。通过在容器中打包应用程序及其依赖，可以避免环境差异导致的问题，在不同环境中更轻松地进行开发、测试和部署。</li>
+<li>快速构建和部署：使用 Docker，可以将应用程序和其依赖项打包成镜像，使得构建和部署过程更简单和高效。构建镜像只需在 Dockerfile 中定义所需的组件和配置，并使用 Docker 构建命令即可。在部署阶段，通过拉取预先构建好的镜像，可以快速部署应用程序并进行水平扩展。</li>
+<li>可移植性和可重复性：Docker 镜像是独立于底层操作系统的，可以在不同的主机和云平台上运行。这使得应用程序的部署具有很高的可移植性，并能够在不同环境中实现一致的部署和运行结果。</li>
+<li>自动化测试和集成：Docker 容器可以与常用的 CI/CD 工具集成，如 Jenkins、GitLab CI、Travis CI 等。通过在容器中运行自动化测试，可以更快速、可靠地进行单元测试、集成测试和端到端测试，提高测试效率和结果的可靠性。</li>
+<li>与编排工具的结合：Docker 可以与容器编排工具（如 Docker Swarm、Kubernetes）结合使用，实现弹性扩展、负载均衡和自动恢复等功能。借助这些工具，可以更好地管理和编排容器化的应用程序，实现高效的 CI/CD 流程。</li>
+</ul>]]></content:encoded>
+      <category>Docker</category>
+      <category>Docker</category>
+      <category>教程</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>煮雪话河山 · 背景</title>
+    <link>https://blog.zhuux.cn/</link>
+    <description>如月之恒，如日之升</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 21 Oct 2023 11:48:57 GMT</lastBuildDate>
+    <managingEditor>62405816@qq.com (煮雪话河山)</managingEditor>
+    <atom:link href="https://blog.zhuux.cn/feed/tag/background.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hexo美化：自适应切换渐进式加载首页图</title>
+      <link>https://blog.zhuux.cn/posts/f730aac1</link>
+      <guid isPermaLink="true">https://blog.zhuux.cn/posts/f730aac1</guid>
+      <pubDate>Sat, 21 Oct 2023 11:48:57 GMT</pubDate>
+      <description>为手机和桌面分别配置首页图，先显示模糊缩略图，再切换到清晰大图。</description>
+      <content:encoded><![CDATA[<div class="hexo-note">
+<p>该方法通过外部引入，无需修改主题源文件</p>
+</div>
+<h2 id="前言"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#前言">#</a>前言</h2>
+<p>随着互联网技术的发展，越来越多的人选择使用静态博客来展示自己的个人风格和内容。在一个偶然的机会下，我接触了<strong>Hexo</strong>静态博客的搭建与使用，并且对其进行了美化。</p>
+<p>本文以本站使用的主题 <span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>anzhiyu</span></span></code></span> 为例，介绍了如何为首页顶部图配置渐进式加载。渐进式加载是一种优化网页性能和用户体验的技术，它可以让图片在加载过程中逐渐显示出清晰度，从而避免了图片加载缓慢或失败时出现的空白或占位符。这个方法同样适用于一图流的博客背景，因此我们只需要更改部分代码即可实现本站首页效果。为了方便读者的阅读和参考，本文将详细描述操作步骤，并提供相关的截图和示例。在此，我要感谢<strong>石头姐</strong>提供了详细的配置教程，以及<strong>小旦</strong>为本站首页效果提供了宝贵的帮助。他们的博客链接如下：</p>
+<p>通过本文的介绍，我希望能够帮助更多的<strong>Hexo</strong>用户实现渐进式加载的效果，提升博客的美观性和性能。</p>
+<h2 id="样式预览"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#样式预览">#</a>样式预览</h2>
+<p><img src="https://bu.dusays.com/2023/09/28/6515293424689.gif" alt="图片渐进加载效果" width="480" height="272" loading="lazy" decoding="async"></p>
+<ul>
+<li>原理是先加载小图文件并进行高斯模糊处理，在大图加载完成后再对大图进行加载。</li>
+</ul>
+<h2 id="操作步骤"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#操作步骤">#</a>操作步骤</h2>
+<h2 id="1新建文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#1新建文件">#</a>1、新建文件</h2>
+<ul>
+<li>新建文件<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/source/js/imgloaded.js</span></span></code></span>新增以下内容，并按照注释调整照片路径</li>
+</ul>
+
+<figure><pre><code class="language-json">// 首页头图加载优化
+/**
+ * @description 实现medium的渐进加载背景的效果
+ */
+class ProgressiveLoad {
+    constructor(smallSrc, largeSrc) {
+      this.smallSrc = smallSrc;
+      this.largeSrc = largeSrc;
+      this.initTpl();
+    }
+  
+    /**
+     * @description 生成ui模板
+     */
+    initTpl() {
+      this.container = document.createElement('div');
+      this.smallStage = document.createElement('div');
+      this.largeStage = document.createElement('div');
+      this.smallImg = new Image();
+      this.largeImg = new Image();
+      this.container.className = 'pl-container';
+      this.smallStage.className = 'pl-img pl-blur';
+      this.largeStage.className = 'pl-img';
+      this.container.appendChild(this.smallStage);
+      this.container.appendChild(this.largeStage);
+      this.smallImg.onload = this._onSmallLoaded.bind(this);
+      this.largeImg.onload = this._onLargeLoaded.bind(this);
+    }
+  
+    /**
+     * @description 加载背景
+     */
+    progressiveLoad() {
+      this.smallImg.src = this.smallSrc;
+      this.largeImg.src = this.largeSrc;
+    }
+  
+    /**
+     * @description 大图加载完成
+     */
+    _onLargeLoaded() {
+      this.largeStage.classList.add('pl-visible');
+      this.largeStage.style.backgroundImage = `url('${this.largeSrc}')`;
+    }
+  
+    /**
+     * @description 小图加载完成
+     */
+    _onSmallLoaded() {
+      this.smallStage.classList.add('pl-visible');
+      this.smallStage.style.backgroundImage = `url('${this.smallSrc}')`;
+    }
+  }
+  
+  const executeLoad = (config, target) => {
+    console.log('执行渐进背景替换');
+    const isMobile = window.matchMedia('(max-width: 767px)').matches;
+    const loader = new ProgressiveLoad(
+      isMobile ? config.mobileSmallSrc : config.smallSrc,
+      isMobile ? config.mobileLargeSrc : config.largeSrc
+    );
+    // 和背景图颜色保持一致，防止高斯模糊后差异较大
+    if (target.children[0]) {
+      target.insertBefore(loader.container, target.children[0]);
+    }
+    loader.progressiveLoad();
+  };
+  
+  const config = {
+    smallSrc: '/img/xiaotu.jpg', // 小图链接 尽可能配置小于100k的图片
+    largeSrc: '/img/tu.jpg', // 大图链接 最终显示的图片
+    mobileSmallSrc: '/img/sjxt.jpg', // 手机端小图链接 尽可能配置小于100k的图片
+    mobileLargeSrc: '/img/sjdt.jpg', // 手机端大图链接 最终显示的图片
+    enableRoutes: ['/'],
+    };
+ 
+  function initProgressiveLoad(config) {
+    const target = document.getElementById('page-header');
+    if (target &#x26;&#x26; target.classList.contains('full_page')) {
+      executeLoad(config, target);
+    }
+  }
+  
+  function onPJAXComplete(config) {
+    const target = document.getElementById('page-header');
+    if (target &#x26;&#x26; target.classList.contains('full_page')) {
+      initProgressiveLoad(config);
+    }
+  }
+ 
+  document.addEventListener("DOMContentLoaded", function() {
+    initProgressiveLoad(config);
+  });
+  
+  document.addEventListener("pjax:complete", function() {
+    onPJAXComplete(config);
+  });
+  </code></pre></figure>
+
+
+<figure><pre><code class="language-json">// 首页一图流加载优化
+/**
+ * @description 实现medium的渐进加载背景的效果
+ */
+(function() {
+  class ProgressiveLoad {
+    constructor(smallSrc, largeSrc) {
+      this.smallSrc = smallSrc;
+      this.largeSrc = largeSrc;
+      this.initTpl();
+      this.container.addEventListener('animationend', () => {
+        this.smallStage.style.display = 'none'; 
+      }, {once: true});
+    }
+ 
+    initTpl() {
+      this.container = document.createElement('div');
+      this.smallStage = document.createElement('div');
+      this.largeStage = document.createElement('div');
+      this.smallImg = new Image();
+      this.largeImg = new Image();
+      this.container.className = 'pl-container';
+      this.smallStage.className = 'pl-img pl-blur';
+      this.largeStage.className = 'pl-img';
+      this.container.appendChild(this.smallStage);
+      this.container.appendChild(this.largeStage);
+      this.smallImg.onload = this._onSmallLoaded.bind(this);
+      this.largeImg.onload = this._onLargeLoaded.bind(this);
+    }
+ 
+    progressiveLoad() {
+      this.smallImg.src = this.smallSrc;
+      this.largeImg.src = this.largeSrc;
+    }
+ 
+    _onLargeLoaded() {
+      this.largeStage.classList.add('pl-visible');
+      this.largeStage.style.backgroundImage = `url('${this.largeSrc}')`;
+    }
+ 
+    _onSmallLoaded() {
+      this.smallStage.classList.add('pl-visible');
+      this.smallStage.style.backgroundImage = `url('${this.smallSrc}')`;
+    }
+  }
+ 
+  const executeLoad = (config, target) => {
+    console.log('执行渐进背景替换');
+    const isMobile = window.matchMedia('(max-width: 767px)').matches;
+    const loader = new ProgressiveLoad(
+      isMobile ? config.mobileSmallSrc : config.smallSrc,
+      isMobile ? config.mobileLargeSrc : config.largeSrc
+    );
+    if (target.children[0]) {
+      target.insertBefore(loader.container, target.children[0]);
+    }
+    loader.progressiveLoad();
+  };
+ 
+  const ldconfig = {
+    light: {
+	  smallSrc: '/img/bg2_80kbver.jpg', //浅色模式 小图链接 尽可能配置小于100k的图片 
+	  largeSrc: '/img/bg2.jpg', //浅色模式 大图链接 最终显示的图片
+	  mobileSmallSrc: '/img/bg2_80kbver.jpg', //手机端浅色小图链接 尽可能配置小于100k的图片
+	  mobileLargeSrc: '/img/bg2.jpg', //手机端浅色大图链接 最终显示的图片
+	  enableRoutes: ['/'],
+	  },
+	dark: {
+	  smallSrc: '/img/bg1_80kbver.jpg', //深色模式 小图链接 尽可能配置小于100k的图片 
+	  largeSrc: '/img/bg1.jpg', //深色模式 大图链接 最终显示的图片
+	  mobileSmallSrc: '/img/bg1_80kbver.jpg', //手机端深色模式小图链接 尽可能配置小于100k的图片
+	  mobileLargeSrc: '/img/bg1.jpg', //手机端深色大图链接 最终显示的图片
+	  enableRoutes: ['/'],
+	  },
+	};
+ 
+    const getCurrentTheme = () => {
+      return document.documentElement.getAttribute('data-theme'); 
+    }
+ 
+    const onThemeChange = () => {
+      const currentTheme = getCurrentTheme();
+      const config = ldconfig[currentTheme];
+      initProgressiveLoad(config);
+      document.addEventListener("DOMContentLoaded", function() {
+        initProgressiveLoad(config);
+      });
+    
+      document.addEventListener("pjax:complete", function() {
+        onPJAXComplete(config);
+      });
+    }
+ 
+    let initTheme = getCurrentTheme();
+    let initConfig = ldconfig[initTheme];
+    initProgressiveLoad(initConfig);
+ 
+  const observer = new MutationObserver(mutations => {
+    mutations.forEach(mutation => {
+      if (mutation.attributeName === "data-theme" &#x26;&#x26; location.pathname === '/') {
+        onThemeChange();
+      }
+    });
+  });
+  
+  observer.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["data-theme"]  
+  });
+ 
+  function initProgressiveLoad(config) {
+    const container = document.querySelector('.pl-container');
+    if (container) {
+      container.remove();
+    }
+    const target = document.getElementById('page-header');
+    if (target &#x26;&#x26; target.classList.contains('full_page')) {
+      executeLoad(config, target);
+    }
+  }
+ 
+  function onPJAXComplete(config) {
+    const target = document.getElementById('page-header');
+    if (target &#x26;&#x26; target.classList.contains('full_page')) {
+      initProgressiveLoad(config);
+    }
+  }
+ 
+})();
+ </code></pre></figure>
+
+<ul>
+<li>新建文件<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>themes/anzhiyu/source/css/imgloaded.css</span></span></code></span>新增以下内容，并按照注释自行决定调整内容</li>
+</ul>
+
+<figure><pre><code class="language-css">/* 首页头图加载 */  
+.pl-container {  
+  width: 100%;  
+  height: 100%;  
+  position: relative;  /* 一图流这里改fixed */  
+  /* 一图流这里加z-index: -2; */ 
+  overflow: hidden;  
+  will-change: transform; /* 添加性能优化 */  
+  /* blur-to-clear模糊动画2s */
+  animation: blur-to-clear 2s cubic-bezier(.62,.21,.25,1) 0s 1 normal backwards running, scale 1.5s cubic-bezier(.62,.21,.25,1) 0s 1 both;  
+}  
+.pl-img {  
+  width: 100%;  
+  height: 100%;  
+  position: absolute;  
+  background-position: center;  
+  background-size: cover;  
+  background-repeat: no-repeat;  
+  opacity: 0;  
+  transition: opacity 1s;  
+}  
+  
+@keyframes blur-to-clear {  
+  0% {  
+    filter: blur(50px);  
+    opacity: 1;  
+  }  
+  100% {  
+    filter: blur(0);  
+    opacity: 1;  
+  }  
+}  
+  
+@keyframes scale {  
+  0% {  
+    transform: scale(1.5) translateZ(0);  
+    opacity: 0;  
+  }  
+  to {  
+    transform: scale(1) translateZ(0);  
+    opacity: 1;  
+  }  
+}  
+  
+.pl-visible {  
+  opacity: 1;  
+}  
+  
+.pl-blur {  
+  /* 小图锯齿多，增加高斯模糊 */  
+  filter: blur(50px);  
+}</code></pre></figure>
+
+
+<figure><pre><code class="language-css">/* 首页头图加载 */
+.pl-container {
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  position: fixed;
+  overflow: hidden;
+  will-change: transform; /* 添加性能优化 */
+  animation: blur-to-clear 2s cubic-bezier(.62,.21,.25,1) 0s 1 normal backwards running, scale 1.5s cubic-bezier(.62,.21,.25,1) 0s 1 both;
+}
+.pl-img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 1s;
+}
+ 
+@keyframes blur-to-clear {
+  0% {
+    filter: blur(50px);
+    opacity: 1;
+  }
+  100% {
+    filter: blur(0);
+    opacity: 1;
+  }
+}
+ 
+@keyframes scale {
+  0% {
+    transform: scale(1.5) translateZ(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateZ(0);
+    opacity: 1;
+  }
+}
+ 
+.pl-visible {
+  opacity: 1;
+}
+ 
+.pl-blur {
+  /* 小图锯齿多，增加高斯模糊 */
+  filter: blur(50px);
+}</code></pre></figure>
+
+<h2 id="2引入文件"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#2引入文件">#</a>2、引入文件</h2>
+<ul>
+<li>在<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>_config.anzhiyu.yml</span></span></code></span>主题配置文件下<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>inject</span></span></code></span>配置项中<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>head</span></span></code></span>和<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>bottom</span></span></code></span>处</li>
+<li>分别引入<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>imgloaded.css</span></span></code></span>和<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>imgloaded.js</span></span></code></span>文件</li>
+</ul>
+<figure><pre><code class="language-yaml">inject:  
+  head:  
+    - &#x3C;link rel="stylesheet" href="https://blog.zhuux.cn/css/imgloaded.css?1">  
+  
+  bottom:  
+    - &#x3C;script async data-pjax src="https://blog.zhuux.cn/js/imgloaded.js?1">&#x3C;/script> # 首页图片渐进式加载</code></pre></figure>
+<h2 id="3配置图片"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#3配置图片">#</a>3、配置图片</h2>
+<ul>
+<li>为了使用顶部图功能，你必须在主题配置文件中设置<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>top_image</span></span></code></span>为<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>true</span></span></code></span>。然后，你可以在<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>top_image_url</span></span></code></span>中留空或者填写任意字符串，因为这个值不会影响图片的显示。图片的加载和渲染是由js文件实现的，所以你不需要在配置文件中提供图片的源地址。</li>
+</ul>
+<figure><pre><code class="language-yaml"># The banner image of home page
+index_img: "background: url() top / cover no-repeat"</code></pre></figure>
+<ul>
+<li>在<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>imgloaded.js</span></span></code></span>中的73到76行（或是83到86行）修改以下示例的部分</li>
+<li>若是首页一图流渐进式加载的<span data-rehype-pretty-code-figure=""><code data-language="text" data-theme="github-light-default github-dark-default"><span data-line=""><span>imgloaded.js</span></span></code></span>则修改56到71行</li>
+</ul>
+
+<figure><pre><code class="language-json">const config = {  
+  smallSrc: '/img/xiaotu.jpg', // 小图链接 尽可能配置小于100k的图片  
+  largeSrc: '/img/tu.jpg', // 大图链接 最终显示的图片  
+  mobileSmallSrc: '/img/sjxt.jpg', // 手机端小图链接 尽可能配置小于100k的图片  
+  mobileLargeSrc: '/img/sjdt.jpg', // 手机端大图链接 最终显示的图片  
+  enableRoutes: ['/'],  
+  };</code></pre></figure>
+
+
+<figure><pre><code class="language-json">const ldconfig = {
+    light: {
+	    smallSrc: '/img/bg2_80kbver.jpg', //浅色模式 小图链接 尽可能配置小于100k的图片 
+	    largeSrc: '/img/bg2.jpg', //浅色模式 大图链接 最终显示的图片
+	    mobileSmallSrc: '/img/bg2_80kbver.jpg', //手机端浅色小图链接 尽可能配置小于100k的图片
+	    mobileLargeSrc: '/img/bg2.jpg', //手机端浅色大图链接 最终显示的图片
+	    enableRoutes: ['/'],
+	    },
+    dark: {
+	    smallSrc: '/img/bg1_80kbver.jpg', //深色模式 小图链接 尽可能配置小于100k的图片 
+	    largeSrc: '/img/bg1.jpg', //深色模式 大图链接 最终显示的图片
+	    mobileSmallSrc: '/img/bg1_80kbver.jpg', //手机端深色模式小图链接 尽可能配置小于100k的图片
+	    mobileLargeSrc: '/img/bg1.jpg', //手机端深色大图链接 最终显示的图片
+	    enableRoutes: ['/'],
+	    },
+	};</code></pre></figure>
+
+<h2 id="4图片懒加载配置修改"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#4图片懒加载配置修改">#</a>4、图片懒加载配置修改</h2>
+<ul>
+<li>本文的这一部分是根据<strong>小旦</strong>的概括而写的，作者在此注明出处。</li>
+</ul>
+<figure><pre><code class="language-text">lazyload:
+  enable: true
+  field: post # site/post
+  placeholder:
+  blur: true
+  progressive: true</code></pre></figure>
+<h2 id="5大功告成"><a class="heading-anchor" data-anchor-copy="true" aria-label="复制本节链接" href="#5大功告成">#</a>5、大功告成</h2>
+<p>到这时候，如果你的图片文件配置正确，可以执行Hexo的三连命令来查看效果了！</p>
+<ul>
+<li>部分教程链接：</li>
+</ul>]]></content:encoded>
+      <category>Hexo</category>
+      <category>Hexo</category>
+      <category>美化</category>
+      <category>背景</category>
+    </item>
+  </channel>
+</rss>

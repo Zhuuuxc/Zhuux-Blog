@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="552" viewBox="0 0 600 276">
+  <style>
+    :root { --bg:#eeece6; --paper:#faf9f5; --ink:#393735; --accent:#b9aaca; --muted:#665579 }
+    @media (prefers-color-scheme:dark) {
+      :root { --bg:#1c1d1d; --paper:#252627; --ink:#e2dfd7; --accent:#aa99be; --muted:#c2b2d5 }
+    }
+    .paper { fill:var(--paper) }
+    .accent { fill:var(--accent) }
+    text { fill:var(--ink); font:16px system-ui,sans-serif }
+    .label { fill:var(--muted); font:15px monospace }
+    .title { font:bold 18px Georgia,serif }
+  </style>
+  <rect width="600" height="276" fill="var(--bg)"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="1.5">
+    <rect class="paper" x="28" y="29" width="382" height="218" rx="14"/>
+    <path d="M28 79H410" opacity=".22"/>
+    <rect class="accent" x="299" y="188" width="88" height="38" rx="19"/>
+    <path d="M362 212L373 201M364 201H373V210" stroke="#29242f"/>
+    <path d="M188 56H436M350 121H436M246 165H436M387 207H436" opacity=".65" stroke-dasharray="3 4"/>
+  </g>
+  <text x="51" y="61">Update Class 1</text>
+  <text x="51" y="127" textLength="286" lengthAdjust="spacingAndGlyphs" class="title">Description of the first update</text>
+  <text x="51" y="170">Tip for the first update</text>
+  <text x="315" y="213" style="fill:#29242f">More</text>
+  <text x="448" y="61" class="label">class_name</text>
+  <text x="448" y="126" class="label">description</text>
+  <text x="448" y="170" class="label">tip</text>
+  <text x="448" y="212" class="label">buttonText</text>
+</svg>

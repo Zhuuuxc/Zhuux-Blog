@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -114 320 228" width="320" height="228" color="#796787">
+  <defs>
+    <clipPath id="disk"><circle r="69" /></clipPath>
+    <radialGradient id="body" cx=".22" cy=".2" r=".84">
+      <stop stop-color="#fff9e8" />
+      <stop offset=".27" stop-color="#f1e5dc" />
+      <stop offset=".52" stop-color="#ccbcd0" />
+      <stop offset=".77" stop-color="#9985a8" />
+      <stop offset=".96" stop-color="#524462" />
+      <stop offset="1" stop-color="#493a55" />
+    </radialGradient>
+    <radialGradient id="shade" cx=".23" cy=".19" r=".89">
+      <stop offset=".35" stop-color="#ffedc4" stop-opacity=".04" />
+      <stop offset=".7" stop-color="#382746" stop-opacity=".14" />
+      <stop offset=".95" stop-color="#211832" stop-opacity=".84" />
+      <stop offset="1" stop-color="#ccb7dc" stop-opacity=".64" />
+    </radialGradient>
+    <linearGradient id="ring" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#806f8c" />
+      <stop offset=".22" stop-color="#e6cfae" />
+      <stop offset=".54" stop-color="#f2e6d4" />
+      <stop offset=".8" stop-color="#b7a1c2" />
+      <stop offset="1" stop-color="#756084" />
+    </linearGradient>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="2" height="2" patternTransform="rotate(39)">
+      <path d="M0 0V2" stroke="#30203a" stroke-width=".82" />
+    </pattern>
+  </defs>
+  <g transform="rotate(-19)">
+    <g fill="none" stroke="url(#ring)">
+      <ellipse rx="117" ry="23" stroke-width="5" />
+      <ellipse rx="132" ry="27" stroke-width="1.4" />
+      <ellipse rx="101" ry="19" stroke-width="1" />
+      <ellipse rx="147" ry="31" stroke-width=".6" stroke="currentColor" opacity=".7" />
+    </g>
+    <g clip-path="url(#disk)">
+      <circle r="69" fill="url(#body)" />
+      <g fill="none">
+        <path stroke="#483052" stroke-width="3.8" opacity="0.154" d="M-76 -72q76 8 152 0M-76 -20.4q76 20 152 0M-76 31.2q76 16 152 0" />
+        <path stroke="#fff1d5" stroke-width="0.7" opacity="0.194" d="M-76 -69.85q76 8.5 152 0M-76 -61.25q76 10.5 152 0M-76 -56.95q76 11.5 152 0M-76 -48.35q76 13.5 152 0M-76 -44.05q76 14.5 152 0M-76 -35.45q76 16.5 152 0M-76 -31.15q76 17.5 152 0M-76 -22.55q76 19.5 152 0M-76 -18.25q76 20.5 152 0M-76 -9.65q76 22.5 152 0M-76 -5.35q76 23.5 152 0M-76 3.25q76 22.5 152 0M-76 7.55q76 21.5 152 0M-76 16.15q76 19.5 152 0M-76 20.45q76 18.5 152 0M-76 29.05q76 16.5 152 0M-76 33.35q76 15.5 152 0M-76 41.95q76 13.5 152 0M-76 46.25q76 12.5 152 0M-76 54.85q76 10.5 152 0M-76 59.15q76 9.5 152 0" />
+        <path stroke="#fff1d5" stroke-width="0.7" opacity="0.154" d="M-76 -67.7q76 9 152 0M-76 -63.4q76 10 152 0M-76 -50.5q76 13 152 0M-76 -41.9q76 15 152 0M-76 -29q76 18 152 0M-76 -24.7q76 19 152 0M-76 -16.1q76 21 152 0M-76 -11.8q76 22 152 0M-76 1.1q76 23 152 0M-76 9.7q76 21 152 0M-76 22.6q76 18 152 0M-76 26.9q76 17 152 0M-76 35.5q76 15 152 0M-76 39.8q76 14 152 0M-76 52.7q76 11 152 0M-76 61.3q76 9 152 0" />
+        <path stroke="#483052" stroke-width="0.7" opacity="0.194" d="M-76 -65.55q76 9.5 152 0M-76 -52.65q76 12.5 152 0M-76 -39.75q76 15.5 152 0M-76 -26.85q76 18.5 152 0M-76 -13.95q76 21.5 152 0M-76 -1.05q76 23.5 152 0M-76 11.85q76 20.5 152 0M-76 24.75q76 17.5 152 0M-76 37.65q76 14.5 152 0M-76 50.55q76 11.5 152 0M-76 63.45q76 8.5 152 0" />
+        <path stroke="#483052" stroke-width="0.7" opacity="0.154" d="M-76 -59.1q76 11 152 0M-76 -46.2q76 14 152 0M-76 -33.3q76 17 152 0M-76 -7.5q76 23 152 0M-76 5.4q76 22 152 0M-76 18.3q76 19 152 0M-76 44.1q76 13 152 0M-76 57q76 10 152 0" />
+        <path stroke="#fff1d5" stroke-width="3.8" opacity="0.154" d="M-76 -54.8q76 12 152 0M-76 -37.6q76 16 152 0M-76 -3.2q76 24 152 0M-76 14q76 20 152 0M-76 48.4q76 12 152 0" />
+        <path d="M-73 -22Q0 2 73 -22 M-72 38Q0 60 72 38" stroke-width="7" stroke="#856079" opacity=".33" />
+        <path d="M-75 -30Q0 -5 75 -30 M-51 -46Q0 -31 51 -46" stroke="#fff8ed" stroke-width="3.2" opacity=".68" />
+        <path d="M-80 14Q-28 56 68 34" stroke="#443350" stroke-width="6" opacity=".26" />
+      </g>
+      <circle r="69" fill="url(#shade)" />
+      <circle r="69" fill="url(#hatch)" opacity=".21" />
+      <path d="M-63 -26A68 68 0 0 1 13 -67" fill="none" stroke="#fff9f1" stroke-width="2.5" />
+    </g>
+    <circle r="69" stroke="currentColor" stroke-width=".75" fill="none" opacity=".6" />
+    <g fill="none" stroke-linecap="round" stroke="url(#ring)">
+      <path d="M-144 0a144 31 0 0 0 288 0" stroke="currentColor" stroke-width=".7" opacity=".65" />
+      <path d="M-132 0a132 27 0 0 0 264 0" stroke-width="1.6" />
+      <path d="M-117 0a117 23 0 0 0 234 0" stroke-width="5" />
+      <path d="M-101 0a101 19 0 0 0 202 0" stroke-width="1.2" />
+      <path d="M-112 0a112 21.5 0 0 0 224 0" stroke="#fff6e6" stroke-width="1.3" />
+      <path d="M-121 0a121 24 0 0 0 242 0" stroke="#483257" stroke-width=".6" />
+    </g>
+    <circle cx="-134" cy="11" r="3.4" fill="#ae885b" />
+    <circle cx="118" cy="-14" r="2.4" fill="currentColor" />
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="168" viewBox="0 0 400 210">
+  <style>
+    :root{--bg:#eeece6;--paper:#faf9f5;--ink:#393735;--accent:#b9aaca}
+    @media (prefers-color-scheme:dark){
+      :root{--bg:#1c1d1d;--paper:#252627;--ink:#e2dfd7;--accent:#aa99be}
+    }
+    .paper{fill:var(--paper)}.accent{fill:var(--accent)}.ink{fill:var(--ink)}
+    .hatch{fill:url(#lines)}.fine{stroke-width:1.65}
+  </style>
+  <defs>
+    <pattern id="lines" width="8" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="9" height="5" fill="var(--paper)"/>
+      <path d="M1 0V5" stroke="var(--ink)" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="210" fill="var(--bg)"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round">
+    <path class="hatch" d="M133 140L121 65Q120 57 127 57H170L186 72H256Q262 72 263 80L272 150H142Q134 150 133 140Z"/>
+    <path class="paper" d="M144 136L150 63L230 48L248 128Z"/>
+    <path class="accent" d="M153 116L176 75L262 69L256 131Z"/>
+    <path class="paper" d="M131 141L145 94Q147 87 154 87H274Q281 87 279 94L262 145Q260 152 253 152H142Q131 152 131 141Z"/>
+    <path class="accent" d="M178 102H193L202 117L216 102H231L201 137Z"/>
+  </g>
+</svg>
